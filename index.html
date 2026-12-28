@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>無限元素　·　野性之聲客廳 V13</title><meta name="robots" content="noindex,nofollow">
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>無限元素　·　野性之聲客廳 V14</title><meta name="robots" content="noindex,nofollow">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#201e28;color:#fff1da;font:16px/1.5 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:28px 4%}header,.bar,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:22px}small,.id{font:bold 12px monospace;letter-spacing:.16em;color:#eab979}h1{font-size:clamp(21px,3vw,34px);margin:4px 0;letter-spacing:2px}button,select,input,a,.load{color:inherit;font:inherit;background:#302d3a;border:1px solid #544d59;border-radius:8px;padding:8px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover,.load:hover,select:focus{border-color:#f4c479}.active{background:#f2c382;color:#2b2227}input{width:min(100%,340px);cursor:text}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:12px;margin:20px 0}#grid button{padding:0;overflow:hidden;position:relative}.mat{display:flex;align-items:end;justify-content:center;background:linear-gradient(#a9b9b7,#d5cdc1);height:180px;padding-bottom:12px;position:relative}#grid button:nth-child(3n+1) .mat{background:linear-gradient(#bca493,#ebd0aa)}#grid button:nth-child(3n+2) .mat{background:linear-gradient(#aaa8b7,#d2cbd7)}.mat:before{content:"";position:absolute;width:54%;height:7%;background:#31213833;border-radius:50%;bottom:7px}.mat img{image-rendering:pixelated;height:min(144px,10vw);max-width:99%;object-fit:contain;position:relative}.mat em{position:absolute;top:6px;left:9px;color:#342b31;font:bold 12px monospace;opacity:.68}strong{display:block;padding:9px 4px;font-size:17px;letter-spacing:.12em}p,#count{color:#d1c3b9;font-size:14px}dialog{max-width:min(92vw,630px);background:#292634;color:#f9ead6;border:1px solid #80716b;padding:20px;border-radius:16px}dialog::backdrop{background:#10101bcc}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.pair div{background:#cec3b5;display:grid;place-items:center;border-radius:7px;overflow:hidden}.pair img{max-width:100%;display:block}.pair div:first-child{align-items:end}#pixel{image-rendering:pixelated;height:min(192px,33vw);width:auto}#detail h2{margin:0}.spacer{flex:1}canvas{object-fit:fill;aspect-ratio:16/9;border-radius:10px;display:block;width:100%;margin:14px 0;touch-action:none;cursor:grab}#slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#slots label{display:flex;gap:8px;align-items:center;color:#dfb57d}select{min-width:0;color:#f7efd8;flex:1}#slots select{width:80%}#badge{display:none} [hidden]{display:none!important}
 @media(max-width:710px){#grid{grid-template-columns:repeat(3,1fr);gap:7px}.mat{height:133px}.mat img{height:96px}strong{font-size:14px;letter-spacing:0}main{padding:19px 3%}.bar,nav{gap:7px}button,a,select,.load{font-size:14px;padding:7px 9px}#slots{grid-template-columns:repeat(2,1fr)}}
@@ -60,8 +60,42 @@ main{padding:10px 10px 20px}.wordmark{gap:7px}.wordmark small{font-size:9px}.wor
 }
 @media(max-width:375px){.transport button{font-size:11px;padding:5px}.wordmark img{display:none}#slots select{font-size:11px}#objects button{font-size:11px}#objects button img{width:25px;height:25px}}
 
+#slots .slot[hidden]{display:none!important}#slots{grid-template-columns:repeat(var(--members,4),minmax(0,1fr))}.guitarPick{margin-top:6px}.guitarPick select{background:#302a36}
+#chatPane{padding:8px 0}#chatBy{font-size:14px;color:var(--gold);font-weight:700}#answer{padding:14px;line-height:1.65;background:#241f2b;border-radius:12px;margin:12px 0;min-height:90px}#responses{display:grid;gap:8px}#responses button{text-align:left;padding:12px}#responses button:before{content:"› ";color:var(--gold)}.panes{display:flex}.panes button{flex:1;min-width:0;white-space:nowrap;padding:9px 0;font-size:14px}#chatPane{grid-column:1/-1}
+#player{position:relative}#clockBadge{position:absolute;top:10px;right:10px;background:#231d29d9;border:1px solid #8c715b82;color:#ffdda4;font:600 12px/1.6 system-ui;padding:4px 12px;border-radius:8px;pointer-events:none}#clockBadge:before{content:"";display:inline-block;background:#ffcf73;width:9px;height:9px;box-shadow:0 0 9px #ffc65477;margin-right:9px;border-radius:50%}#clockBadge[data-phase=dusk]:before{background:#f5a07a}#clockBadge[data-phase=night]:before{background:#b5c5ff}
+#rightSide{min-width:0}#dock[hidden],#labs[hidden],#monitor[hidden],#settings[hidden],#pairPane[hidden],#chatPane[hidden]{display:none!important}
+#stage{touch-action:none}
+#labs{border-radius:14px;padding:14px;border:1px solid #476364;background:#24262f;margin-bottom:10px;color:#f0dfc8}
+.labtitle,.labrow,.field,.labtabs,.coords label{display:flex;align-items:center;gap:8px;min-width:0}
+.labtitle{color:#a8dfcb;font-weight:700;font-size:15px}.labtitle i{width:7px;height:7px;border-radius:50%;background:#a4efd7}.labtitle span{margin-left:auto;font-size:12px;color:#c8c0c2;font-weight:500}
+.labrow,.labtabs,.field{margin-top:10px}.labtabs{border-bottom:1px solid #464252;padding-bottom:10px}
+#labs button,#labs select,#labs input{font:500 13px system-ui;min-width:0;padding:9px 7px;border-radius:7px;background:#343341;color:#f4e9de;border:1px solid #554f5f}
+#labs button:hover,#labs button.active,#labs button.gold{color:#ffeecc;background:#554338;border-color:#936e54}
+#labs button.gold{background:#c9a570;color:#211a27;font-weight:700}#labs button.active{background:#304944;color:#b7e5da;border-color:#57726e}
+.labrow>*,.field select,.labtabs button,.field input{flex:1}#labs .field,.coords label{font-size:13px;color:#d5c8c0}.coords input{width:52px}#labs input[type=range]{accent-color:#f4c988}
+.divider{margin:15px 0;border-top:1px solid #4a414d}
+#metrics,#traceLog,#bookings{background:#1e1d26;color:#dccabd;border-radius:8px;padding:10px;font:12px/1.8 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}#metrics{color:#a2e2c5;margin-top:12px}
+#monitor h3{font-size:13px;margin:13px 0 6px}#labs #bookings button{background:transparent;border:0;border-radius:0;font-size:12px;padding:4px;width:100%;text-align:left;color:#eedbc9}#labs #bookings button:hover{color:#faaf8a}
+#labs #traceLog{max-height:186px;overflow:auto}
+#slots:has(.slot:nth-child(5):not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:960px){#labs{margin:12px 0 0}#rightSide{margin-bottom:8px}}
+@media(max-width:680px){
+#clockBadge{top:6px;right:9px;font-size:10px;padding:1px 6px}#clockBadge:before{width:6px;height:6px;margin-right:6px}
+header nav button{padding:6px 8px}.wordmark h1{font-size:17px}.wordmark small{font-size:8px}.wordmark img{width:28px;height:28px}
+#slots .slot img{width:32px;height:29px}#slots:has(.slot:nth-child(5):not([hidden])) .slot{flex-direction:row}
+.transport{gap:4px}.transport .spacer{display:none}.transport button{flex:1;white-space:nowrap;font-size:11px;padding:7px 3px}#pins{font-size:10px}
+#objects button{font-size:12px;min-height:54px}#objects button img{width:24px;height:24px}
+#scenePane{display:grid;grid-template-columns:1fr 1fr;gap:4px;min-width:0}#scenePane[hidden]{display:none!important}
+#scenePane .pick{font-size:12px;min-width:0;gap:5px}#scenePane select{width:100%;padding:5px 0 5px 3px;font-size:12px}
+#objects,.statusline{grid-column:1/-1}#objects{margin:4px 0 2px}#hint{font-size:11px}.panes button{padding:6px 0;font-size:12px}
+#answer{margin:6px 0;padding:8px;min-height:50px;font-size:14px}#responses{gap:6px;grid-template-columns:1fr 1fr}#responses button{font-size:12px;padding:8px}#tools{margin-top:8px}
+}
+@media(max-width:370px){.wordmark small,.wordmark img{display:none}header nav button{padding:6px}#objects button{font-size:11px}#slots .slot img{width:26px}}
+
+button,select,.slot,.load{touch-action:manipulation}
+
 </style>
-<main><header><div class=wordmark><img id=houseicon alt=""><div><small>無限元素　/　野性之聲　·　V13</small><h1>共用客廳</h1></div></div><nav><button id=living>客廳</button><button id=all>角色圖鑑</button></nav></header>
+<main><header><div class=wordmark><img id=houseicon alt=""><div><small>無限元素　/　野性之聲　·　V14</small><h1>共用客廳</h1></div></div><nav><button id=living>客廳</button><button id=all>圖鑑</button><button id=devToggle>開發</button></nav></header>
 <section id=gallery><div class=bar><input id=findname placeholder="輸入名字、別名或素材鍵" aria-label="搜尋角色" type=search><button id=newonly>只看野性之聲</button><span id=count></span></div>
 <p>點選人物可對照劇場原立繪，下載透明 PNG，或指定客廳站位。36 位成員都可使用客廳物件。野性之聲四人保留四向行走，其餘角色為斜向試作。</p>
 <div id=grid></div></section>
@@ -69,25 +103,53 @@ main{padding:10px 10px 20px}.wordmark{gap:7px}.wordmark small{font-size:9px}.wor
 <section id=room hidden>
 <div id=layout>
 <div class=leftSide>
-<div id=player>
+<div id=player><div id=clockBadge>白晝　14:00</div>
  <canvas id=stage width=2048 height=1152 aria-label="客廳。先選角色，再點物件或地面。"></canvas>
  <div id=caption role=status></div>
  <div class=transport>
  <button id=stopbtn>暫停</button><button id=slowbtn>速度　1×</button><button id=zoom>近看</button>
- <span class=spacer></span><button id=pins>顯示物件</button><button id=soundButton aria-pressed=false>聲音　關</button>
+ <span class=spacer></span><button id=dragCam>拖景</button><button id=pins>顯示物件</button><button id=soundButton aria-pressed=false>聲音　關</button>
  </div>
 </div>
-<div class=actorTop><h3>在客廳的夥伴</h3><span class=spacer></span><button class=textbtn id=nextset>換一組</button><button class=textbtn id=restore>重設四人</button></div>
+<div class=actorTop><h3>在客廳的夥伴</h3><span class=spacer></span><button class=textbtn id=nextset>換一組</button><button class=textbtn id=restore>重設</button></div>
 <div id=slots></div>
 </div>
+<div id="rightSide">
+ <div id="labs" hidden>
+  <div class="labtitle"><i></i>開發模式<span>房間預覽</span></div>
+  <div class="labtabs"><button id="sceneLab">場控</button><button id="actionLab">互動</button><button id="debugLab">診斷</button></div>
+  <div id="settings">
+   <label class="field">在場人數<select id="population"><option value="4">4 人</option><option value="5">5 人</option><option value="6">6 人</option></select></label>
+   <label class="field">操作角色<select id="controlLead"></select></label>
+   <label class="field">指定夥伴<select id="controlGuest"></select></label>
+   <label class="field">活動<select id="program"></select></label>
+   <div class="labrow"><button class="gold" id="runProgram">開始活動</button><button id="clearJobs">全員收尾</button></div>
+   <div class="divider"></div>
+   <div class="labrow periods"><button data-sky="day">白晝</button><button data-sky="dusk">黃昏</button><button data-sky="night">夜晚</button></div>
+   <label class="field"><span id="labTime">14:00</span><input id="clockControl" type="range" min="0" max="1439" step="1" aria-label="調整時間"></label>
+   <label class="field">時鐘<select id="rate"><option value="0">固定</option><option value="0.5">每秒半分鐘</option><option value="2.5" selected>每秒 2.5 分鐘</option><option value="12">每秒 12 分鐘</option></select></label>
+   <label class="field">合奏與聽眾<select id="crowd"><option value="2">限兩人</option><option value="3">最多三人</option><option value="4">最多四人</option><option value="6" selected>依現場人數</option></select></label>
+   <div class="labrow"><button id="modeToggle">自主</button><button id="fxToggle">音效</button><button id="devReset">重設</button></div>
+  </div>
+  <div id="monitor" hidden>
+   <div id="metrics"></div>
+   <div class="labrow"><button id="overlay">顯示碰撞</button><button id="dump">下載記錄</button></div>
+   <h3>物件與站位</h3><div id="bookings"></div>
+   <label class="field">調整站位<select id="placeKey"></select></label>
+   <div class="labrow coords"><label>X<input type="number" id="newX" min=0 max=2048></label><label>Y<input type="number" id="newY" min=0 max=1152></label><button id="testPoint">套用</button></div>
+   <div class="labrow"><button id="undoPoints">恢復座標</button><button id="savePoints">匯出配置</button></div>
+   <h3>事件記錄</h3><div id="traceLog"></div>
+  </div>
+ </div>
 <aside id=dock>
  <div class=dockhead><div><small>正在操作</small><h2 id=chosenName></h2></div><div class=spacer></div><button id=autobtn aria-pressed=true class=active>自主互動　開</button></div>
- <div class=panes><button class=active id=sceneTab>客廳互動</button><button id=pairTab>雙人動作</button></div>
+ <div class=panes><button class=active id=sceneTab>客廳互動</button><button id=chatTab>跟他聊聊</button><button id=pairTab>雙人動作</button></div>
  <div id=scenePane>
  <label class=pick>夥伴<select id=invite></select></label>
- <div id=objects></div>
+ <label class="pick guitarPick">選琴<select id=gear><option value=auto>先拿空著的琴</option><option value=guitar>木色琴 · 左架</option><option value=bass>深色琴 · 右架</option></select></label><div id=objects></div>
  <div class=statusline><i></i><div id=taskStatus></div><button id=quitTask>結束</button></div>
  </div>
+ <div id=chatPane hidden><div id=chatBy></div><div id=answer aria-live=polite></div><div id=responses></div></div>
  <div id=pairPane hidden>
  <div class=socgrid><label>角色<select id=lead></select></label><label>對象<select id=partner></select></label></div>
  <label class=pick>動作<select id=gesture><option>打招呼</option><option>交談</option><option>表情反應</option><option>拍肩</option><option>抱抱</option><option>準備較勁</option><option>轉頭不理</option><option>鼓勵</option></select></label>
@@ -96,15 +158,18 @@ main{padding:10px 10px 20px}.wordmark{gap:7px}.wordmark small{font-size:9px}.wor
  </div>
  <div class=modeselect><button id=wander>自由走動</button><button id=idle>原地待機</button></div>
  <span hidden id=control></span>
-</aside>
+</aside></div>
 </div>
 <div class=bar id=tools><button id=save>儲存合照</button><button id=layer>透明角色層</button><span class=spacer></span><label class=load>換背景<input id=roomfile hidden type=file accept="image/*"></label><button id=homebg>還原客廳</button></div>
-<p id=hint>選一位夥伴，再點客廳裡的物件或右側動作。點地面可移動，點角色頭像可切換操作。換背景沿用原本的家具位置。</p>
+<p id=hint>點頭像選人，點物件或地板行動。「拖景」可拉近視角並拖曳。換背景沿用原站位。</p>
 </section>
 </main>
 <script>
-const seq=[["wave","listen",1.5,[0,1,2,3,4,5,4,3,4,3,2,1,0]],["talk","listen",1.95,[0,1,2,3,4,2,3,4,5,0]],["react","listen",1.3,[0,1,2,3,4,5,0]],["pat","patted",2.85,[0,0,1,2,3,4,5,4,5,3,2,1,0,0]],["hug","hugBack",3.6,[0,0,1,1,2,3,4,4,5,5,4,4,3,2,1,1,0,0]],["brace","brace",3.1,[0,1,2,3,4,5,4,5,4,5,3,2,1,0]],["cold","listen",3.45,[0,1,2,3,4,4,5,5,5,4,3,2,1,0]],["cheer","listen",3.05,[0,1,2,3,4,5,4,5,4,3,2,1,0]]],dialogue={"note":"試播用台詞，不列入正史。專屬對話鍵為主動者 id + / + 對象 id，值為四句台詞陣列，依序由雙方輪流說。","pairs":{},"topics":[["你有聽到嗎？","嗯？窗外那個聲音？","對，雨停了。","那待會兒出去走走吧。"],["想喝點什麼？","還有熱茶嗎？","有，剛泡好。","太好了，幫我留一杯。"],["那張唱片聽完了嗎？","剛播完第一面。","我喜歡背面的第一首。","那一起聽吧。"],["沙發縫裡有東西。","是我的撥片嗎？","這片藍色的？","對！我找了一整天。"],["餅乾剩最後一塊。","一人一半？","好，你挑大塊的。","那碎屑也歸我囉。"]],"short":[["嗨！","哈囉！"],[],["嗯？","好耶！","哼！","唉……","咦？！"],["辛苦啦。","謝啦。"],["抱一下。","嗯。"],["準備好了嗎？","隨時奉陪！"],["哼。","好啦，等你想聊。"],["再試一次，我陪你。","好，一起來！"]]},clips={"idle":{"start":0,"count":6},"walk":{"start":6,"count":8},"listen":{"start":14,"count":6},"pat":{"start":20,"count":6},"patted":{"start":26,"count":6},"hug":{"start":32,"count":6},"hugBack":{"start":38,"count":6},"brace":{"start":44,"count":6},"cold":{"start":50,"count":6},"cheer":{"start":56,"count":6},"wave_calm":{"start":62,"count":6},"wave_joy":{"start":68,"count":6},"wave_anger":{"start":74,"count":6},"wave_sad":{"start":80,"count":6},"wave_surprise":{"start":86,"count":6},"talk_calm":{"start":92,"count":6},"talk_joy":{"start":98,"count":6},"talk_anger":{"start":104,"count":6},"talk_sad":{"start":110,"count":6},"talk_surprise":{"start":116,"count":6},"react_calm":{"start":122,"count":6},"react_joy":{"start":128,"count":6},"react_anger":{"start":134,"count":6},"react_sad":{"start":140,"count":6},"react_surprise":{"start":146,"count":6}};const veilLeft=new Image();veilLeft.src='assets/poses/veil_L.png';
-const cast=[{"id":"arashiyama","name":"嵐山","aliases":["嵐山長老"],"ref":"assets/portraits/arashiyama.png","p48":"assets/sprites/arashiyama_48.png","p64":"assets/sprites/arashiyama_64.png","anchor":0.65625,"frames":"assets/poses/arashiyama.png","rig":{"name":"嵐山","file":"poses/arashiyama.png","frames":"frames/arashiyama/","shoulder":[13,36],"upper":12,"forearm":11,"palm":10}},{"id":"arc","name":"亞爾克","aliases":[],"ref":"assets/portraits/arc.png","p48":"assets/sprites/arc_48.png","p64":"assets/sprites/arc_64.png","anchor":0.6041666666666666,"frames":"assets/poses/arc.png","rig":{"name":"亞爾克","file":"poses/arc.png","frames":"frames/arc/","shoulder":[11,35],"upper":12,"forearm":11,"palm":11}},{"id":"area","name":"艾瑞爾","aliases":[],"ref":"assets/portraits/area.png","p48":"assets/sprites/area_48.png","p64":"assets/sprites/area_64.png","anchor":0.6170212765957447,"frames":"assets/poses/area.png","rig":{"name":"艾瑞爾","file":"poses/area.png","frames":"frames/area/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"chitar","name":"瞬介","aliases":[],"ref":"assets/portraits/chitar.png","p48":"assets/sprites/chitar_48.png","p64":"assets/sprites/chitar_64.png","anchor":0.5833333333333334,"frames":"assets/poses/chitar.png","rig":{"name":"瞬介","file":"poses/chitar.png","frames":"frames/chitar/","shoulder":[12,33],"upper":12,"forearm":10,"palm":10}},{"id":"doutou","name":"銳步","aliases":["怒濤銳步"],"ref":"assets/portraits/doutou.png","p48":"assets/sprites/doutou_48.png","p64":"assets/sprites/doutou_64.png","anchor":0.6046511627906976,"frames":"assets/poses/doutou.png","rig":{"name":"銳步","file":"poses/doutou.png","frames":"frames/doutou/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"electric","name":"伊蕾琪","aliases":[],"ref":"assets/portraits/electric.png","p48":"assets/sprites/electric_48.png","p64":"assets/sprites/electric_64.png","anchor":0.64,"frames":"assets/poses/electric.png","rig":{"name":"伊蕾琪","file":"poses/electric.png","frames":"frames/electric/","shoulder":[11,35],"upper":10,"forearm":9,"palm":8}},{"id":"haosuke","name":"豪助","aliases":[],"ref":"assets/portraits/haosuke.png","p48":"assets/sprites/haosuke_48.png","p64":"assets/sprites/haosuke_64.png","anchor":0.5217391304347826,"frames":"assets/poses/haosuke.png","rig":{"name":"豪助","file":"poses/haosuke.png","frames":"frames/haosuke/","shoulder":[14,33],"upper":14,"forearm":13,"palm":12}},{"id":"horse","name":"颯太","aliases":[],"ref":"assets/portraits/horse.png","p48":"assets/sprites/horse_48.png","p64":"assets/sprites/horse_64.png","anchor":0.6071428571428571,"frames":"assets/poses/horse.png","rig":{"name":"颯太","file":"poses/horse.png","frames":"frames/horse/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"igarashi","name":"五十嵐","aliases":["小五十嵐"],"ref":"assets/portraits/igarashi.png","p48":"assets/sprites/igarashi_48.png","p64":"assets/sprites/igarashi_64.png","anchor":0.6607142857142857,"frames":"assets/poses/igarashi.png","rig":{"name":"五十嵐","file":"poses/igarashi.png","frames":"frames/igarashi/","shoulder":[13,36],"upper":13,"forearm":11,"palm":11}},{"id":"jareth","name":"賈瑞斯","aliases":[],"ref":"assets/portraits/jareth.png","p48":"assets/sprites/jareth_48.png","p64":"assets/sprites/jareth_64.png","anchor":0.6440677966101694,"frames":"assets/poses/jareth.png","rig":{"name":"賈瑞斯","file":"poses/jareth.png","frames":"frames/jareth/","shoulder":[12,35],"upper":12,"forearm":11,"palm":10}},{"id":"kage","name":"影","aliases":[],"ref":"assets/portraits/kage.png","p48":"assets/sprites/kage_48.png","p64":"assets/sprites/kage_64.png","anchor":0.6271186440677966,"frames":"assets/poses/kage.png","rig":{"name":"影","file":"poses/kage.png","frames":"frames/kage/","shoulder":[13,34],"upper":12,"forearm":10,"palm":10}},{"id":"kaiden","name":"凱登","aliases":[],"ref":"assets/portraits/kaiden.png","p48":"assets/sprites/kaiden_48.png","p64":"assets/sprites/kaiden_64.png","anchor":0.5106382978723404,"frames":"assets/poses/kaiden.png","rig":{"name":"凱登","file":"poses/kaiden.png","frames":"frames/kaiden/","shoulder":[14,32],"upper":15,"forearm":13,"palm":12}},{"id":"kang","name":"犺","aliases":[],"ref":"assets/portraits/kang.png","p48":"assets/sprites/kang_48.png","p64":"assets/sprites/kang_64.png","anchor":0.625,"frames":"assets/poses/kang.png","rig":{"name":"犺","file":"poses/kang.png","frames":"frames/kang/","shoulder":[10,36],"upper":11,"forearm":10,"palm":9}},{"id":"kokumei","name":"克明","aliases":[],"ref":"assets/portraits/kokumei.png","p48":"assets/sprites/kokumei_48.png","p64":"assets/sprites/kokumei_64.png","anchor":0.6440677966101694,"frames":"assets/poses/kokumei.png","rig":{"name":"克明","file":"poses/kokumei.png","frames":"frames/kokumei/","shoulder":[13,37],"upper":11,"forearm":10,"palm":10}},{"id":"koushou","name":"高翔","aliases":[],"ref":"assets/portraits/koushou.png","p48":"assets/sprites/koushou_48.png","p64":"assets/sprites/koushou_64.png","anchor":0.5238095238095238,"frames":"assets/poses/koushou.png","rig":{"name":"高翔","file":"poses/koushou.png","frames":"frames/koushou/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"kulu","name":"克爾","aliases":[],"ref":"assets/portraits/kulu.png","p48":"assets/sprites/kulu_48.png","p64":"assets/sprites/kulu_64.png","anchor":0.6041666666666666,"frames":"assets/poses/kulu.png","rig":{"name":"克爾","file":"poses/kulu.png","frames":"frames/kulu/","shoulder":[11,34],"upper":12,"forearm":11,"palm":10}},{"id":"kuzure","name":"崩","aliases":[],"ref":"assets/portraits/kuzure.png","p48":"assets/sprites/kuzure_48.png","p64":"assets/sprites/kuzure_64.png","anchor":0.6363636363636364,"frames":"assets/poses/kuzure.png","rig":{"name":"崩","file":"poses/kuzure.png","frames":"frames/kuzure/","shoulder":[12,36],"upper":13,"forearm":12,"palm":10}},{"id":"lanlan","name":"嵐懶","aliases":["紅焰"],"ref":"assets/portraits/lanlan.png","p48":"assets/sprites/lanlan_48.png","p64":"assets/sprites/lanlan_64.png","anchor":0.5882352941176471,"frames":"assets/poses/lanlan.png","rig":{"name":"嵐懶","file":"poses/lanlan.png","frames":"frames/lanlan/","shoulder":[13,34],"upper":13,"forearm":12,"palm":12}},{"id":"lie","name":"埒","aliases":[],"ref":"assets/portraits/lie.png","p48":"assets/sprites/lie_48.png","p64":"assets/sprites/lie_64.png","anchor":0.6382978723404256,"frames":"assets/poses/lie.png","rig":{"name":"埒","file":"poses/lie.png","frames":"frames/lie/","shoulder":[10,35],"upper":11,"forearm":10,"palm":9}},{"id":"luzi","name":"鹿茲","aliases":[],"ref":"assets/portraits/luzi.png","p48":"assets/sprites/luzi_48.png","p64":"assets/sprites/luzi_64.png","anchor":0.4864864864864865,"frames":"assets/poses/luzi.png","rig":{"name":"鹿茲","file":"poses/luzi.png","frames":"frames/luzi/","shoulder":[9,36],"upper":10,"forearm":9,"palm":8}},{"id":"osae","name":"制","aliases":[],"ref":"assets/portraits/osae.png","p48":"assets/sprites/osae_48.png","p64":"assets/sprites/osae_64.png","anchor":0.5818181818181818,"frames":"assets/poses/osae.png","rig":{"name":"制","file":"poses/osae.png","frames":"frames/osae/","shoulder":[14,36],"upper":12,"forearm":10,"palm":10}},{"id":"owl","name":"梟賢","aliases":["夜瞳梟賢"],"ref":"assets/portraits/owl.png","p48":"assets/sprites/owl_48.png","p64":"assets/sprites/owl_64.png","anchor":0.5925925925925926,"frames":"assets/poses/owl.png","rig":{"name":"梟賢","file":"poses/owl.png","frames":"frames/owl/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"proto","name":"普洛特","aliases":[],"ref":"assets/portraits/proto.png","p48":"assets/sprites/proto_48.png","p64":"assets/sprites/proto_64.png","anchor":0.4888888888888889,"frames":"assets/poses/proto.png","rig":{"name":"普洛特","file":"poses/proto.png","frames":"frames/proto/","shoulder":[13,35],"upper":13,"forearm":11,"palm":11}},{"id":"roar","name":"洛爾","aliases":["阿洛"],"ref":"assets/portraits/roar.png","p48":"assets/sprites/roar_48.png","p64":"assets/sprites/roar_64.png","anchor":0.5128205128205128,"frames":"assets/poses/roar.png","rig":{"name":"洛爾","file":"poses/roar.png","frames":"frames/roar/","shoulder":[11,35],"upper":12,"forearm":10,"palm":10}},{"id":"rofena","name":"羅菲娜","aliases":[],"ref":"assets/portraits/rofena.png","p48":"assets/sprites/rofena_48.png","p64":"assets/sprites/rofena_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rofena.png","rig":{"name":"羅菲娜","file":"poses/rofena.png","frames":"frames/rofena/","shoulder":[10,35],"upper":9,"forearm":8,"palm":8}},{"id":"rub","name":"劫","aliases":[],"ref":"assets/portraits/rub.png","p48":"assets/sprites/rub_48.png","p64":"assets/sprites/rub_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rub.png","rig":{"name":"劫","file":"poses/rub.png","frames":"frames/rub/","shoulder":[12,35],"upper":11,"forearm":10,"palm":9}},{"id":"sugar","name":"紗母","aliases":["霜糖紗母"],"ref":"assets/portraits/sugar.png","p48":"assets/sprites/sugar_48.png","p64":"assets/sprites/sugar_64.png","anchor":0.55,"frames":"assets/poses/sugar.png","rig":{"name":"紗母","file":"poses/sugar.png","frames":"frames/sugar/","shoulder":[10,36],"upper":10,"forearm":9,"palm":8}},{"id":"takawa","name":"高和","aliases":[],"ref":"assets/portraits/takawa.png","p48":"assets/sprites/takawa_48.png","p64":"assets/sprites/takawa_64.png","anchor":0.5365853658536586,"frames":"assets/poses/takawa.png","rig":{"name":"高和","file":"poses/takawa.png","frames":"frames/takawa/","shoulder":[12,34],"upper":12,"forearm":11,"palm":10}},{"id":"teiner","name":"泰納","aliases":["翠芽泰納"],"ref":"assets/portraits/teiner.png","p48":"assets/sprites/teiner_48.png","p64":"assets/sprites/teiner_64.png","anchor":0.5116279069767442,"frames":"assets/poses/teiner.png","rig":{"name":"泰納","file":"poses/teiner.png","frames":"frames/teiner/","shoulder":[11,36],"upper":10,"forearm":9,"palm":8}},{"id":"tia","name":"緹婭","aliases":["獵牙緹婭","副頭領"],"ref":"assets/portraits/tia.png","p48":"assets/sprites/tia_48.png","p64":"assets/sprites/tia_64.png","anchor":0.6538461538461539,"frames":"assets/poses/tia.png","rig":{"name":"緹婭","file":"poses/tia.png","frames":"frames/tia/","shoulder":[10,35],"upper":10,"forearm":9,"palm":8}},{"id":"ultima","name":"阿爾提瑪","aliases":[],"ref":"assets/portraits/ultima.png","p48":"assets/sprites/ultima_48.png","p64":"assets/sprites/ultima_64.png","anchor":0.5227272727272727,"frames":"assets/poses/ultima.png","rig":{"name":"阿爾提瑪","file":"poses/ultima.png","frames":"frames/ultima/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"veil","name":"白珥","aliases":[],"ref":"assets/portraits/veil.png","p48":"assets/sprites/veil_48.png","p64":"assets/sprites/veil_64.png","anchor":0.5128205128205128,"frames":"assets/poses/veil.png","rig":{"name":"白珥","file":"poses/veil.png","frames":"frames/veil/","shoulder":[11,35],"upper":11,"forearm":9,"palm":9}},{"id":"volt","name":"弗爾特","aliases":["映像者","映像者船長"],"ref":"assets/portraits/volt.png","p48":"assets/sprites/volt_48.png","p64":"assets/sprites/volt_64.png","anchor":0.5333333333333333,"frames":"assets/poses/volt.png","rig":{"name":"弗爾特","file":"poses/volt.png","frames":"frames/volt/","shoulder":[18,36],"upper":11,"forearm":10,"palm":10}},{"id":"wakima","name":"瓦奇瑪","aliases":[],"ref":"assets/portraits/wakima.png","p48":"assets/sprites/wakima_48.png","p64":"assets/sprites/wakima_64.png","anchor":0.5,"frames":"assets/poses/wakima.png","rig":{"name":"瓦奇瑪","file":"poses/wakima.png","frames":"frames/wakima/","shoulder":[12,37],"upper":12,"forearm":11,"palm":10}},{"id":"zarion","name":"澤里恩","aliases":[],"ref":"assets/portraits/zarion.png","p48":"assets/sprites/zarion_48.png","p64":"assets/sprites/zarion_64.png","anchor":0.5333333333333333,"frames":"assets/poses/zarion.png","rig":{"name":"澤里恩","file":"poses/zarion.png","frames":"frames/zarion/","shoulder":[13,33],"upper":15,"forearm":14,"palm":14}},{"id":"zoma","name":"詛碼","aliases":[],"ref":"assets/portraits/zoma.png","p48":"assets/sprites/zoma_48.png","p64":"assets/sprites/zoma_64.png","anchor":0.5116279069767442,"frames":"assets/poses/zoma.png","rig":{"name":"詛碼","file":"poses/zoma.png","frames":"frames/zoma/","shoulder":[13,36],"upper":11,"forearm":10,"palm":10}}],initial=['arc','zarion','kulu','lanlan'],pos=[[545,912,false],[864,938,true],[1162,897,false],[1490,847,true]],ctx=stage.getContext('2d'),actors=[],bg=new Image();
+const scene={"id":"wildvoice.lounge","world":[2048,1152],"image":"assets/backgrounds/living-room.jpg","camera":{"near":920,"max":2048},"roster":["arc","zarion","kulu","lanlan","kokumei","area"],"spawn":[[545,912,false],[864,938,true],[1162,897,false],[1490,847,true],[1014,1015,false],[1360,972,true]],"guitarRack":[[529,574],[613,565]],"stands":{"first":[667,754],"second":[516,819],"audience":[[965,881],[1163,967],[1372,899],[1452,787]],"record":[[1190,920],[972,954],[760,889],[565,814],[1382,977]]}},bounds={"floor":[[350,960],[420,883],[510,803],[587,765],[668,730],[771,730],[799,833],[854,844],[1192,844],[1230,833],[1273,728],[1302,730],[1380,767],[1495,768],[1538,804],[1582,861],[1690,953],[1710,964]],"baseY":998,"door":[914,1132,1029],"footprint":[168,74],"foreground":[[879,722],[878,707],[895,664],[1041,664],[1041,650],[1064,650],[1066,659],[1073,659],[1074,664],[1152,664],[1171,708],[1171,725],[1160,725],[1160,790],[1140,790],[1140,773],[907,773],[907,791],[887,791],[887,725]]},actions={"pairSequences":[["wave","listen",1.5,[0,1,2,3,4,5,4,3,4,3,2,1,0]],["talk","listen",1.95,[0,1,2,3,4,2,3,4,5,0]],["react","listen",1.3,[0,1,2,3,4,5,0]],["pat","patted",2.85,[0,0,1,2,3,4,5,4,5,3,2,1,0,0]],["hug","hugBack",3.6,[0,0,1,1,2,3,4,4,5,5,4,4,3,2,1,1,0,0]],["brace","brace",3.1,[0,1,2,3,4,5,4,5,4,5,3,2,1,0]],["cold","listen",3.45,[0,1,2,3,4,4,5,5,5,4,3,2,1,0]],["cheer","listen",3.05,[0,1,2,3,4,5,4,5,4,3,2,1,0]]],"music":{"guitar":"assets/music/guitar.mp3","record":"assets/music/record.mp3"},"followSeconds":1.12,"clockRate":2.5,"players":["arc","kulu","lanlan","zarion","roar","takawa"],"routine":{"day":["sofa","guitar","plant","record","coffee","window","book","lamp","tv","amp"],"dusk":["record","window","coffee","sofa","amp","guitar","tv","book"],"night":["sofa","window","book","tv","lamp","coffee"]},"prefers":{"plant":["zarion","teiner"],"sofa":["lanlan","zarion"],"book":["takawa","kokumei"],"guitar":["arc","kulu"],"record":["lanlan"],"window":["arc"]}},mainRoom=scene.image,{spots,seats}={"spots":{"guitar":{"name":"彈吉他","at":[667,754],"spot":[529,574],"rect":[482,478,89,243],"flip":true,"sec":10.4,"talk":["來試一小段。","這段我喜歡！","副歌一起？","好啊，算我一個。"]},"sofa":{"name":"坐沙發","at":[755,765],"spot":[1023,576],"rect":[828,528,397,134],"sec":15,"talk":["終於可以坐一下了。","旁邊還有位子嗎？","來，這邊。","好舒服……"]},"record":{"name":"放唱片","off":"停唱片","at":[1508,787],"spot":[1701,589],"rect":[1620,506,205,167],"sec":10.4,"talk":["想聽點輕鬆的。","這個節奏不錯。","換你選下一張。","好，聽完這面再換。"]},"tv":{"name":"開電視","off":"關電視","at":[554,881],"spot":[345,596],"rect":[260,491,159,245],"flip":true,"sec":13,"talk":["看看今天播什麼。","等我，我也要看。","海上的風好像很大。","那條小船好厲害。"]},"amp":{"name":"開音箱","off":"關音箱","at":[416,965],"spot":[234,867],"rect":[151,795,155,194],"flip":true,"sec":4,"talk":["音箱接好了。","試一下音量？","再彈幾個和弦吧。","這樣剛剛好。"]},"lamp":{"name":"關燈","off":"開燈","at":[1494,773],"spot":[1573,507],"rect":[1525,453,101,209],"sec":3.4,"talk":["燈調暗一點吧。","這樣剛剛好。"]},"coffee":{"name":"喝咖啡","at":[1290,767],"spot":[1055,654],"rect":[1008,620,65,101],"sec":12.6,"talk":["還好，咖啡還熱著。","聞起來好香。","要不要也泡一杯？","好，等等換我來泡。"]},"window":{"name":"看窗外","at":[755,735],"spot":[838,411],"rect":[676,303,339,223],"sec":8.8,"talk":["你看，窗外！","那隻小鳥又來啦。","牠在看我們嗎？","可能在找早餐吧。"]},"book":{"name":"翻書","at":[1290,767],"spot":[1129,683],"rect":[1074,639,101,82],"sec":13.6,"talk":["我上次看到哪了……","書籤在後面那頁。","啊，找到了！","看完借我。"]},"plant":{"name":"澆水","at":[1618,943],"spot":[1851,850],"rect":[1768,738,159,265],"sec":6.8,"talk":["土有點乾了。","慢慢澆，別灑了。","這裡長新葉了！","真的耶。"]},"bass":{"name":"深色琴","at":[516,819],"spot":[614,541],"rect":[571,443,93,269],"flip":false,"sec":10.4,"talk":["這次我來墊低音。","好，我接上面那句。","結尾留一拍？","聽你的。"]}},"seats":[{"at":[753,775],"lane":[[759,734],[795,706],[928,703]],"flip":false},{"at":[1295,777],"lane":[[1283,736],[1252,706],[1111,703]],"flip":true}]},lifeMeta={"size":[96,76],"anchor":[48,70],"columns":10,"clips":{"seat":{"start":0,"count":6},"sitdown":{"start":6,"count":4},"gaze":{"start":10,"count":6},"groove":{"start":16,"count":8},"clap":{"start":24,"count":6},"touchMid":{"start":30,"count":6},"touchHigh":{"start":36,"count":6},"touchLow":{"start":42,"count":6},"touchLamp":{"start":48,"count":6},"tv":{"start":54,"count":6},"play":{"start":60,"count":8},"sip":{"start":68,"count":8},"read":{"start":76,"count":8},"water":{"start":84,"count":8},"sofaCup":{"start":92,"count":8},"sofaBook":{"start":100,"count":8},"takeCup":{"start":108,"count":8},"takeBook":{"start":116,"count":8},"playBass":{"start":124,"count":8}},"cast":{"arashiyama":"life/arashiyama.png","arc":"life/arc.png","area":"life/area.png","chitar":"life/chitar.png","doutou":"life/doutou.png","electric":"life/electric.png","haosuke":"life/haosuke.png","horse":"life/horse.png","igarashi":"life/igarashi.png","jareth":"life/jareth.png","kage":"life/kage.png","kaiden":"life/kaiden.png","kang":"life/kang.png","kokumei":"life/kokumei.png","koushou":"life/koushou.png","kulu":"life/kulu.png","kuzure":"life/kuzure.png","lanlan":"life/lanlan.png","lie":"life/lie.png","luzi":"life/luzi.png","osae":"life/osae.png","owl":"life/owl.png","proto":"life/proto.png","roar":"life/roar.png","rofena":"life/rofena.png","rub":"life/rub.png","sugar":"life/sugar.png","takawa":"life/takawa.png","teiner":"life/teiner.png","tia":"life/tia.png","ultima":"life/ultima.png","veil":"life/veil.png","volt":"life/volt.png","wakima":"life/wakima.png","zarion":"life/zarion.png","zoma":"life/zoma.png"}},lifeSource={"arashiyama":"assets/life/arashiyama.png?v=14","arc":"assets/life/arc.png?v=14","area":"assets/life/area.png?v=14","chitar":"assets/life/chitar.png?v=14","doutou":"assets/life/doutou.png?v=14","electric":"assets/life/electric.png?v=14","haosuke":"assets/life/haosuke.png?v=14","horse":"assets/life/horse.png?v=14","igarashi":"assets/life/igarashi.png?v=14","jareth":"assets/life/jareth.png?v=14","kage":"assets/life/kage.png?v=14","kaiden":"assets/life/kaiden.png?v=14","kang":"assets/life/kang.png?v=14","kokumei":"assets/life/kokumei.png?v=14","koushou":"assets/life/koushou.png?v=14","kulu":"assets/life/kulu.png?v=14","kuzure":"assets/life/kuzure.png?v=14","lanlan":"assets/life/lanlan.png?v=14","lie":"assets/life/lie.png?v=14","luzi":"assets/life/luzi.png?v=14","osae":"assets/life/osae.png?v=14","owl":"assets/life/owl.png?v=14","proto":"assets/life/proto.png?v=14","roar":"assets/life/roar.png?v=14","rofena":"assets/life/rofena.png?v=14","rub":"assets/life/rub.png?v=14","sugar":"assets/life/sugar.png?v=14","takawa":"assets/life/takawa.png?v=14","teiner":"assets/life/teiner.png?v=14","tia":"assets/life/tia.png?v=14","ultima":"assets/life/ultima.png?v=14","veil":"assets/life/veil.png?v=14","volt":"assets/life/volt.png?v=14","wakima":"assets/life/wakima.png?v=14","zarion":"assets/life/zarion.png?v=14","zoma":"assets/life/zoma.png?v=14","veil_L":"assets/life/veil_L.png?v=14"},lifeLeft=lifeSource.veil_L,musicFiles=actions.music;
+
+// engine.js
+const seq=actions.pairSequences,dialogue={"note":"試播用台詞，不列入正史。專屬對話鍵為主動者 id + / + 對象 id，值為四句台詞陣列，依序由雙方輪流說。","pairs":{},"topics":[["你有聽到嗎？","嗯？窗外那個聲音？","對，雨停了。","那待會兒出去走走吧。"],["想喝點什麼？","還有熱茶嗎？","有，剛泡好。","太好了，幫我留一杯。"],["那張唱片聽完了嗎？","剛播完第一面。","我喜歡背面的第一首。","那一起聽吧。"],["沙發縫裡有東西。","是我的撥片嗎？","這片藍色的？","對！我找了一整天。"],["餅乾剩最後一塊。","一人一半？","好，你挑大塊的。","那碎屑也歸我囉。"]],"short":[["嗨！","哈囉！"],[],["嗯？","好耶！","哼！","唉……","咦？！"],["辛苦啦。","謝啦。"],["抱一下。","嗯。"],["準備好了嗎？","隨時奉陪！"],["哼。","好啦，等你想聊。"],["再試一次，我陪你。","好，一起來！"]]},clips={"idle":{"start":0,"count":6},"walk":{"start":6,"count":8},"listen":{"start":14,"count":6},"pat":{"start":20,"count":6},"patted":{"start":26,"count":6},"hug":{"start":32,"count":6},"hugBack":{"start":38,"count":6},"brace":{"start":44,"count":6},"cold":{"start":50,"count":6},"cheer":{"start":56,"count":6},"wave_calm":{"start":62,"count":6},"wave_joy":{"start":68,"count":6},"wave_anger":{"start":74,"count":6},"wave_sad":{"start":80,"count":6},"wave_surprise":{"start":86,"count":6},"talk_calm":{"start":92,"count":6},"talk_joy":{"start":98,"count":6},"talk_anger":{"start":104,"count":6},"talk_sad":{"start":110,"count":6},"talk_surprise":{"start":116,"count":6},"react_calm":{"start":122,"count":6},"react_joy":{"start":128,"count":6},"react_anger":{"start":134,"count":6},"react_sad":{"start":140,"count":6},"react_surprise":{"start":146,"count":6}};const veilLeft=new Image();veilLeft.src='assets/poses/veil_L.png';
+const cast=[{"id":"arashiyama","name":"嵐山","aliases":["嵐山長老"],"ref":"assets/portraits/arashiyama.png","p48":"assets/sprites/arashiyama_48.png","p64":"assets/sprites/arashiyama_64.png","anchor":0.65625,"frames":"assets/poses/arashiyama.png","rig":{"name":"嵐山","file":"poses/arashiyama.png","frames":"frames/arashiyama/","shoulder":[13,36],"upper":12,"forearm":11,"palm":10}},{"id":"arc","name":"亞爾克","aliases":[],"ref":"assets/portraits/arc.png","p48":"assets/sprites/arc_48.png","p64":"assets/sprites/arc_64.png","anchor":0.6041666666666666,"frames":"assets/poses/arc.png","rig":{"name":"亞爾克","file":"poses/arc.png","frames":"frames/arc/","shoulder":[11,35],"upper":12,"forearm":11,"palm":11}},{"id":"area","name":"艾瑞爾","aliases":[],"ref":"assets/portraits/area.png","p48":"assets/sprites/area_48.png","p64":"assets/sprites/area_64.png","anchor":0.6170212765957447,"frames":"assets/poses/area.png","rig":{"name":"艾瑞爾","file":"poses/area.png","frames":"frames/area/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"chitar","name":"瞬介","aliases":[],"ref":"assets/portraits/chitar.png","p48":"assets/sprites/chitar_48.png","p64":"assets/sprites/chitar_64.png","anchor":0.5833333333333334,"frames":"assets/poses/chitar.png","rig":{"name":"瞬介","file":"poses/chitar.png","frames":"frames/chitar/","shoulder":[12,33],"upper":12,"forearm":10,"palm":10}},{"id":"doutou","name":"銳步","aliases":["怒濤銳步"],"ref":"assets/portraits/doutou.png","p48":"assets/sprites/doutou_48.png","p64":"assets/sprites/doutou_64.png","anchor":0.6046511627906976,"frames":"assets/poses/doutou.png","rig":{"name":"銳步","file":"poses/doutou.png","frames":"frames/doutou/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"electric","name":"伊蕾琪","aliases":[],"ref":"assets/portraits/electric.png","p48":"assets/sprites/electric_48.png","p64":"assets/sprites/electric_64.png","anchor":0.64,"frames":"assets/poses/electric.png","rig":{"name":"伊蕾琪","file":"poses/electric.png","frames":"frames/electric/","shoulder":[11,35],"upper":10,"forearm":9,"palm":8}},{"id":"haosuke","name":"豪助","aliases":[],"ref":"assets/portraits/haosuke.png","p48":"assets/sprites/haosuke_48.png","p64":"assets/sprites/haosuke_64.png","anchor":0.5217391304347826,"frames":"assets/poses/haosuke.png","rig":{"name":"豪助","file":"poses/haosuke.png","frames":"frames/haosuke/","shoulder":[14,33],"upper":14,"forearm":13,"palm":12}},{"id":"horse","name":"颯太","aliases":[],"ref":"assets/portraits/horse.png","p48":"assets/sprites/horse_48.png","p64":"assets/sprites/horse_64.png","anchor":0.6071428571428571,"frames":"assets/poses/horse.png","rig":{"name":"颯太","file":"poses/horse.png","frames":"frames/horse/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"igarashi","name":"五十嵐","aliases":["小五十嵐"],"ref":"assets/portraits/igarashi.png","p48":"assets/sprites/igarashi_48.png","p64":"assets/sprites/igarashi_64.png","anchor":0.6607142857142857,"frames":"assets/poses/igarashi.png","rig":{"name":"五十嵐","file":"poses/igarashi.png","frames":"frames/igarashi/","shoulder":[13,36],"upper":13,"forearm":11,"palm":11}},{"id":"jareth","name":"賈瑞斯","aliases":[],"ref":"assets/portraits/jareth.png","p48":"assets/sprites/jareth_48.png","p64":"assets/sprites/jareth_64.png","anchor":0.6440677966101694,"frames":"assets/poses/jareth.png","rig":{"name":"賈瑞斯","file":"poses/jareth.png","frames":"frames/jareth/","shoulder":[12,35],"upper":12,"forearm":11,"palm":10}},{"id":"kage","name":"影","aliases":[],"ref":"assets/portraits/kage.png","p48":"assets/sprites/kage_48.png","p64":"assets/sprites/kage_64.png","anchor":0.6271186440677966,"frames":"assets/poses/kage.png","rig":{"name":"影","file":"poses/kage.png","frames":"frames/kage/","shoulder":[13,34],"upper":12,"forearm":10,"palm":10}},{"id":"kaiden","name":"凱登","aliases":[],"ref":"assets/portraits/kaiden.png","p48":"assets/sprites/kaiden_48.png","p64":"assets/sprites/kaiden_64.png","anchor":0.5106382978723404,"frames":"assets/poses/kaiden.png","rig":{"name":"凱登","file":"poses/kaiden.png","frames":"frames/kaiden/","shoulder":[14,32],"upper":15,"forearm":13,"palm":12}},{"id":"kang","name":"犺","aliases":[],"ref":"assets/portraits/kang.png","p48":"assets/sprites/kang_48.png","p64":"assets/sprites/kang_64.png","anchor":0.625,"frames":"assets/poses/kang.png","rig":{"name":"犺","file":"poses/kang.png","frames":"frames/kang/","shoulder":[10,36],"upper":11,"forearm":10,"palm":9}},{"id":"kokumei","name":"克明","aliases":[],"ref":"assets/portraits/kokumei.png","p48":"assets/sprites/kokumei_48.png","p64":"assets/sprites/kokumei_64.png","anchor":0.6440677966101694,"frames":"assets/poses/kokumei.png","rig":{"name":"克明","file":"poses/kokumei.png","frames":"frames/kokumei/","shoulder":[13,37],"upper":11,"forearm":10,"palm":10}},{"id":"koushou","name":"高翔","aliases":[],"ref":"assets/portraits/koushou.png","p48":"assets/sprites/koushou_48.png","p64":"assets/sprites/koushou_64.png","anchor":0.5238095238095238,"frames":"assets/poses/koushou.png","rig":{"name":"高翔","file":"poses/koushou.png","frames":"frames/koushou/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"kulu","name":"克爾","aliases":[],"ref":"assets/portraits/kulu.png","p48":"assets/sprites/kulu_48.png","p64":"assets/sprites/kulu_64.png","anchor":0.6041666666666666,"frames":"assets/poses/kulu.png","rig":{"name":"克爾","file":"poses/kulu.png","frames":"frames/kulu/","shoulder":[11,34],"upper":12,"forearm":11,"palm":10}},{"id":"kuzure","name":"崩","aliases":[],"ref":"assets/portraits/kuzure.png","p48":"assets/sprites/kuzure_48.png","p64":"assets/sprites/kuzure_64.png","anchor":0.6363636363636364,"frames":"assets/poses/kuzure.png","rig":{"name":"崩","file":"poses/kuzure.png","frames":"frames/kuzure/","shoulder":[12,36],"upper":13,"forearm":12,"palm":10}},{"id":"lanlan","name":"嵐懶","aliases":["紅焰"],"ref":"assets/portraits/lanlan.png","p48":"assets/sprites/lanlan_48.png","p64":"assets/sprites/lanlan_64.png","anchor":0.5882352941176471,"frames":"assets/poses/lanlan.png","rig":{"name":"嵐懶","file":"poses/lanlan.png","frames":"frames/lanlan/","shoulder":[13,34],"upper":13,"forearm":12,"palm":12}},{"id":"lie","name":"埒","aliases":[],"ref":"assets/portraits/lie.png","p48":"assets/sprites/lie_48.png","p64":"assets/sprites/lie_64.png","anchor":0.6382978723404256,"frames":"assets/poses/lie.png","rig":{"name":"埒","file":"poses/lie.png","frames":"frames/lie/","shoulder":[10,35],"upper":11,"forearm":10,"palm":9}},{"id":"luzi","name":"鹿茲","aliases":[],"ref":"assets/portraits/luzi.png","p48":"assets/sprites/luzi_48.png","p64":"assets/sprites/luzi_64.png","anchor":0.4864864864864865,"frames":"assets/poses/luzi.png","rig":{"name":"鹿茲","file":"poses/luzi.png","frames":"frames/luzi/","shoulder":[9,36],"upper":10,"forearm":9,"palm":8}},{"id":"osae","name":"制","aliases":[],"ref":"assets/portraits/osae.png","p48":"assets/sprites/osae_48.png","p64":"assets/sprites/osae_64.png","anchor":0.5818181818181818,"frames":"assets/poses/osae.png","rig":{"name":"制","file":"poses/osae.png","frames":"frames/osae/","shoulder":[14,36],"upper":12,"forearm":10,"palm":10}},{"id":"owl","name":"梟賢","aliases":["夜瞳梟賢"],"ref":"assets/portraits/owl.png","p48":"assets/sprites/owl_48.png","p64":"assets/sprites/owl_64.png","anchor":0.5925925925925926,"frames":"assets/poses/owl.png","rig":{"name":"梟賢","file":"poses/owl.png","frames":"frames/owl/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"proto","name":"普洛特","aliases":[],"ref":"assets/portraits/proto.png","p48":"assets/sprites/proto_48.png","p64":"assets/sprites/proto_64.png","anchor":0.4888888888888889,"frames":"assets/poses/proto.png","rig":{"name":"普洛特","file":"poses/proto.png","frames":"frames/proto/","shoulder":[13,35],"upper":13,"forearm":11,"palm":11}},{"id":"roar","name":"洛爾","aliases":["阿洛"],"ref":"assets/portraits/roar.png","p48":"assets/sprites/roar_48.png","p64":"assets/sprites/roar_64.png","anchor":0.5128205128205128,"frames":"assets/poses/roar.png","rig":{"name":"洛爾","file":"poses/roar.png","frames":"frames/roar/","shoulder":[11,35],"upper":12,"forearm":10,"palm":10}},{"id":"rofena","name":"羅菲娜","aliases":[],"ref":"assets/portraits/rofena.png","p48":"assets/sprites/rofena_48.png","p64":"assets/sprites/rofena_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rofena.png","rig":{"name":"羅菲娜","file":"poses/rofena.png","frames":"frames/rofena/","shoulder":[10,35],"upper":9,"forearm":8,"palm":8}},{"id":"rub","name":"劫","aliases":[],"ref":"assets/portraits/rub.png","p48":"assets/sprites/rub_48.png","p64":"assets/sprites/rub_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rub.png","rig":{"name":"劫","file":"poses/rub.png","frames":"frames/rub/","shoulder":[12,35],"upper":11,"forearm":10,"palm":9}},{"id":"sugar","name":"紗母","aliases":["霜糖紗母"],"ref":"assets/portraits/sugar.png","p48":"assets/sprites/sugar_48.png","p64":"assets/sprites/sugar_64.png","anchor":0.55,"frames":"assets/poses/sugar.png","rig":{"name":"紗母","file":"poses/sugar.png","frames":"frames/sugar/","shoulder":[10,36],"upper":10,"forearm":9,"palm":8}},{"id":"takawa","name":"高和","aliases":[],"ref":"assets/portraits/takawa.png","p48":"assets/sprites/takawa_48.png","p64":"assets/sprites/takawa_64.png","anchor":0.5365853658536586,"frames":"assets/poses/takawa.png","rig":{"name":"高和","file":"poses/takawa.png","frames":"frames/takawa/","shoulder":[12,34],"upper":12,"forearm":11,"palm":10}},{"id":"teiner","name":"泰納","aliases":["翠芽泰納"],"ref":"assets/portraits/teiner.png","p48":"assets/sprites/teiner_48.png","p64":"assets/sprites/teiner_64.png","anchor":0.5116279069767442,"frames":"assets/poses/teiner.png","rig":{"name":"泰納","file":"poses/teiner.png","frames":"frames/teiner/","shoulder":[11,36],"upper":10,"forearm":9,"palm":8}},{"id":"tia","name":"緹婭","aliases":["獵牙緹婭","副頭領"],"ref":"assets/portraits/tia.png","p48":"assets/sprites/tia_48.png","p64":"assets/sprites/tia_64.png","anchor":0.6538461538461539,"frames":"assets/poses/tia.png","rig":{"name":"緹婭","file":"poses/tia.png","frames":"frames/tia/","shoulder":[10,35],"upper":10,"forearm":9,"palm":8}},{"id":"ultima","name":"阿爾提瑪","aliases":[],"ref":"assets/portraits/ultima.png","p48":"assets/sprites/ultima_48.png","p64":"assets/sprites/ultima_64.png","anchor":0.5227272727272727,"frames":"assets/poses/ultima.png","rig":{"name":"阿爾提瑪","file":"poses/ultima.png","frames":"frames/ultima/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"veil","name":"白珥","aliases":[],"ref":"assets/portraits/veil.png","p48":"assets/sprites/veil_48.png","p64":"assets/sprites/veil_64.png","anchor":0.5128205128205128,"frames":"assets/poses/veil.png","rig":{"name":"白珥","file":"poses/veil.png","frames":"frames/veil/","shoulder":[11,35],"upper":11,"forearm":9,"palm":9}},{"id":"volt","name":"弗爾特","aliases":["映像者","映像者船長"],"ref":"assets/portraits/volt.png","p48":"assets/sprites/volt_48.png","p64":"assets/sprites/volt_64.png","anchor":0.5333333333333333,"frames":"assets/poses/volt.png","rig":{"name":"弗爾特","file":"poses/volt.png","frames":"frames/volt/","shoulder":[18,36],"upper":11,"forearm":10,"palm":10}},{"id":"wakima","name":"瓦奇瑪","aliases":[],"ref":"assets/portraits/wakima.png","p48":"assets/sprites/wakima_48.png","p64":"assets/sprites/wakima_64.png","anchor":0.5,"frames":"assets/poses/wakima.png","rig":{"name":"瓦奇瑪","file":"poses/wakima.png","frames":"frames/wakima/","shoulder":[12,37],"upper":12,"forearm":11,"palm":10}},{"id":"zarion","name":"澤里恩","aliases":[],"ref":"assets/portraits/zarion.png","p48":"assets/sprites/zarion_48.png","p64":"assets/sprites/zarion_64.png","anchor":0.5333333333333333,"frames":"assets/poses/zarion.png","rig":{"name":"澤里恩","file":"poses/zarion.png","frames":"frames/zarion/","shoulder":[13,33],"upper":15,"forearm":14,"palm":14}},{"id":"zoma","name":"詛碼","aliases":[],"ref":"assets/portraits/zoma.png","p48":"assets/sprites/zoma_48.png","p64":"assets/sprites/zoma_64.png","anchor":0.5116279069767442,"frames":"assets/poses/zoma.png","rig":{"name":"詛碼","file":"poses/zoma.png","frames":"frames/zoma/","shoulder":[13,36],"upper":11,"forearm":10,"palm":10}}],initial=['arc','zarion','kulu','lanlan'],pos=scene.spawn,ctx=stage.getContext('2d'),actors=[],bg=new Image();
 let fresh=false,chosen,hold,ready=false;
 for(let p of cast){p.sprite=new Image();p.sprite.src=p.p64;p.sheet=new Image()}
 function tab(show){room.hidden=!show;gallery.hidden=show;all.classList.toggle('active',!show);living.classList.toggle('active',show);if(show)draw();audioTick()}
@@ -115,12 +180,12 @@ function list(){grid.innerHTML='';let q=findname.value.toLowerCase().trim(),n=0;
 cast.forEach((p,i)=>{if(fresh&&!initial.includes(p.id)||![p.id,p.name,...p.aliases].join(' ').toLowerCase().includes(q))return;let btn=document.createElement('button');btn.innerHTML='<span class=mat><em>'+String(i+1).padStart(2,'0')+'</em><img alt="" src="'+p.p64+'"></span><strong>'+p.name+'</strong>';btn.onclick=()=>showInfo(p);grid.append(btn);n++})
 count.textContent=n+' / 36 位';if(!n)grid.textContent='找不到角色，請換個名字試試。';if(false)grid.insertAdjacentHTML('beforeend','<div id=badge>36 / 36<br>◆<br>64 PX</div>')}
 findname.oninput=list;newonly.onclick=()=>{fresh=!fresh;newonly.classList.toggle('active',fresh);list()};list()
-for(let i=0;i<4;i++){let label=document.createElement('label'),s=document.createElement('select');label.append('①②③④'[i],s);slots.append(label);s.add(new Option('空位',''));cast.forEach(p=>s.add(new Option(p.name,p.id)));s.onchange=()=>assign(i,s.value);actors.push({i,s})}
+for(let i=0;i<6;i++){let label=document.createElement('label'),s=document.createElement('select');label.append('①②③④⑤⑥'[i],s);slots.append(label);s.add(new Option('空位',''));cast.forEach(p=>s.add(new Option(p.name,p.id)));s.onchange=()=>assign(i,s.value);actors.push({i,s})}
 const motion=new Image(),keys=new Set(),lineup=['kulu','arc','lanlan','zarion',...cast.filter(p=>!initial.includes(p.id)).map(p=>p.id)],clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-const floor=[[350,960],[420,883],[510,803],[587,765],[668,730],[771,730],[799,833],[854,844],[1192,844],[1230,833],[1273,728],[1302,730],[1380,767],[1495,768],[1538,804],[1582,861],[1690,953],[1710,964]]
+const floor=bounds.floor
 function ymin(x){let i=1;while(i<floor.length-1&&x>floor[i][0])i++;let [l,m]=floor[i-1],[r,n]=floor[i];return m+(x-l)*(n-m)/(r-l)}
-function ymax(x){return x>=914&&x<=1132?1029:998}
-function valid(x,y){return x>=350&&x<=1710&&y<=ymax(x)&&y>=ymin(x)}
+function ymax(x){let [l,r,y]=bounds.door;return x>=l&&x<=r?y:bounds.baseY}
+function valid(x,y){return x>=floor[0][0]&&x<=floor.at(-1)[0]&&y<=ymax(x)&&y>=ymin(x)}
 let sel=0,paused=false,time=0,last=0,free=true,marker=null;
 function can(a,x,y){if(routeGuide)return valid(x,y)&&!actors.some(b=>b!==a&&b.p&&b.job&&((x-b.x)/168)**2+((y-b.y)/74)**2<1);if(pair?.phase===1&&a!==pair.a&&a!==pair.b&&Math.abs(y-pair.a.y)<83&&x>pair.l.x-152&&x<pair.r.x+152)return false;return valid(x,y)&&!actors.some(b=>b!==a&&b.p&&((x-b.x)/168)**2+((y-b.y)/74)**2<1)}
 function visible(a,u,v){
@@ -135,7 +200,7 @@ function visible(a,u,v){
  if(f>0&&f<1&&u.y+(v.y-u.y)*f<ymin(x))return false
  }
  const n=Math.ceil(Math.hypot(v.x-u.x,v.y-u.y)/10);for(let j=1;j<=n;j++)if(!can(a,u.x+(v.x-u.x)*j/n,u.y+(v.y-u.y)*j/n))return false;return true}
-const nodes=[];for(let x=354;x<1710;x+=38)for(let y=732;y<=1029;y+=24)if(valid(x,y))nodes.push({x,y})
+const nodes=[];for(let x=floor[0][0]+4;x<floor.at(-1)[0];x+=38)for(let y=Math.min(...floor.map(pt=>pt[1]))+4;y<=Math.max(bounds.baseY,bounds.door[2]);y+=24)if(valid(x,y))nodes.push({x,y})
 const distance=(a,b)=>Math.hypot(a.x-b.x,(a.y-b.y)*1.55)
 for(let p of nodes)p.near=nodes.filter(q=>Math.abs(q.x-p.x)<=38&&Math.abs(q.y-p.y)<=24&&p!==q)
 function route(a,t){
@@ -153,7 +218,7 @@ function route(a,t){
  return result
 }
 function plan(a,x,y,manual=false){if(manual)directInput();
- x=clamp(x,351,1709);y=clamp(y,ymin(x)+1,ymax(x)-1);a.goal={x,y};a.path=route(a,a.goal);a.retries=0;a.manual=manual
+ x=clamp(x,floor[0][0]+1,floor.at(-1)[0]-1);y=clamp(y,ymin(x)+1,ymax(x)-1);a.goal={x,y};a.path=route(a,a.goal);a.retries=0;a.manual=manual
  if(manual){sel=a.i;marker={...(a.path.at(-1)||a),until:time+1.2};a.next=time+7}
 }
 function stand(a){a.path=[];a.moving=false;a.next=time+(a.manual?7:1.4+Math.random()*3.1);a.idle=time;a.manual=false;a.face=0}
@@ -165,7 +230,7 @@ function step(a,dt){
  if(!t){
   if(a.moving)stand(a)
   if(free&&!a.join&&time>a.next&&!jobs().some(q=>q.job.phase==="go"||q.job.phase==="exit")&&!(pair&&pair.phase<=0)){
-   let options=nodes.filter(q=>{let d=distance(q,a);return d>260&&d<990&&can(a,q.x,q.y)&&!actors.some(b=>b!==a&&b.path?.length&&distance(b.path.at(-1),q)<215)})
+   let options=nodes.filter(q=>{let d=distance(q,a);return d>260&&d<990&&can(a,q.x,q.y)&&!reserved(a,[q.x,q.y])&&!inDoorway(a,q)&&!actors.some(b=>b!==a&&b.path?.length&&distance(b.path.at(-1),q)<215)})
    let q=options[Math.floor(Math.random()*options.length)];if(q)plan(a,q.x,q.y);a.next=time+2
   }
   return
@@ -183,11 +248,13 @@ function step(a,dt){
  if(Math.abs(dx)>2)a.flip=dx<0
  a.face=Math.abs(dy)*1.52>Math.abs(dx)?(dy<0?1:0):(dx<0?3:2)
 }
-function tick(dt){if(paused||!ready)return;time+=dt;for(let a of actors)step(a,dt);runHome(dt);if(!jobs().length&&!pendingPair)socialize()}
-function loop(ms){let dt=Math.min(.05,(ms-last)/1000);last=ms;if(!room.hidden&&!paused&&ready){tick(slow?dt/2:dt);draw()}requestAnimationFrame(loop)}
+function tick(dt){if(paused||!ready)return;time+=dt;tickWorld(dt);for(let a of actors)step(a,dt);runHome(dt);if(!jobs().length&&!pendingPair)socialize()}
+function loop(ms){let gap=ms-last,dt=Math.min(.05,gap/1000);last=ms;if(!room.hidden&&!paused&&ready){let started=performance.now();tick(slow?dt/2:dt);draw();profile(gap,performance.now()-started)}requestAnimationFrame(loop)}
 function selectActor(i){sel=i;controls();actors.forEach(a=>a.s.style.borderColor=a.i==i?'#ffbf62':'');let a=actors[i];control.textContent=a?.p?(a.p.name+(a.idx<0?' · 空位':' · 已選取')):'空位'}
-function assign(i,id){if(pair)cancelPair();let a=actors[i];a.waitTask=null;unassign(a);a.s.value=id;a.p=cast.find(p=>p.id==id);a.idx=lineup.indexOf(id);prepLife(a.p);if(a.p&&!a.p.sheet.src)a.p.sheet.src=a.p.frames;a.flip=pos[i][2];a.dist=0;a.speed=[129,113,140,119][i];a.retry=0;a.manual=false;stand(a);a.next=time+0.55+i*.64;a.idle=time-i*.43;selectActor(i);draw()}
-function reset(){restoreRoom();homeCount=0;batchIndex=0;nextset.textContent='換一組';zoomed=false;zoom.textContent='近看';zoom.classList.remove('active');slow=false;slowbtn.classList.remove('active');slowbtn.textContent='速度　1×';cancelPair();lockUntil=0;setAuto(true);actors.forEach((a,i)=>{[a.x,a.y]=pos[i];assign(i,initial[i])});marker=null;selectActor(0);setMode(true);pause(false)}
+function assign(i,id){if(pair)cancelPair();let a=actors[i];if(!a)return;a.waitTask=null;a.speech=null;a.shock=null;if(!settingUp)pendingPair=null
+ if(a.job)a.job.interrupted=true
+ unassign(a);a.s.value=id;a.p=cast.find(p=>p.id==id);a.idx=lineup.indexOf(id);prepLife(a.p);if(a.p&&!a.p.sheet.src)a.p.sheet.src=a.p.frames;a.flip=pos[i][2];a.dist=0;a.speed=[129,113,140,119,123,117][i];a.retry=0;a.manual=false;stand(a);a.next=time+0.55+i*.64;a.idle=time-i*.43;selectActor(i);draw()}
+function reset(){setRoster(capacity,scene.roster,true)}
 restore.onclick=reset;place.onclick=()=>{assign(+slot.value,chosen.id);detail.close();tab(true);window.scrollTo(0,0)}
 function setMode(v){free=v;wander.classList.toggle('active',free);idle.classList.toggle('active',!free);if(!v){cancelPair();stopAll();for(const a of actors)if(!a.job)stand(a)}controls()}
 function pause(v){paused=v;audioTick();stopbtn.textContent=v?'繼續':'暫停';draw()}
@@ -197,25 +264,26 @@ stopbtn.onclick=()=>pause(!paused)
 function frame(a){if(a.moving)return 6+(Math.floor(a.dist/(a.face<2?9:12))%8)
 let ms=(time-a.idle)*1000%2580;return ms<480?0:ms<810?1:ms<1260?2:ms<1650?3:ms<2460?4:5}
 function draw(clear=false,ui=true){
- if(!ready)return;ctx.clearRect(0,0,2048,1152);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';let z=Math.min(2048/bg.width,1152/bg.height);if(!clear)ctx.drawImage(bg,(2048-z*bg.width)/2,(1152-z*bg.height)/2,z*bg.width,z*bg.height)
+ if(!ready||settingUp)return;ctx.clearRect(0,0,worldW,worldH);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';let z=Math.min(worldW/bg.width,worldH/bg.height);if(!clear)ctx.drawImage(bg,(worldW-z*bg.width)/2,(worldH-z*bg.height)/2,z*bg.width,z*bg.height)
  if(ui&&marker&&marker.until>time){ctx.strokeStyle='#ffe7a8';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(marker.x,marker.y,28,10,0,0,Math.PI*2);ctx.stroke()}
  ctx.imageSmoothingEnabled=false; if(!clear)worldBase()
  for(let a of [...actors].sort((a,b)=>a.y+(a.social?.dy||0)+Number(!!a.social?.top)*3-b.y-(b.social?.dy||0)-Number(!!b.social?.top)*3)){
- if(!a.p)continue;let z=clockPose(a),im=a.p.sprite,h=z.h||heightAt(a.y),w=Math.round(h*im.width/64)
+ if(!a.p)continue;let z=rhythmPose(a)||clockPose(a),im=a.p.sprite,h=z.h||heightAt(a.y),w=Math.round(h*im.width/64)
  a.w=w;a.h=h;ctx.save();ctx.translate(Math.round(a.x+(a.social?.dx||z.dx||0)),Math.round(a.y+(a.social?.dy||z.dy||0)));ctx.save();if(z.chair&&a.y<715)ctx.translate(0,-56);ctx.scale(1,.21);let g=ctx.createRadialGradient(0,0,0,0,0,h*.34);g.addColorStop(0,'#271312d9');g.addColorStop(.53,'#3618116b');g.addColorStop(1,'#341b1200');ctx.fillStyle=g;ctx.fillRect(-h,-h,2*h,2*h);ctx.restore()
  if(!z.kind||!drawLife(a,h,z))showFrame(a,h)
  ctx.restore()
- if(!clear&&z.fx)actorFX(a,z)
+ if(!clear&&z.fx)actorFX(a,z);if(!clear)reaction(a)
  if(!clear&&a.y<797)tableFront()
  }
  if(!clear)lights()
  decorate(ui);if(ui)updateUI()
 }
-function xy(e){let r=stage.getBoundingClientRect();let [x,y,w,h]=viewport||[0,0,2048,1152];return [x+(e.clientX-r.left)*w/r.width,y+(e.clientY-r.top)*h/r.height]}
+function xy(e){let r=stage.getBoundingClientRect();let [x,y,w,h]=viewport||[0,0,worldW,worldH];return [x+(e.clientX-r.left)*w/r.width,y+(e.clientY-r.top)*h/r.height]}
 stage.onpointerdown=e=>{
+ if(dragStart(e))return
  let [x,y]=xy(e),k=hitObject(x,y)
  let a=[...actors].sort((a,b)=>b.y-a.y).find(a=>a.p&&Math.abs(a.x+(a.social?.dx||0)-x)<a.h*.31&&y>a.y-a.h&&y<a.y)
- if((pinMode||!a)&&k&&!pairTabOpen&&bg.src===mainRoom){hoverId='';sceneRequest(actors[sel],k,true,invite.value);draw();return}
+ if((pinMode||!a)&&k&&!pairTabOpen&&isDefaultRoom()){hoverId='';requestObject(actors[sel],k,invite.value,true);draw();return}
  if(a){selectActor(a.i);focusActor=a.job?a:null;hold={a,x,y,dx:a.x-x,dy:a.y-y};stage.setPointerCapture(e.pointerId);updateUI(true);return}
  a=actors[sel];if(a?.p)goTo(a,x,y)
 }
@@ -224,28 +292,31 @@ function goTo(a,x,y){
  directInput()
  if(a.job){a.waitTask=run;leave(a,true);pause(false)}else run()
 }
-stage.onpointermove=e=>{let [x,y]=xy(e);if(!hold){let id=hitObject(x,y)
- if(hoverId!==id){hoverId=pairTabOpen||bg.src!==mainRoom?'':id;stage.style.cursor=hoverId?'pointer':'grab';if(paused)draw()}
+stage.onpointermove=e=>{if(panDrag(e))return;let [x,y]=xy(e);if(!hold){let id=hitObject(x,y)
+ if(hoverId!==id){hoverId=pairTabOpen||!isDefaultRoom()?'':id;stage.style.cursor=hoverId?'pointer':'grab';if(paused)draw()}
  return}
  if(Math.hypot(x-hold.x,y-hold.y)>10)hold.move=true}
 stage.onpointerleave=()=>{hoverId='';if(paused)draw()}
-stage.onpointerup=e=>{
+stage.onpointerup=e=>{if(grab){grab=null;stage.style.cursor="grab";return}
  if(!hold)return;let {a,move,dx,dy}=hold,[x,y]=xy(e);hold=null
  if(move)goTo(a,x+dx,y+dy);else if(!a.job&&!a.social&&!a.join){stand(a);a.next=time+7}
  draw()
 }
-stage.onpointercancel=()=>hold=null
+stage.onpointercancel=()=>{hold=null;grab=null}
 window.onkeydown=e=>{if(room.hidden||e.target.matches('select,input')||!e.key.startsWith('Arrow'))return;e.preventDefault();directInput();let a=actors[sel];if(a.job){a.waitTask=null;leave(a,true)}keys.add(e.key);if(paused)pause(false)}
 
 window.onkeyup=e=>keys.delete(e.key);window.onblur=()=>keys.clear()
 actors.forEach(a=>{a.s.onfocus=()=>selectActor(a.i);a.s.onchange=()=>{assign(a.i,a.s.value);a.s.blur()}})
-homebg.onclick=async()=>{bg.src=mainRoom;await bg.decode();roomfile.value="";draw();hint.textContent="已還原指定客廳。"};roomfile.onchange=async()=>{if(!roomfile.files[0])return;const url=URL.createObjectURL(roomfile.files[0]);try{let temp=new Image();temp.src=url;await temp.decode();bg.src=url;await bg.decode();draw();hint.textContent='已載入本機圖片。行走範圍仍依野性之聲客廳配置。'}catch{hint.textContent='圖片無法載入。'}finally{URL.revokeObjectURL(url)}}
+homebg.onclick=async()=>{verifiedRoom=false;sceneKey=scene.id;bg.src=mainRoom;await bg.decode();validateRoom();roomfile.value="";draw();hint.textContent="已還原指定客廳。"};roomfile.onchange=async()=>{if(!roomfile.files[0])return;const url=URL.createObjectURL(roomfile.files[0]);try{let temp=new Image();temp.src=url;await temp.decode();verifiedRoom=false;hoverId='';sceneKey='custom';bg.src=url;await bg.decode();draw();hint.textContent='已載入本機圖片。行走範圍仍依野性之聲客廳配置。'}catch{hint.textContent='圖片無法載入。'}finally{URL.revokeObjectURL(url)}}
 function saveAs(clear){draw(clear,false);let l=document.createElement('a');l.download=clear?'人物.png':'客廳合照.png';l.href=stage.toDataURL();l.click();draw()}
 save.onclick=()=>saveAs(false);layer.onclick=()=>saveAs(true);
 
 const social=new Image(),talkNames=['打招呼','交談','表情反應','拍肩','抱抱','準備較勁','轉頭不理','鼓勵'],feelNames=['自然','開心','生氣','難過','驚訝']
-const label=a=>'①②③④'[a.i]+' '+(a.p?.name||'空位')
+const label=a=>'①②③④⑤⑥'[a.i]+' '+(a.p?.name||'空位')
 let auto=true,pair=null,when=1.3,done=0,failed=0,previous='',lockUntil=0
+
+
+// social.js
 function controls(){
  let was=partner.value
  lead.replaceChildren();partner.replaceChildren()
@@ -331,7 +402,7 @@ function socialize(){
   }
   when=time+1.2
   for(let {a,b,key} of opts.sort((p,q)=>p.z-q.z)){
-   let g=Math.floor(Math.random()*8)
+   let g=chooseSocial(a,b)
    if(begin(a,b,g,g==0?1:Math.floor(Math.random()*5),false)){previous=key;break}
   }
   return
@@ -371,7 +442,7 @@ function socialize(){
  let d=time-pair.start,[role,other,period,steps]=seq[act]
  let count=act===1?4:act<3?2:1,turn=Math.floor(d/period)
  if(turn>=count){done++;cancelPair();return}
- if(!pair.lines)pair.lines=dialogue.pairs[a.p.id+'/'+b.p.id]||(act===1?dialogue.topics[topicCursor++%dialogue.topics.length]:dialogue.short[act])
+ if(!pair.lines)pair.lines=directed(a,b,act)||dialogue.pairs[a.p.id+'/'+b.p.id]||(act===1?dialogue.topics[topicCursor++%dialogue.topics.length]:dialogue.short[act])
  let t=d/period-turn, beat=Math.min(steps.length-1,Math.floor(t*steps.length)),j=steps[beat]
  let rightNow=act<3?turn%2: +(t>.56),speaker=rightNow?b:a
  const scale=heightAt((a.y+b.y)/2)/64
@@ -390,6 +461,7 @@ function socialize(){
   if(['wave','talk','react'].includes(pose))pose+='_'+['calm','joy','anger','sad','surprise'][m]
   let dx=close*(r.x-l.x-gap*scale)*.5*(p===l?1:-1)
   let dy=close*((a.y+b.y)*.5-p.y+(act===4&&p===a?2*scale:0))
+  ;[pose,fr,m]=pairGesture(p,act,pose,fr,m,turn,t,speaker===p,a,b)
   p.social={pose,j:fr,act,m,dx,dy,active:speaker===p,msg:p===speaker?text:'',top:p===a&&(act===3||act===4)}
  }
  let title=a.p.name+' × '+b.p.name+'　·　'+talkNames[act]
@@ -404,16 +476,14 @@ let topicCursor=0,batchIndex=0,zoomed=false,slow=false
 const heightAt=y=>Math.round(231+47*clamp((y-730)/300,0,1))
 const guests=lineup.slice(4)
 nextset.onclick=()=>{
- const members=guests.slice(batchIndex*4,batchIndex*4+4)
- cancelPair();restoreRoom()
- actors.forEach((a,i)=>{[a.x,a.y]=pos[i];assign(i,members[i])})
- selectActor(0);partner.value=1;pause(false);setMode(true);batchIndex=(batchIndex+1)%8
- nextset.textContent='換一組　'+(batchIndex||8)+'/8';when=time+2.5
+ let n=batchIndex,ids=Array.from({length:capacity},(_,i)=>guests[(n*capacity+i)%guests.length])
+ setRoster(capacity,ids,false);batchIndex=(n+1)%Math.ceil(guests.length/capacity)
+ nextset.textContent='換一組　'+(n+1)+'/'+Math.ceil(guests.length/capacity)
 }
 slowbtn.onclick=()=>{slow=!slow;slowbtn.textContent=slow?'速度　½×':'速度　1×';slowbtn.classList.toggle('active',slow)}
 zoom.onclick=()=>{zoomed=!zoomed;zoom.classList.toggle('active',zoomed);zoom.textContent=zoomed?'看全景':'近看';draw()}
 function showFrame(a,h){
- const s=a.social,p=a.p,f=frame(a),v=p.id==='veil'&&a.flip
+ const s=a.social||surprised(a)||speechPose(a),p=a.p,f=frame(a),v=p.id==='veil'&&a.flip
  if(a.idx<4&&!s){
   if(a.face==0&&a.flip)ctx.scale(-1,1)
   ctx.drawImage(motion,88*f,72*(a.idx*4+a.face),88,72,-Math.round(44*h/64),-Math.round(69*h/64),Math.round(88*h/64),Math.round(72*h/64))
@@ -430,22 +500,19 @@ function decorate(ui){
  if(!ui)return
  let leadAct=focusActor?.job?focusActor:jobs()[0]
  let focus=leadAct?actors.filter(q=>q.job&&sameGroup(q,leadAct)):pair?.phase===1?[pair.a,pair.b]:[actors[sel],actors[+partner.value]].filter(a=>a?.p)
- if(zoomed&&focus.length){
- let xmin=Math.min(...focus.map(q=>q.x)),xmax=Math.max(...focus.map(q=>q.x)),cy=focus.reduce((u,v)=>u+v.y,0)/focus.length-175
- let w=Math.min(2048,Math.max(920,xmax-xmin+565)),h=w*9/16
- viewport=[clamp((xmin+xmax-w)/2,0,2048-w),clamp(cy-h/2,0,1152-h),w,h]
- }
+ if(zoomed)viewport=manualCam||fitView(focus)
+ stageFoot()
  for(let a of actors)if(a.social?.msg)signal(a)
  let msg=conversation()
  if(msg)signal(msg.actor,{msg:msg.text,m:msg.actor.job?.lead?0:1,dx:0,dy:0})
- if(pinMode||hoverId)highlight()
- if(viewport){ctx.imageSmoothingEnabled=false;ctx.drawImage(stage,...viewport,0,0,2048,1152)}
+ if((pinMode||hoverId)&&isDefaultRoom())highlight()
+ if(viewport){ctx.imageSmoothingEnabled=false;ctx.drawImage(stage,...viewport,0,0,worldW,worldH)}
 }
 function signal(p,adHoc){
  let s=adHoc||p.social,text=s.msg
  ctx.save();ctx.font='bold 34px "Noto Sans CJK TC", sans-serif'
  let w=Math.max(115,Math.ceil(ctx.measureText(text).width)+54),y=p.y+s.dy-p.h-67
- let x=p.x+s.dx,l=viewport?viewport[0]+16:15,r=viewport?viewport[0]+viewport[2]-16:2033,u=clamp(x+(p.job?.k==='lamp'?-121:p.job?.k==='tv'&&!isSofa(p.job)?66:0),l+w/2,r-w/2)
+ let x=p.x+s.dx,l=viewport?viewport[0]+16:15,r=viewport?viewport[0]+viewport[2]-16:worldW-15,u=clamp(x+(p.job?.k==='lamp'?-121:p.job?.k==='tv'&&!isSofa(p.job)?66:0),l+w/2,r-w/2)
  ctx.fillStyle='#271e26ab';ctx.beginPath();ctx.roundRect(u-w/2-2,y-29,w+4,67,22);ctx.fill()
  ctx.fillStyle=['#fff8e8','#ffe8b6','#ffb298','#cce7f9','#edd5ff'][s.m]
  ctx.beginPath();ctx.roundRect(u-w/2,y-30,w,62,21);ctx.fill()
@@ -453,7 +520,9 @@ function signal(p,adHoc){
  ctx.fillStyle='#2b2128';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,u,y+1);ctx.restore()
 }
 
-const {spots,seats}={"spots":{"guitar":{"name":"彈吉他","at":[646,771],"spot":[529,574],"rect":[487,473,164,238],"flip":true,"sec":10.4,"talk":["來試一小段。","這段我喜歡！","副歌一起？","好啊，算我一個。"]},"sofa":{"name":"坐沙發","at":[755,765],"spot":[1023,576],"rect":[828,528,397,134],"sec":15,"talk":["終於可以坐一下了。","旁邊還有位子嗎？","來，這邊。","好舒服……"]},"record":{"name":"放唱片","off":"停唱片","at":[1508,787],"spot":[1701,589],"rect":[1620,506,205,167],"sec":10.4,"talk":["想聽點輕鬆的。","這個節奏不錯。","換你選下一張。","好，聽完這面再換。"]},"tv":{"name":"開電視","off":"關電視","at":[554,881],"spot":[345,596],"rect":[260,491,159,245],"flip":true,"sec":13,"talk":["看看今天播什麼。","等我，我也要看。","海上的風好像很大。","那條小船好厲害。"]},"amp":{"name":"開音箱","off":"關音箱","at":[416,965],"spot":[234,867],"rect":[151,795,155,194],"flip":true,"sec":4,"talk":["音箱接好了。","試一下音量？","再彈幾個和弦吧。","這樣剛剛好。"]},"lamp":{"name":"關燈","off":"開燈","at":[1494,773],"spot":[1573,507],"rect":[1525,453,101,209],"sec":3.4,"talk":["燈調暗一點吧。","這樣剛剛好。"]},"coffee":{"name":"喝咖啡","at":[1290,767],"spot":[1055,654],"rect":[1008,620,65,101],"sec":12.6,"talk":["還好，咖啡還熱著。","聞起來好香。","要不要也泡一杯？","好，等等換我來泡。"]},"window":{"name":"看窗外","at":[755,735],"spot":[838,411],"rect":[676,303,339,223],"sec":8.8,"talk":["你看，窗外！","那隻小鳥又來啦。","牠在看我們嗎？","可能在找早餐吧。"]},"book":{"name":"翻書","at":[1290,767],"spot":[1129,683],"rect":[1074,639,101,82],"sec":13.6,"talk":["我上次看到哪了……","書籤在後面那頁。","啊，找到了！","看完借我。"]},"plant":{"name":"澆水","at":[1618,943],"spot":[1851,850],"rect":[1768,738,159,265],"sec":6.8,"talk":["土有點乾了。","慢慢澆，別灑了。","這裡長新葉了！","真的耶。"]}},"seats":[{"at":[753,775],"lane":[[759,734],[795,706],[928,703]],"flip":false},{"at":[1295,777],"lane":[[1283,736],[1252,706],[1111,703]],"flip":true}]},lifeMeta={"size":[96,76],"anchor":[48,70],"columns":10,"clips":{"seat":{"start":0,"count":6},"sitdown":{"start":6,"count":4},"gaze":{"start":10,"count":6},"groove":{"start":16,"count":8},"clap":{"start":24,"count":6},"touchMid":{"start":30,"count":6},"touchHigh":{"start":36,"count":6},"touchLow":{"start":42,"count":6},"touchLamp":{"start":48,"count":6},"tv":{"start":54,"count":6},"play":{"start":60,"count":8},"sip":{"start":68,"count":8},"read":{"start":76,"count":8},"water":{"start":84,"count":8},"sofaCup":{"start":92,"count":8},"sofaBook":{"start":100,"count":8},"takeCup":{"start":108,"count":8},"takeBook":{"start":116,"count":8}},"cast":{"arashiyama":"life/arashiyama.png","arc":"life/arc.png","area":"life/area.png","chitar":"life/chitar.png","doutou":"life/doutou.png","electric":"life/electric.png","haosuke":"life/haosuke.png","horse":"life/horse.png","igarashi":"life/igarashi.png","jareth":"life/jareth.png","kage":"life/kage.png","kaiden":"life/kaiden.png","kang":"life/kang.png","kokumei":"life/kokumei.png","koushou":"life/koushou.png","kulu":"life/kulu.png","kuzure":"life/kuzure.png","lanlan":"life/lanlan.png","lie":"life/lie.png","luzi":"life/luzi.png","osae":"life/osae.png","owl":"life/owl.png","proto":"life/proto.png","roar":"life/roar.png","rofena":"life/rofena.png","rub":"life/rub.png","sugar":"life/sugar.png","takawa":"life/takawa.png","teiner":"life/teiner.png","tia":"life/tia.png","ultima":"life/ultima.png","veil":"life/veil.png","volt":"life/volt.png","wakima":"life/wakima.png","zarion":"life/zarion.png","zoma":"life/zoma.png"}},lifeSource={"arashiyama":"assets/life/arashiyama.png","arc":"assets/life/arc.png","area":"assets/life/area.png","chitar":"assets/life/chitar.png","doutou":"assets/life/doutou.png","electric":"assets/life/electric.png","haosuke":"assets/life/haosuke.png","horse":"assets/life/horse.png","igarashi":"assets/life/igarashi.png","jareth":"assets/life/jareth.png","kage":"assets/life/kage.png","kaiden":"assets/life/kaiden.png","kang":"assets/life/kang.png","kokumei":"assets/life/kokumei.png","koushou":"assets/life/koushou.png","kulu":"assets/life/kulu.png","kuzure":"assets/life/kuzure.png","lanlan":"assets/life/lanlan.png","lie":"assets/life/lie.png","luzi":"assets/life/luzi.png","osae":"assets/life/osae.png","owl":"assets/life/owl.png","proto":"assets/life/proto.png","roar":"assets/life/roar.png","rofena":"assets/life/rofena.png","rub":"assets/life/rub.png","sugar":"assets/life/sugar.png","takawa":"assets/life/takawa.png","teiner":"assets/life/teiner.png","tia":"assets/life/tia.png","ultima":"assets/life/ultima.png","veil":"assets/life/veil.png","volt":"assets/life/volt.png","wakima":"assets/life/wakima.png","zarion":"assets/life/zarion.png","zoma":"assets/life/zoma.png"},lifeLeft="assets/life/veil_L.png",musicFiles={"guitar":"assets/music/guitar.mp3","record":"assets/music/record.mp3"};
+
+
+// life.js
 // Home activities. Anchors use room pixels. All times are simulation seconds.
 const jobs=()=>actors.filter(a=>a.job)
 const spotNames=Object.keys(spots),seatedKeys=['sofa','coffee','book']
@@ -469,7 +538,7 @@ const nearest=(a,options)=>options.sort((p,q)=>dist(a,p)-dist(a,q))[0]
 const freeSpot=(a,x,y,margin=166)=>valid(x,y)&&actors.every(b=>!b.p||b===a||((b.x-x)/margin)**2+((b.y-y)/74)**2>=1)
 const say=(s,d=3.2)=>{notice=s;noticeUntil=time+d;caption.textContent=s}
 function stationLabel(a){let j=a.job;if(!j)return ''
- return j.lead?({sofa:'一起坐',clap:'聽琴',groove:'跟著節拍',look:'一起看',watch:'一起看',friend:'陪伴',guitar:'試音'}[j.k]||'一起休息'):j.title}
+ return j.lead||!j.title?({sofa:'一起坐',clap:'打拍子',listen:'聆聽',bass:'合奏',groove:'跟著節拍',look:'一起看',watch:'一起看',friend:'陪伴',guitar:'試音'}[j.k]||'一起休息'):j.title}
 const effects={guitar:'play',sofa:'seat',record:'touchHigh',tv:'tv',lamp:'touchLamp',amp:'touchMid',window:'gaze',plant:'water',coffee:'sofaCup',book:'sofaBook',look:'gaze',groove:'groove',clap:'clap',friend:'listen',watch:'seat'}
 const resting=(a)=>a.job&&['settle','use','stay','lift','back'].includes(a.job.phase)
 function held(k){return actors.find(a=>a.job?.k===k&&a.job.carry)}
@@ -477,6 +546,7 @@ function sameGroup(a,b){return a.job&&b.job&&a.job.group===b.job.group}
 function title(a){return a?.p?.name||''}
 function setPhase(a,k){const j=a.job;j.phase=k;j.t0=time;j.slide=null;a.moving=false}
 function restoreRoom(){
+ for(let a of actors){a.shock=null;a.speech=null}chatKey="";chatOwner=null
  for(let a of actors){a.job=null;a.join=false;a.waitTask=null}
  pendingPair=null;focusActor=null;notice='';noticeUntil=0;homeBag=[];chain=0
  roomState={tv:false,record:false,lamp:false,amp:false,lastWater:-99,recordStart:0,nightStart:0}
@@ -485,13 +555,14 @@ function restoreRoom(){
 function unassign(a){
  if(!a?.job)return
  let j=a.job
+ if(j.lead?.job?.partner===a){j.lead.job.partner=null;j.lead.job.waitBand=false;j.lead.job.pairTime=null}
  for(let z of actors)if(z.job?.lead===a){
  z.job.lead=null
- if(j.interrupted||!z.job.started&&z.job.k!=='guitar')leave(z,true)
- else if(z.job.k!=='guitar')z.job.end=Math.min(z.job.end,time+1.25)
+ if(j.interrupted||!z.job.started&&!isInstrument(z.job.k))leave(z,true)
+ else if(!isInstrument(z.job.k))z.job.end=Math.min(z.job.end,time+1.25)
  }
  if(!valid(a.x,a.y)){
- let best=nearest(a,nodes.filter(q=>freeSpot(a,q.x,q.y)))
+ let best=nearest(a,nodes.filter(q=>freeSpot(a,q.x,q.y,168)))
  if(best){a.x=best.x;a.y=best.y}
  }
  a.job=null;a.join=false;stand(a);a.next=time+1.3
@@ -511,6 +582,8 @@ function leave(a,interrupted=false){
  let j=a.job;if(!j)return
  if(interrupted)j.interrupted=true
  if(['putBack','rise','exit'].includes(j.phase))return
+ if(isInstrument(j.k)&&j.returning&&j.end>time)return
+ if(j.phase==='use'&&j.carry&&isInstrument(j.k)){j.end=Math.min(j.end,time+.98);j.returning=true;j.waitBand=false;return}
  if(j.phase==='use'&&j.carry&&(j.k==='coffee'||j.k==='book')){setPhase(a,'putBack');return}
  if(j.phase==='entrance'||isSofa(j)&&j.phase!=='go'){
  if(j.phase==='entrance'){
@@ -521,6 +594,9 @@ function leave(a,interrupted=false){
  finishJob(a)
 }
 let routeGuide=false
+function inDoorway(a,p){
+ return actors.some(b=>a!==b&&isSofa(b.job)&&[seats[b.job.seat].at,...seats[b.job.seat].lane].some(t=>footprints(p.x,p.y,...t)<1.22))
+}
 function yieldTo(walker,guide){
  const t=guide.at(-1)
  function margin(p){
@@ -536,7 +612,7 @@ function yieldTo(walker,guide){
  if(a.path?.length&&margin(a.path.at(-1))>1.18&&a.moving)continue
  let v=[]
  for(let n of nodes){
- if(!freeSpot(a,n.x,n.y,172)||dist(a,n)<18||actors.some(o=>o!==a&&o.p&&o.path.length&&dist(o.path.at(-1),n)<174))continue
+ if(!freeSpot(a,n.x,n.y,172)||reserved(a,[n.x,n.y])||inDoorway(a,n)||dist(a,n)<18||actors.some(o=>o!==a&&o.p&&o.path.length&&dist(o.path.at(-1),n)<174))continue
  let d=margin(n)
  if(d<1.04)continue
  let score=dist(a,n)+Math.max(0,1.3-d)*260+Math.max(0,210-dist(n,t))*1.2
@@ -592,30 +668,37 @@ function addJob(a,k,opt={}){
  let dest=opt.at||spots[k]?.at
  if(chair==null&&!dest)return false
  if(a.job)return false
+ if(k!=='sofa'&&spots[k]&&occupied(k,a))return false
+ if(reserved(a,chair==null?dest:seats[chair].at))return false
  a.job=j;a.join=true;a.manual=false;a.path=[];a.social=null;a.retry=0;a.retries=0;a.face=0
  if(opt.flip!=null)j.faceLeft=opt.flip
  if(chair!=null)planSeat(a,j,chair);else startPath(a,j,dest)
- if(!lead){stats.start++;focusActor=a}
+ if(!lead){stats.start++;focusActor=a;roomEvent(title(a)+' · '+objName(k))}
  return true
 }
 function inviteFor(a){
  let j=a.job,k=j.k
  if(j.reply||j.choice==='solo'||j.wasOff||!a.p)return
+ if(isMusic(k)){
+  j.reply=true;j.invitedBand=true
+  let who=['auto','group'].includes(j.choice)?null:actors[+j.choice]
+  bandInvite(a,who);return
+ }
  j.reply=true
  if(j.choice==='auto'&&!j.manual&&Math.random()>.72)return
  let opt={lead:a,manual:j.manual},kind
  if(['coffee','book','sofa'].includes(k)){kind='sofa';opt.prefer=1-j.seat}
  if(k==='sofa'&&!j.manual&&opt.prefer===1&&Math.random()<.55)kind=roomState.tv?'watch':Math.random()<.5?'book':'coffee'
  if(k==='tv'){kind='watch';opt.prefer=1}
- if(k==='guitar'){kind='clap';opt.at=[950,879];opt.flip=true}
- if(k==='record'){kind='groove';opt.at=[1190,920];opt.flip=false}
+ 
+ 
  if(k==='window'){kind='look';opt.at=[565,813];opt.flip=false}
  if(k==='plant'){kind='friend';opt.at=[1395,935];opt.flip=false}
- if(k==='amp'){kind='guitar';opt.at=[646,771];opt.flip=true}
+ if(k==='amp'){kind='guitar';opt.at=spots.guitar.at;opt.flip=true}
  if(k==='lamp'&&j.choice!='auto'){kind='friend';opt.at=[1214,910];opt.flip=false}
  if(!kind)return
  let t=opt.at||seats[opt.prefer]?.at||[1040,880]
- let people=actors.filter(o=>o!==a&&o.p&&!o.job&&!o.join&&!o.manual&&(j.choice==='auto'||+j.choice===o.i))
+ let people=actors.filter(o=>o!==a&&o.p&&!o.job&&!o.join&&!o.manual&&(['auto','group'].includes(j.choice)||+j.choice===o.i))
  let b=nearest(loc(...t),people)
  if(!b||jobs().some(o=>o!==a&&(o.job.k===kind&&kind!=='sofa'||opt.at&&dist(o.job.target,loc(...opt.at))<166)))return
  if(!addJob(b,kind,opt))return
@@ -630,15 +713,21 @@ function beginUse(a){
  if(isSofa(j)){a.flip=k==='watch'||k==='tv'?true:seats[j.seat].flip;j.carry=false}
  if(j.lead&&sameGroup(a,j.lead)){
  stats.joined++;let parent=j.lead.job
- parent.pairTime=time
- if(parent.started){parent.end=Math.max(parent.end||0,time+(parent.k=='guitar'?4:7))}
+ if(!parent.pairTime||parent.partner===a)parent.pairTime=time
+ if(parent.started&&!isMusic(parent.k)){parent.end=Math.max(parent.end||0,time+7)}
  if(isSofa(j)&&isSofa(parent)&&parent.k!=='tv'&&k!=='watch'){j.lead.flip=parent.seat===1;a.flip=j.seat===1}
  }
  if(!j.lead&&j.partner&&sameGroup(a,j.partner)&&j.partner.job.started)j.pairTime=time
  j.end=time+j.sec
- if(j.lead&&k!=='guitar')j.end=Math.max(time+5,(j.lead.job?.end||time+9)-.45)
+ if(j.lead&&!isInstrument(k))j.end=isMusic(j.lead.job.k)?Math.max(time+1.5,j.lead.job.end-.1):Math.max(time+5,(j.lead.job?.end||time+9)-.45)
  if(!j.lead&&!j.switched&&['tv','lamp','amp','record'].includes(k)){j.wasOff=roomState[k];if(j.wasOff&&k!=='lamp'||k==='lamp')j.end=time+3.2}
- if(j.reply&&k==='guitar')j.end=time+10.4
+ if(isInstrument(k)){
+ j.end=time+j.sec
+ if(j.lead&&isInstrument(j.lead.job?.k)){
+ let stop=Math.max(time+6.8,j.lead.job.end)
+ j.lead.job.end=stop;j.end=stop;j.lead.job.waitBand=false
+ j.lead.job.pairTime=time}
+ }
 }
 function arrive(a){
  let j=a.job;a.path=[];a.face=0;a.moving=false
@@ -647,7 +736,7 @@ function arrive(a){
 }
 function sceneRequest(a,k,manual=true,choice='auto'){
  if(!a?.p||!spots[k]){if(manual)say('請先選一位角色。');return false}
- if(manual){if(pair)cancelPair();pendingPair=null;lockUntil=time+4;pause(false)}
+ if(manual){a.speech=null;if(pair)cancelPair();pendingPair=null;lockUntil=time+4;pause(false)}
  if(a.job){
  if(!manual)return false
  if(a.job.k===k&&!['amp','tv','lamp','record'].includes(k)){a.waitTask=null;leave(a,true);say(title(a)+' 準備收尾。');return true}
@@ -659,9 +748,9 @@ function sceneRequest(a,k,manual=true,choice='auto'){
  }
  const conflict=jobs().find(b=>b!==a&&(b.job.k===k&&k!=='sofa'||!seatedKeys.includes(k)&&dist(b.job.target,loc(...spots[k].at))<163))
  if(conflict){
- if(manual&&!conflict.job.manual&&!isSofa(conflict.job)){leave(conflict,true)}
+ if(manual&&!conflict.job.manual&&!isSofa(conflict.job)&&!isInstrument(conflict.job.k)){leave(conflict,true)}
  else{if(manual)say(title(conflict)+' 正在這裡，等一下再試。');return false}}
- if(!addJob(a,k,{manual,choice})){if(manual)say('沙發已經有人了。');return false}
+ if(!addJob(a,k,{manual,choice})){if(manual)say(seatedKeys.includes(k)?'沙發已經有人了。':'位置已經有人，稍後再試。');return false}
  if(manual){say(title(a)+'　·　'+objName(k),1.6);a.job.manual=true}
  return true
 }
@@ -673,7 +762,7 @@ function clearView(a){
  function blocks(p,u){return p.y>u.y+24&&p.y<u.y+255&&Math.abs(p.x-u.x)<155}
  for(let b of actors){
  if(!b.p||b.job||b.manual||b.join||b.social||b.path.length||!blocks(b,point(a)))continue
- let v=nodes.filter(p=>freeSpot(b,p.x,p.y,175)&&!busy.some(u=>blocks(p,u))&&!actors.some(o=>o!==b&&o.p&&o.path.length&&dist(p,o.path.at(-1))<170)&&!jobs().some(o=>o.job.seat!=null&&dist(p,loc(...seats[o.job.seat].at))<165))
+ let v=nodes.filter(p=>!inDoorway(b,p)&&!reserved(b,[p.x,p.y])&&freeSpot(b,p.x,p.y,175)&&!busy.some(u=>blocks(p,u))&&!actors.some(o=>o!==b&&o.p&&o.path.length&&dist(p,o.path.at(-1))<170)&&!jobs().some(o=>o.job.seat!=null&&dist(p,loc(...seats[o.job.seat].at))<165))
  v.sort((p,q)=>dist(b,p)-dist(b,q));let n=v.find(p=>visible(b,b,p))
  if(n){b.goal=n;b.path=[n];b.retry=0;b.retries=0;b.next=time+3.5}}
 }
@@ -698,6 +787,13 @@ function updateJob(a,dt){
  if(gap<1.4&&freeSpot(a,t.x,t.y,168)){a.x=t.x;a.y=t.y;arrive(a);return}
  if(gap<j.progress-3){j.progress=gap;j.last=time}
  if(d>16||time-j.last>7.5){finishJob(a,true);return}
+ // At a single-file corner the occupant may have no route out past the arriving actor.
+ // Step back first, then re-plan the original request. Never teleport through the blocker.
+ if(time-j.last>1.95&&!j.backedOff&&actors.some(b=>a!==b&&b.p&&!b.job&&!b.join&&!b.manual&&footprints(b.x,b.y,t.x,t.y)<1.1)){
+   const routes=nodes.filter(q=>dist(a,q)<318&&dist(a,q)>110&&dist(t,q)>240&&q.y>t.y+85&&!inDoorway(a,q)&&!reserved(a,[q.x,q.y])&&visible(a,a,q))
+   const free=nearest(a,routes)
+   if(free){j.backedOff=true;a.path=[free];j.reroute=time+1.45;roomEvent(title(a)+' · 退開讓路')}
+ }
  if(!a.path.length||!a.moving&&time>=j.reroute){if(time>=j.reroute)steer(a,j,true)}
  if(a.path.length&&takeStep(a,a.path[0],dt,205))a.path.shift()
  else if(!a.path.length)a.moving=false
@@ -708,7 +804,7 @@ function updateJob(a,dt){
  if(j.passage<lane.length){
  let goal=loc(...lane[j.passage])
  if(takeStep(a,goal,dt,172,true))j.passage++
- if(!a.moving&&d>.4)yieldTo(a,[a,goal])
+ if(!a.moving&&d>.4){let lane=j.phase==='exit'?j.lane.slice(j.passage):[...j.lane.slice(j.passage),seats[j.seat].at];yieldTo(a,[a,...lane.map(t=>loc(...t))])}
  if(d>10){finishJob(a,true);return}
  }else if(j.phase==='exit'){finishJob(a);return}
  else{a.face=0;a.flip=j.k==='tv'||j.k==='watch'||seats[j.seat].flip;setPhase(a,'settle')}
@@ -726,17 +822,19 @@ function updateJob(a,dt){
  if(k==='book'||k==='coffee')j.carry=d>=.30
  lendAHand(a,j,d)
  if(d>.1&&(!j.clearAt||time>=j.clearAt)){j.clearAt=time+1.2;clearView(a)}
- if(k==='guitar'){
- j.carry=d>.65&&d<9.95
- a.flip=d<.95||d>9.7
+ if(isInstrument(k)){
+ if(j.waitBand&&!j.returning&&j.end-time<1.5&&d<15&&jobs().some(b=>b.job.lead===a&&isInstrument(b.job.k)&&!b.job.started))j.end=time+1.5
+ j.carry=d>=.66&&j.end-time>=.45
+ a.flip=k==='guitar'&&(d<.95||j.end-time<.72)
  }
+ if(!j.returning)expandMusic(a,j,d)
  if(k==='plant'&&d>2&&d<5)roomState.lastWater=time
  if(!j.switched&&['tv','record','amp','lamp'].includes(k)&&d>.81){
- j.switched=true;roomState[k]=!roomState[k];stats.switches++
+ j.switched=true;roomState[k]=!roomState[k];stats.switches++;switchResponse(k,a)
  if(k==='record')roomState.recordStart=time
  if(k==='lamp')roomState.nightStart=time
  }
- if(!j.reply&&!j.lead&&d>1.12)inviteFor(a)
+ if(!j.returning&&!j.reply&&!j.lead&&d>actions.followSeconds)inviteFor(a)
  if(k==='tv'&&!j.wasOff&&j.switched&&!isSofa(j)&&d>2.12&&!j.tried){
  j.tried=true;let c=findSeat('tv',a,0)
  if(c!=null){j.sec=11;planSeat(a,j,c);return}
@@ -747,7 +845,7 @@ function updateJob(a,dt){
  if(j.lead&&!sameGroup(a,j.lead)&&k!=='guitar')j.end=Math.min(j.end,time+1.4)
  if((k==='amp'||k==='lamp')&&d>2.1&&j.partner&&sameGroup(a,j.partner)){a.flip=k==='lamp'}
  if(time>=j.end){
- if(j.partner&&sameGroup(a,j.partner)&&!j.partner.job.started&&d<13.8)return
+ if(!j.returning&&j.partner&&sameGroup(a,j.partner)&&!j.partner.job.started&&d<13.8)return
  leave(a);return}
 }
 function stopAll(){
@@ -761,8 +859,8 @@ function runHome(dt){
  if(!jobs().length&&free&&auto&&time>=nextHome&&time>=lockUntil&&!hold&&!keys.size){
  let set=actors.filter(a=>a.p&&!a.manual&&!a.join)
  if(set.length){
- if(!homeBag.length)homeBag=homeCount===0?['sofa','guitar','plant','record','coffee','window','book','lamp','tv','amp']:spotNames.map(k=>[k,Math.random()]).sort((a,b)=>a[1]-b[1]).map(q=>q[0])
- let key=homeBag.shift(),a=nearest(loc(...spots[key].at),set)
+ if(!homeBag.length)homeBag=schedule()
+ let key=homeBag.shift(),a=priorityActor(key,set)
  if(sceneRequest(a,key,false)){homeCount++;when=time+30}
  }
  nextHome=time+3
@@ -774,6 +872,9 @@ function startPairNow(){
  else begin(...args)
 }
 
+
+
+// visual.js
 const byId=id=>document.getElementById(id)
 const ix=Math.round,pi=Math.PI
 function imageAsset(src){let im=new Image();im.src=src;return im}
@@ -799,10 +900,9 @@ function clockPose(a){
  kind='seat';frame=loop([0,0,1,2,1,0,0,3,4,0,5,1],2.4)
  if(k==='coffee'){let d=t%6.15;kind='sofaCup';frame=d<1.2?0:d<3?[1,2,3,4,5,4,5,6,7][Math.floor((d-1.2)*5)]:0;fx='steam'}
  if(k==='book'){kind='sofaBook';let d=t%4.2;frame=d<2.6?0:Math.min(7,1+Math.floor((d-2.6)*4.6))}
- }else if(k==='guitar'){
- if(t<.67||t>9.95){kind='touchMid';frame=t<.67?Math.min(4,ix(t*7)):clamp(ix((10.4-t)*9),0,4)}
- else{kind='play';frame=loop([0,1,2,3,4,5,6,7],8,Math.max(0,t-1));fx=t>=1&&t<9?'notes':''
- let v=ramp(Math.min((t-.7)/.65,(10-t)/.65));dx=ix(46*v);dy=ix(45*v);h=ix(heightAt(a.y)+8*v)}
+ }else if(isInstrument(k)){
+ let info=instrumentPose(j,t);kind=info.kind;frame=info.frame;dx=info.dx;dy=info.dy;fx=info.fx;h=heightAt(a.y)
+ }else if(k==='listen'){kind='gaze';frame=loop([0,1,2,3,4,5],2)
  }else if(k==='record'){
  if(t<1.87){kind='touchHigh';frame=reach(t)}
  else if(!j.wasOff){kind='groove';frame=loop([0,1,2,3,4,5,6,7],5.33);dx=-ix(48*ramp((t-1.9)*1.7));dy=ix(24*ramp((t-1.9)*1.7))}
@@ -841,7 +941,7 @@ function note(x,y,c,s=4){
  box(x,y+1,s,5*s,'#30182f');box(x,y,3*s,s,'#30182f');box(x-2*s,y+4*s,s*3,s*2,'#30182f')
  box(x+1,y+1,s-1,5*s,c);box(x+1,y,3*s-1,s,c);box(x-2*s+1,y+4*s+1,s*3-1,s*2-2,c)}
 function actorFX(a,z){
- let k=a.job.k,t=time-a.job.t0
+ let t=time-(a.job?.t0??a.speech?.start??time)
  ctx.save();ctx.translate(a.x+z.dx,a.y+z.dy);ctx.scale(a.flip?-1:1,1)
  const s=a.h/64
  if(z.fx==='steam'){
@@ -889,8 +989,8 @@ function cleanTable(){
  poly([[1076,691],[1097,676],[1137,680],[1118,696]],'#546469')})
 }
 function tableFront(){
- if(bg.src!==mainRoom)return
- let table=[[879,722],[878,707],[895,664],[1041,664],[1041,650],[1064,650],[1066,659],[1073,659],[1074,664],[1152,664],[1171,708],[1171,725],[1160,725],[1160,790],[1140,790],[1140,773],[907,773],[907,791],[887,791],[887,725]]
+ if(!isDefaultRoom())return
+ let table=bounds.foreground
  maskPatch(table,()=>{ctx.drawImage(bg,868,644,316,155,868,644,316,155);cleanTable()})
 }
 function tvScreen(){
@@ -923,7 +1023,7 @@ function onGlass(fn){
  ctx.clip();fn();ctx.restore()
 }
 function sky(){
- let dark=roomState.lamp
+ let dark=period()==='night'
  onGlass(()=>{
  if(dark){
  let g=ctx.createLinearGradient(0,300,0,534);g.addColorStop(0,'#182744');g.addColorStop(1,'#605c80');ctx.fillStyle=g;ctx.fillRect(682,300,340,234)
@@ -946,8 +1046,9 @@ function sky(){
  })
 }
 function worldBase(){
- if(bg.src!==mainRoom)return
+ if(!isDefaultRoom())return
  if(held('guitar'))rack()
+ if(held('bass'))darkStand()
  sky()
  if(held('coffee')||held('book'))cleanTable()
  if(roomState.tv)tvScreen()
@@ -961,7 +1062,7 @@ function worldBase(){
  }
  if(roomState.amp){
  box(246,850,7,6,'#b5ff79');glow(250,849,19,'rgba(160,250,90,.36)')
- if(roomState.record||held('guitar'))for(let i=0;i<6;i++)box(236+i*7,876-i*4,4,4+Math.sin(time*14+i)*3,i%2?'#ffce6d':'#ff986b')
+ if(roomState.record||held('guitar')||held('bass'))for(let i=0;i<6;i++)box(236+i*7,876-i*4,4,4+Math.sin(time*14+i)*3,i%2?'#ffce6d':'#ff986b')
  }
  if(roomState.lamp)poly([[1536,535],[1552,476],[1599,476],[1616,537],[1606,543],[1544,543]],'#776551')
  else glow(1575,519,112,'rgba(255,206,116,.26)')
@@ -973,14 +1074,21 @@ function worldBase(){
  ctx.globalAlpha=1
  }}
 function lights(){
- if(!roomState.lamp||bg.src!==mainRoom)return
+ if(!isDefaultRoom())return
+ let dark=roomState.lamp,night=period()==='night',dusk=period()==='dusk'
+ if(!dark&&!night&&!dusk)return
  ctx.save();polyPath([[72,87],[1976,87],[1976,1037],[1192,1037],[1192,1073],[857,1073],[857,1037],[72,1037]]);ctx.clip()
- ctx.fillStyle='rgba(24,25,68,.53)';ctx.fillRect(0,0,2048,1152)
+ ctx.fillStyle=dark?(night?'rgba(20,22,62,.55)':dusk?'rgba(32,29,61,.46)':'rgba(28,30,68,.38)'):night?'rgba(27,26,65,.26)':'rgba(151,65,35,.18)';ctx.fillRect(0,0,2048,1152)
+ if(!dark){glow(1575,539,497,'rgba(255,191,93,.27)');glow(1017,655,395,'rgba(255,174,91,.18)')}
+ if(dusk)glow(817,449,530,'rgba(255,167,74,.34)')
  glow(857,509,418,'rgba(149,198,255,.20)');if(roomState.tv)glow(385,627,350,'rgba(117,200,255,.38)')
  if(roomState.record)glow(1700,598,162,'rgba(255,206,122,.19)')
  ctx.restore()
 }
 
+
+
+// icons.js
 function icon(name){
  const can=document.createElement('canvas');can.width=24;can.height=24
  let g=can.getContext('2d'),ink='#211927',wood='#985034',honey='#f4b467',cream='#fff2cb',mint='#83dac5',blue='#5d97b6',rust='#da7351',grape='#665874',navy='#47395b'
@@ -1004,17 +1112,20 @@ function icon(name){
  return can.toDataURL()
 }
 
+
+
+// front.js
 let uiClock=-1,uiToken='',pairTabOpen=false,inviteToken='',soundOn=false,snd=null,audioGain=null
 const musicSource={},buttons={},faceCache={}
 function audioTick(){
  if(!snd)return
- let audible=soundOn&&!paused&&!room.hidden&&!document.hidden,pl=held('guitar'),playing=pl&&time-pl.job.t0>=1&&time-pl.job.t0<9
+ let audible=soundOn&&!paused&&!room.hidden&&!document.hidden,pl=held('guitar')||held('bass'),playing=pl&&time-pl.job.t0>=1&&pl.job.end-time>1
  for(let k of ['record','guitar']){
  let rec=k==='record',need=audible&&(rec?roomState.record:playing)
  let q=musicSource[k];if(!q||!q.buffer)continue
  if(!need){if(q.node){q.node.stop();q.node=null}continue}
  if(!q.node){
- let node=snd.createBufferSource();node.buffer=q.buffer;node.loop=rec
+ let node=snd.createBufferSource();node.buffer=q.buffer;node.loop=true
  node.connect(q.vol);node.start(0,Math.max(0,(rec?time-roomState.recordStart:time-pl.job.t0-1))%q.buffer.duration);q.node=node}
  let speed=slow?.5:1
  if(q.rate!==speed||q.node.playbackRate.value!==speed){q.rate=speed;q.node.playbackRate.value=speed}
@@ -1034,18 +1145,20 @@ async function voiceToggle(){
  if(soundOn)await snd.resume()
  soundButton.classList.toggle('active',soundOn);soundButton.setAttribute('aria-pressed',soundOn)
  soundButton.textContent=soundOn?'聲音　開':'聲音　關';audioTick()
- if(soundOn&&!roomState.record&&!held('guitar'))say('已開啟聲音，試試彈吉他或放唱片。',2)
+ if(soundOn&&!roomState.record&&!held('guitar')&&!held('bass'))say('已開啟聲音，試試彈吉他或放唱片。',2)
  }catch(e){say('瀏覽器未能啟用聲音，可以繼續看動作。');soundOn=false}
 }
 function conversation(){
+ if(spoken())return spoken()
  let group=jobs().filter(a=>!a.job.lead&&a.job.phase==='use')
  let a=group.find(q=>q.job.helper&&time-q.job.t0<2.3)||group.find(q=>q===focusActor)||group.at(-1)
  if(!a)return
  let j=a.job,b=j.partner,k=j.k,t=time-j.t0
  if(!spots[k])return
  let lines=spots[k].talk
+ if(isInstrument(k)&&b&&b.job&&isInstrument(b.job.k))lines=['你要接哪一段？','我墊底，你先進。','空一拍。','好，一起收！']
  if(j.wasOff)lines=[{tv:'先把電視關了。',amp:'音箱先關掉。',record:'讓耳朵休息一下。',lamp:'開燈囉。'}[k]||'好啦。']
- if(k==='window'&&roomState.lamp)lines=['今晚的星星好多。','那邊還有月亮！','明天應該是晴天吧。','那就出去走走。']
+ if(k==='window'&&period()==='night')lines=['今晚的星星好多。','那邊還有月亮！','明天應該是晴天吧。','那就出去走走。']
  if(k==='sofa'&&b&&sameGroup(a,b)){
  if(b.job.k==='book')lines=['這邊還有位子。','我想把這一章看完。','看到哪裡啦？','剛好到最精彩的地方。']
  if(b.job.k==='coffee')lines=['休息一下吧。','小心，還燙著呢。','聞起來好香。','等會兒也幫你泡一杯。']
@@ -1074,13 +1187,14 @@ function taskText(a){
  return (j.phase==='go'?'前往 · ':'')+stationLabel(a)
 }
 function updateUI(force=false){
+ if(settingUp)return
  if(!force&&time-uiClock<.09&&time>=uiClock&&!paused)return
  uiClock=time
  let a=actors[sel];if(!a)return
- let token=actors.map(q=>q.p?.id||'').join('/')+sel
+ chatSync(a);let token=actors.map(q=>q.p?.id||'').join('/')+sel
  if(token!==inviteToken){
  inviteToken=token;let old=invite.value
- invite.replaceChildren(new Option('自然加入','auto'),new Option('自己一人','solo'))
+ invite.replaceChildren(new Option('自然加入','auto'),new Option('自己一人','solo'),new Option('邀大家加入','group'))
  for(let q of actors)if(q!==a&&q.p)invite.add(new Option(label(q),q.i))
  if(old&&[...invite.options].some(o=>o.value===old))invite.value=old
  chosenName.textContent=title(a)||'空位'
@@ -1097,7 +1211,7 @@ function updateUI(force=false){
  }}
  for(let id of spotNames){
  let btn=buttons[id],lit=jobs().some(q=>q.job.k===id),on=id==='lamp'?!roomState.lamp:!!roomState[id]
- btn.classList.toggle('lit',lit||id===hoverId);btn.classList.toggle('on',on)
+ btn.classList.toggle('lit',lit||id===hoverId||id==='guitar'&&!!occupied('bass'));btn.classList.toggle('on',on)
  btn.disabled=!a.p;let s=objName(id);if(btn.lastChild.textContent!==s)btn.lastChild.textContent=s
  }
  let status=title(a)+'　'+taskText(a)
@@ -1106,14 +1220,15 @@ function updateUI(force=false){
  let talk=conversation()
  if(!pair){let t=time<noticeUntil&&notice?notice:talk?title(talk.actor)+'　「'+talk.text+'」':jobs().length?jobs().map(b=>title(b)+' · '+taskText(b)).join('　／　'):free?(auto?'自由走動中　·　夥伴會自己找事情做':'自由走動中　·　點選家具開始互動'):'原地待機　·　點選家具開始互動'
  if(caption.textContent!==t)caption.textContent=t}
- stopbtn.classList.toggle('paused',paused);audioTick()
+ syncPanel(force);stopbtn.classList.toggle('paused',paused);audioTick()
 }
 function toPane(dual){
+ chatPane.hidden=true;chatTab.classList.remove('active')
  pairTabOpen=dual
  scenePane.hidden=dual;pairPane.hidden=!dual;sceneTab.classList.toggle('active',!dual);pairTab.classList.toggle('active',dual)
 }
 function hitObject(x,y){
- for(let k of ['coffee','book','sofa','record','lamp','guitar','tv','window','plant','amp']){
+ for(let k of ['coffee','book','sofa','record','lamp','bass','guitar','tv','window','plant','amp']){
  let [l,t,w,h]=spots[k].rect,[u,v]=spots[k].spot
  if(pinMode&&Math.hypot(x-u,y-v)<35||x>=l&&x<=l+w&&y>=t&&y<=t+h)return k}
  return ''
@@ -1141,17 +1256,539 @@ function homeInit(){
  })
  for(let id of spotNames){
  let b=document.createElement('button'),im=new Image(),txt=document.createElement('span')
- im.src=icon(id);im.alt='';b.dataset.action=id;txt.textContent=objName(id);b.append(im,txt);buttons[id]=b
- b.onclick=()=>{hoverId="";sceneRequest(actors[sel],id,true,invite.value);updateUI(true);draw()}
- b.onmouseenter=()=>{hoverId=id;if(paused)draw()};b.onmouseleave=()=>{hoverId='';if(paused)draw()};objects.append(b)}
+ im.src=icon(id==='bass'?'guitar':id);im.alt='';b.dataset.action=id;txt.textContent=objName(id);b.append(im,txt);buttons[id]=b
+ b.onclick=()=>{hoverId="";requestObject(actors[sel],id,invite.value);updateUI(true);draw()}
+ b.onmouseenter=()=>{hoverId=isDefaultRoom()?id:'';if(paused)draw()};b.onmouseleave=()=>{hoverId='';if(paused)draw()};if(id!=='bass')objects.append(b)}
  soundButton.onclick=voiceToggle
  pins.onclick=()=>{pinMode=!pinMode;pins.classList.toggle('active',pinMode);pins.textContent=pinMode?'隱藏物件':'顯示物件';draw()}
+ chatTab.onclick=()=>{toPane(false);scenePane.hidden=true;sceneTab.classList.remove('active');chatTab.classList.add('active');chatPane.hidden=false;pairTabOpen=true;talkingTo(actors[sel])}
  sceneTab.onclick=()=>toPane(false);pairTab.onclick=()=>toPane(true)
  quitTask.onclick=()=>{if(pair)cancelPair();let a=actors[sel];a.waitTask=null;leave(a,true);when=time+5;nextHome=time+5;pause(false);updateUI(true)}
 }
 
 document.addEventListener('visibilitychange',audioTick)
 
-homeInit();
-const mainRoom='assets/backgrounds/living-room.jpg';reset();tab(true);bg.src=mainRoom;motion.src='assets/motion.png';Promise.all([bg,motion,veilLeft,altLife,...actors.map(a=>a.p.scene),...actors.map(a=>a.p.sheet),...cast.map(p=>p.sprite)].map(im=>im.decode())).then(()=>{ready=true;updateUI(true);draw();requestAnimationFrame(loop)})
+
+
+// world.js
+// Scene identity is stable for embedded data, same-origin subdirectories and a document base URL.
+let sceneKey=scene.id
+const mainURL=new URL(mainRoom,document.baseURI).href
+// Validate once per image load. The offline background is a long data URL.
+let verifiedRoom=false
+function validateRoom(){
+ verifiedRoom=sceneKey===scene.id&&bg.complete&&bg.naturalWidth>0&&!bg.src.startsWith('blob:')&&bg.src===mainURL
+}
+bg.addEventListener('load',validateRoom)
+bg.addEventListener('error',()=>verifiedRoom=false)
+function isDefaultRoom(){return verifiedRoom&&sceneKey===scene.id&&bg.complete&&bg.naturalWidth>0}
+let minutes=14*60,clockRunning=true
+function period(){return minutes>=360&&minutes<1020?'day':minutes>=1020&&minutes<1170?'dusk':'night'}
+function switchResponse(k,who){
+ clickFX(k);if(k==='lamp'&&roomState.lamp){
+ for(let b of actors)if(b.p&&b!==who){let wait=.035+.075*(b.i%4)
+ b.shock={start:time+wait,end:time+wait+.62+(b.i%3)*.08}}
+ }
+}
+function surprised(a){
+ let r=a.shock;if(!r||time<r.start||time>r.end||a.job||a.social||a.moving||a.face!==0)return null
+ return {pose:'react_surprise',j:[1,2,3,3,4,1][Math.min(5,Math.floor((time-r.start)*8))]}
+}
+function reaction(a){
+ let r=a.shock;if(!r||time<r.start||time>r.end)return
+ let u=(time-r.start)/(r.end-r.start)
+ ctx.save();ctx.globalAlpha=Math.min(1,(1-u)*5,u*9)
+ let x=a.x+(a.flip?-64:64),y=a.y-a.h-14-14*Math.sin(u*Math.PI)
+ trace([[x-3,y-20],[x,y-6]],'#392339',10);trace([[x-3,y-20],[x,y-6]],'#ffda85',5)
+ box(x-3,y,8,8,'#392339');box(x-1,y+2,4,4,'#fff7ca');ctx.restore()
+}
+const rosterSlots=actors.slice(),journal=[]
+let settingUp=false,capacity=4
+function roomEvent(line){journal.unshift([Math.round(time*10)/10,line]);journal.length=Math.min(28,journal.length)}
+function setRoster(n,ids=scene.roster,full=true){
+ settingUp=true;keys.clear();hold=null;cancelPair();restoreRoom()
+ capacity=clamp(+n,4,6);actors.length=0;actors.push(...rosterSlots.slice(0,capacity))
+ slots.style.setProperty('--members',capacity);slot.replaceChildren();sel=0
+ for(let a of rosterSlots){
+  a.holder.hidden=a.i>=capacity
+  if(a.holder.hidden){a.p=undefined;a.job=null;a.waitTask=null;a.idx=-1;a.social=null;continue}
+  slot.add(new Option('站位 '+(a.i+1),a.i))
+  ;[a.x,a.y]=pos[a.i];assign(a.i,ids[a.i]||'')
+ }
+ batchIndex=0;homeCount=0;marker=null;lockUntil=0;nextset.textContent='換一組'
+ if(full){restoreStudio();zoomed=false;slow=false;zoom.textContent='近看';slowbtn.textContent='速度　1×'
+ zoom.classList.remove('active');slowbtn.classList.remove('active');setAuto(true)
+ minutes=840;clockRunning=true;groupMode=true;groupLimit=6;gear.value='auto';invite.value='auto'}
+ setMode(true);selectActor(0);when=time+2.5;nextHome=time+1.45;settingUp=false
+ journal.length=0;roomEvent('客廳 · '+capacity+' 人');pause(false);if(ready)updateUI(true)
+}
+
+
+// music.js
+// Claims live on their owner's job. Releasing or interrupting the job releases its claims.
+const isInstrument=k=>k==='guitar'||k==='bass'
+const isMusic=k=>isInstrument(k)||k==='record'
+const crowdKinds=['clap','groove','listen']
+function occupied(k,exclude){return actors.find(b=>b.p&&b!==exclude&&b.job?.k===k)}
+function footprints(x,y,bx,by){return ((x-bx)/bounds.footprint[0])**2+((y-by)/bounds.footprint[1])**2}
+function reserved(a,[x,y]){
+ return actors.some(b=>b!==a&&b.job&&footprints(x,y,b.job.target.x,b.job.target.y)<1)
+}
+function registry(){
+ return jobs().map(b=>({owner:b.i,name:title(b),object:b.job.k,group:b.job.group,seat:b.job.seat??null,
+  target:[b.job.target.x,b.job.target.y],carrying:!!b.job.carry,phase:b.job.phase}))
+}
+function freeListener(a,must=null){
+ return actors.filter(b=>b!==a&&b.p&&!b.job&&!b.join&&!b.manual&&!b.social&&(!must||b===must))
+}
+function offerSeatInBand(a,b,kind){
+ const j=a.job,rec=j.k==='record'
+ const targets=scene.stands[rec?'record':'audience']
+ let best=targets.filter(t=>!reserved(b,t)&&valid(...t)&&!inDoorway(b,loc(...t))).map((t,i)=>({point:t,score:dist(b,loc(...t))*.48+i*60+(freeSpot(b,...t)?0:225)+(visible(b,b,loc(...t))?0:210)})).sort((l,r)=>l.score-r.score)[0]
+ if(!best)return false
+ return addJob(b,kind,{lead:a,manual:j.manual,flip:!rec,at:best.point,sec:10})
+}
+function bandInvite(a,preferred=null,extra=false){
+ let j=a.job
+ if(!j||j.wasOff||j.interrupted||j.phase!=='use')return false
+ let other=j.k==='guitar'?'bass':'guitar',rec=j.k==='record',eligible=freeListener(a,preferred)
+ if(!eligible.length)return false
+ let joined=jobs().filter(o=>o!==a&&sameGroup(a,o)).length,person
+ if(!rec&&!occupied(other)&&!reserved(null,spots[other].at)){
+  let possible=eligible.filter(q=>actions.players.includes(q.p.id))
+  person=nearest(loc(...spots[other].at),possible)
+  if(person&&addJob(person,other,{lead:a,manual:j.manual})){
+   if(!j.partner)j.partner=person
+   j.waitBand=true;roomEvent(title(person)+' 取另一把琴合奏');return true
+  }
+ }
+ let how=rec?['groove','clap','listen']:['clap','listen','groove']
+ let kind=how[Math.max(0,joined-(rec?0:1))%3]
+ if(preferred)eligible=[preferred]
+ eligible.sort((x,y)=>dist(x,a)-dist(y,a))
+ for(let p of eligible)if(offerSeatInBand(a,p,kind)){
+  if(!j.partner)j.partner=p
+  roomEvent(title(p)+' 加入'+({clap:'打拍子',listen:'聆聽',groove:'跟著跳舞'}[kind]));return true
+ }
+ return false
+}
+function expandMusic(a,j,d){
+ if(!isMusic(j.k)||j.lead||j.reply&&j.choice==='solo'||j.wasOff||!j.invitedBand)return
+ if(j.waitBand&&j.partner?.job?.phase==='go')return
+ if(!j.manual&&jobs().filter(b=>sameGroup(a,b)&&b.job.phase==='go').length>=1)return
+ if(d<(j.nextAudience||2.4)||d>7.6||j.end-time<2.75||(!auto&&j.choice!=='group')||!groupMode)return
+ j.nextAudience=d+1.16
+ let n=jobs().filter(o=>sameGroup(o,a)).length
+ if(n>=Math.min(actors.filter(b=>b.p).length,groupLimit))return
+ if(!j.manual&&n>=3&&Math.random()<.42)return
+ bandInvite(a,null,true)
+}
+function instrumentPose(j,t){
+ let bass=j.k==='bass',end=j.end-j.t0,rem=end-t,u=clamp01(Math.min((t-.68)/.64,(rem-.44)/.65))
+ if(t<.66||rem<.45)return {kind:bass?'touchHigh':'touchMid',frame:t<.66?Math.min(4,ix(t*7)):clamp(ix(rem*9),0,4),dx:0,dy:0,fx:''}
+ let v=ramp(u)
+ return {kind:bass?'playBass':'play',frame:Math.floor(Math.max(0,t-.8)*8+(bass?3:0))%8,dx:ix((bass?-36:36)*v),dy:ix(40*v),fx:t>=1&&rem>1?'notes':''}
+}
+function musicRequest(a,choice,requested){
+ let k=requested
+ if(k==='guitar'&&gear.value==='bass')k='bass'
+ if(requested==='guitar'&&gear.value==='auto'&&occupied(k,a)&&!a.job)k='bass'
+ let owner=occupied(k,a)
+ if(owner&&!a.job){
+  let root=owner.job.lead||owner
+  if(occupied('guitar')&&occupied('bass')&&root.job?.phase==='use'&&isMusic(root.job.k)&&!a.join&&!a.social&&offerSeatInBand(root,a,'clap')){
+   a.job.manual=true;pause(false);say('兩把琴都有人了，'+title(a)+' 加入打拍子。');return true}
+  say(title(owner)+' 已經選了這把琴。');return false
+ }
+ return sceneRequest(a,k,true,choice)
+}
+function requestObject(a,k,choice,exact=false){
+ if(!a?.p)return
+ if(isInstrument(k)&&!exact)return musicRequest(a,choice,k)
+ return sceneRequest(a,k,true,choice)
+}
+function darkStand(){
+ // Reuse the clear strips on this wall, including its dado, ledge, curtain and floor.
+ maskPatch([[579,450],[610,450],[612,503],[618,542],[624,550],[624,580],[647,585],[647,625],[658,651],[653,677],[641,687],[597,687],[584,668],[588,619],[581,611],[581,574],[593,566],[597,534],[590,510],[580,497]],()=>{
+ ctx.drawImage(bg,531,446,46,92,572,446,54,92)
+ for(let x=573;x<667;x+=37){ctx.drawImage(bg,543,535,37,65,x,535,37,65);ctx.drawImage(bg,719,600,37,53,x,600,37,53)}
+ ctx.drawImage(bg,630,532,35,53,628,532,35,53)
+ for(let x=570;x<662;x+=16)ctx.drawImage(bg,748,653,16,60,x,653,16,60)
+ box(576,653,90,59,'rgba(57,21,22,.13)')
+ })
+ trace([[614,564],[614,662],[588,704]],'#231c22',7)
+ trace([[614,662],[660,689]],'#211820',7)
+ trace([[599,654],[603,667],[637,669],[641,660]],'#241d23',6)
+ trace([[601,557],[614,564],[629,558]],'#22191e',5)
+ trace([[615,574],[615,656]],'#827057',2)
+}
+let groupMode=true,groupLimit=6
+
+
+// voices.js
+// Pilot dialogue. The activity key belongs to the room; each voice also works on its own.
+const signature={arc:'預備……停！這次我可沒偷跑。',kulu:'三、四。看我手落下來，一起進。',lanlan:'左、右、空一拍。輪到你啦！',zarion:'啊！你在這邊……嗨。'}
+const voices={
+ kulu:{hello:'來得好。幫我聽一下最後那拍。',motion:'count',title:'用手勢領拍',topics:[
+ ['你跟亞爾克誰比較快？','剛才他先停了。那傢伙，看出我喘啦。','brace',
+ ['換你領跑？','行。這回我盯著他的腳步。','cheer'],['今天先休息？','……好。你可別說是我先提的。','shy','sofa']],
+ ['怎麼知道該唱進來了？','先聽鼓。看我抬手，跟我一起吸氣。','count',
+ ['跟著拍兩下','對！再留一拍，這樣我就唱得進去。','count'],['想聽你彈一段','坐穩了。尾音留給你接。','cheer','guitar']]]},
+ arc:{hello:'嘿！我有個不撞到茶几的比法。',motion:'dash',title:'收步起跑',topics:[
+ ['怎麼比？','你拍手我就起跑。先動耳朵算偷跑嗎？','dash',
+ ['耳朵也算！','那我剛才已經輸了。再來一次！','laugh'],['只算腳步','好，這回等你拍了再動！','dash']],
+ ['克爾又找你較勁？','他說只跑一趟，回頭卻看了我三次。','talk',
+ ['為什麼回頭？','想知道我還跟不跟得上啊。下次換我等他。','nod'],['換個輕鬆的吧','那陪我看窗外。剛才有東西飛過去！','wave','window']]]},
+ lanlan:{hello:'噓，沙發那邊還有半個位子。',motion:'drum',title:'左右手打節拍',topics:[
+ ['你在敲什麼？','在想怎麼把大家走路的聲音敲成一段。','drum',
+ ['故意慢一步','咚、咚……好，這裡就留給你。','drum'],['一起聽唱片','挑一面來聽，我試著跟鼓。','groove','record']],
+ ['方便坐你旁邊嗎？','可以啊，先讓我把靠墊挪一下。','wave',
+ ['想安靜一下','那就坐著。我也正想放空。','nod','sofa'],['你不問原因嗎？','等你想講，我就聽。要不要喝點什麼？','shy','coffee']]]},
+ zarion:{hello:'啊、你好。我剛才在看那片新葉。',motion:'shy',title:'微微一驚再招手',topics:[
+ ['要不要澆水？','先摸摸土。表面乾，裡面可能還濕著。','nod',
+ ['裡面也乾了','那我沿著盆邊慢慢澆，你幫我看水量。','nod','plant'],['還有一點濕','嗯，今天先不澆。謝謝你陪我看。','shy']],
+ ['想一起看什麼？','有海的那段……我想知道船後來去了哪裡。','talk',
+ ['打開電視吧','好！我、我幫你留旁邊的位置。','laugh','tv'],['先哼個開頭？','小聲一點就好。你也一起，好嗎？','shy']]]}
+}
+const directional={
+ 'kulu/arc':['再比一趟？','你先鬆一下肩膀。','看出來啦？','嗯。這回我陪你慢慢跑。'],
+ 'arc/kulu':['換我領跑好不好？','你能忍住不衝？','你要是落後，我就回頭。','哈！想得美。走吧。'],
+ 'kulu/lanlan':['你那邊還能坐嗎？','靠墊拿走就行。','那先坐會兒。','好，我把音量轉小。'],
+ 'lanlan/kulu':['要我打個拍子嗎？','輕一點就成。','懂了。給你留空拍。','……這個速度剛好。'],
+ 'kulu/zarion':['等等！先別放開唱。','我又太大聲了嗎？','我先給你拍子。','嗯，這次跟著你。'],
+ 'zarion/kulu':['剛才那句，我想再試試。','可以。離我耳朵遠點。','那我站這兒，小聲哼？','對。這次聽得清楚多了。'],
+ 'arc/lanlan':['敲快一點試試？','你又要拿腳追鼓啦？','我想停在最後一拍！','好喔，最後一下我不敲。'],
+ 'lanlan/arc':['你剛才偷跑了吧？','腳沒動啊。','可是頭帶先往前了。','這都看得出來！'],
+ 'arc/zarion':['窗邊那盆長高了！','你也有注意到？','昨天還沒超過窗框呢。','那就用窗框幫它量身高吧。'],
+ 'zarion/arc':['能幫我看看窗外嗎？','有隻小鳥！','小聲點，別嚇到牠。','好，我連耳朵都不動。'],
+ 'lanlan/zarion':['要不要看一段電影？','可以帶點吃的嗎？','這回記得分我一點。','我先把你的那份留起來！'],
+ 'zarion/lanlan':['你旁邊……有人嗎？','等一個會帶零食的。','那我剛好符合。','快坐，片頭要開始了。'],
+ 'kokumei/kulu':['哥，今天要喝哪一杯？','你先挑。','每次都這樣。','你選剩的剛好是我要的。'],
+ 'kulu/kokumei':['今天想問什麼？','這東西怎麼留住聲音？','先把唱片放上去。','好，我看著你操作。'],
+ 'takawa/roar':['這頁有個有趣的註解。','讓我看看。','翻到上一張圖，對著讀。','啊，這樣就通了。'],
+ 'tia/kulu':['你歇一下，我來。','我還站得住。','我知道。換班而已。','好，交給你了。'],
+ 'arc/area':['你能再站近一點嗎？','觀察要保持距離。','可是你耳朵剛才動了！','……記錄到此為止。'],
+ 'doutou/arc':['改天再比一次？','直線還是轉彎？','你來挑。','那就跑到能看見風景的地方。']
+}
+const shortTalk={
+ 'kulu/arc':['來，比一次！','你先站穩啊。'],'arc/kulu':['準備好了？','就等你啦。'],
+ 'kulu/lanlan':['坐會兒？','位置留著呢。'],'lanlan/kulu':['先歇口氣。','……行。'],
+ 'zarion/kulu':['想聽我唱嗎？','先等等！'],'kulu/zarion':['先聽我數。','好，我跟你。'],
+ 'lanlan/zarion':['有帶零食嗎？','有分你一半。'],'zarion/lanlan':['坐這邊？','好啊，靠過去點。']
+}
+// One short playable vignette for each of the other 32. These are suggestions, not lore.
+const cameos={
+ arashiyama:['要坐哪裡？','靠窗吧。看得見進門的人。','sofa','wave'],
+ area:['你在觀察什麼？','看看唱針落下時，哪裡會震動。','record','nod'],
+ chitar:['誰先搶到位置？','我讓你先挑。等會兒可別說我動得快。','sofa','dash'],
+ doutou:['要比速度嗎？','先看好窗框。鳥飛過去時再開始。','window','dash'],
+ electric:['有什麼想說的？','這裡的各位，準備好把手借我打拍子了嗎？','record','wave'],
+ haosuke:['這盆重不重？','我來扶著。你看看有沒有水漏出來。','plant','nod'],
+ horse:['今天還有力氣？','還行！你先數拍子，我跟到底。','record','cheer'],
+ igarashi:['茶几上那本呢？','留意頁邊。小小一行字，也許很有意思。','book','nod'],
+ jareth:['想坐一會兒嗎？','來吧，留點空間給後到的朋友。','sofa','wave'],
+ kage:['怎樣才夠刺激？','讓我猜猜，這一面唱完還有誰站得住。','record','groove'],
+ kaiden:['想找誰比試？','先把場地看清楚。這裡只能比節奏。','record','brace'],
+ kang:['窗邊有動靜？','等一下。讓我再看清楚一點。','window','nod'],
+ kokumei:['你想翻哪頁？','我想看看他們平常怎麼過日子。','book','nod'],
+ koushou:['哪裡適合休息？','這裡就好，給我一點熱的。','coffee','talk'],
+ kuzure:['要一起坐嗎？','嗯。我坐外面，方便讓路。','sofa','nod'],
+ lie:['想聽哪一面？','先別告訴我名字，聽完再猜。','record','talk'],
+ luzi:['夕陽要怎麼畫？','先看看木頭的顏色。影子也不是純黑的喔。','window','nod'],
+ osae:['這台能再響一點嗎？','能啊。先說好，誰去跟隔壁解釋？','amp','laugh'],
+ owl:['讀到眼睛酸了？','抬頭看遠處。看完那扇窗再回來。','window','nod'],
+ proto:['想聽現場嗎？','那當然！開頭第一拍就交給我。','record','cheer'],
+ roar:['需要我幫忙？','先一起把座位空出來，大家都能坐。','sofa','wave'],
+ rofena:['要放哪張唱片？','先輪流提名。平手的話，我再投票。','record','talk'],
+ rub:['你不過來坐？','這裡就能看清門口。','window','nod'],
+ sugar:['咖啡配什麼？','先嚐一口，我再決定餅乾要多甜。','coffee','laugh'],
+ takawa:['找到答案了嗎？','找到一個更有趣的問題。看這張圖。','book','nod'],
+ teiner:['葉子怎麼有點捲？','先看盆土，再看光線。別只顧著加水。','plant','talk'],
+ tia:['哪裡最安靜？','窗邊。坐下休息前先看一眼外頭。','window','nod'],
+ ultima:['你會從哪裡讀？','先讀最後一頁，再回頭檢查他的推論。','book','talk'],
+ veil:['你在找這本書嗎？','借我一下。我只看有折角的那一頁。','book','nod'],
+ volt:['需要幫你留位嗎？','不用，我自己在這邊待一會兒。','window','shy'],
+ wakima:['你在聽什麼？','別蓋過去！剛好有個很小的聲音。','record','talk'],
+ zoma:['想看下一段嗎？','先看完這段。別急著下結論。','tv','nod']
+}
+
+
+// people.js
+let chatKey='',lastSubject=null,chatOwner=null
+const voiceFor=a=>voices[a.p?.id]
+function directed(a,b,g){
+ const k=a.p.id+'/'+b.p.id
+ if(g===1){
+  if(k==='kulu/lanlan'&&actors.filter(o=>o.p).length===2)return ['……我今天有點累。','想說說嗎？','還沒想好怎麼說。','那就先坐著。我陪你。']
+  if(directional[k])return directional[k]
+ }
+ if(g===0)return shortTalk[k]
+ if(g===5&&['arc/kulu','kulu/arc'].includes(k))return k==='arc/kulu'?['這回換我領跑！','別真在這兒跑！']:['盯住我的肩。','你又想騙我起步！']
+ if(g===7&&k==='kulu/zarion')return ['這回有踩到拍子。','真的嗎？我記住了！']
+}
+function chooseSocial(a,b){
+ let k=a.p.id+'/'+b.p.id,r=Math.random()
+ if(['kulu/arc','arc/kulu'].includes(k)&&r<.43)return 5
+ if(k==='kulu/zarion'&&r<.23)return 7
+ if(directional[k]&&r<.72)return 1
+ return Math.floor(Math.random()*8)
+}
+function reply(a,line,kind){
+ if(!a?.p)return
+ if(pair&&(pair.a===a||pair.b===a))cancelPair()
+ if(!a.job&&!a.social&&!a.join){stand(a);a.face=0;a.next=time+4.3}
+ for(let q of actors)q.speech=null
+ a.speech={line,kind,start:time,end:time+3.3}
+ chatOwner=a;lockUntil=time+3.6;noticeUntil=0;hoverId=''
+ answer.textContent=line;roomEvent(title(a)+' · 回應玩家');pause(false)
+}
+function speechPose(a){
+ let t=a.speech;if(!t||t.end<=time||a.job||a.social||a.moving||a.join)return null
+ let f=Math.floor((time-t.start)*6),i=f%6,k=t.kind
+ if(f>14)return null
+ let cycle=(name,j,m=1)=>({pose:name,j,m})
+ if(k==='count')return f<4?cycle('brace',Math.min(4,f)):cycle('cheer',[1,2,3,4,2,1][i])
+ if(k==='dash')return f<6?cycle('brace',i):f<10?cycle('walk',[0,2,4,6][f-6]):cycle('react_joy',i)
+ if(k==='shy')return f<6?cycle('react_surprise',i):cycle('wave_joy',[0,1,2,2,1,0][i])
+ if(k==='nod')return cycle('listen',i)
+ if(['cheer','brace'].includes(k))return cycle(k,[0,1,3,4,3,1][i])
+ if(k==='wave')return cycle('wave_joy',i)
+ return cycle(k==='laugh'?'react_joy':'talk_calm',i)
+}
+function rhythmPose(a){
+ let s=a.speech;if(!s||s.end<time||a.job||a.social||a.moving||a.join||!['drum','groove'].includes(s.kind))return null
+ let t=time-s.start
+ if(t>2.6)return null
+ let f=Math.floor(9*t)
+ if(s.kind==='drum'&&f%12<6)return {kind:'clap',frame:f%6,dx:0,dy:0,fx:f%6===2?'claps':''}
+ return {kind:'groove',frame:f%8,dx:0,dy:0,fx:''}
+}
+function spoken(){
+ let a=chatOwner,s=a?.speech
+ return s&&s.end>time&&a.p&&actors.includes(a)?{actor:a,text:s.line}:null
+}
+function choices(list){responses.replaceChildren();for(let [label,fn] of list){let b=document.createElement('button');b.textContent=label;b.onclick=fn;responses.append(b)}}
+function talkingTo(a){
+ if(!a?.p){chatBy.textContent='空位';answer.textContent='先選一位在場的夥伴。';choices([]);return}
+ let v=voiceFor(a),guest=cameos[a.p.id]
+ chatBy.textContent=title(a)+(v?'':' · 試作')
+ answer.textContent=v?'想和我聊什麼？':'有什麼事嗎？'
+ const back=()=>talkingTo(a)
+ function follow(line,pose,key){
+ reply(a,line,pose)
+ let q=[['換個話題',back]]
+ if(key)q.unshift(['一起試試 · '+objName(key),()=>{a.speech=null;sceneRequest(a,key,true,invite.value);toPane(false)}])
+ choices(q)
+ }
+ function subject([question,line,motion,...answers]){
+ lastSubject=question;reply(a,line,motion)
+ choices([...answers.map(([button,text,pose,next])=>[button,()=>follow(text,pose,next)]),['換個話題',back]])
+ }
+ if(v)choices([['打招呼',()=>reply(a,v.hello,'wave')],...v.topics.map(topic=>[topic[0],()=>subject(topic)]),[v.title,()=>reply(a,signature[a.p.id],v.motion)]])
+ else if(guest){let [question,text,key,action]=guest;choices([['打招呼',()=>reply(a,'嗨，要一起'+objName(key)+'嗎？','wave')],[question,()=>follow(text,action,key)]])}
+}
+function chatSync(a){
+ let key=(a?.p?.id||'-')+'/'+sel
+ if(chatKey!==key){chatKey=key;talkingTo(a)}
+}
+function pairGesture(p,act,pose,j,m,turn,t,isSpeaker,a,b){
+ if(act===1&&isSpeaker&&directional[a.p.id+'/'+b.p.id]){
+  let id=p.p.id
+  if(id==='arc'&&b.p.id==='kulu'&&turn===0)return ['brace',j,1]
+  if(id==='kulu'&&a.p.id==='zarion'&&turn===1)return ['react_surprise',j,4]
+  if(id==='zarion'&&turn<2)return ['talk_joy',j,1]
+  if(id==='lanlan'&&turn>=2)return ['wave_joy',j,1]
+ }
+ return [pose,j,m]
+}
+
+
+// touch.js
+// Chromium may suppress the first synthesized click after a touch pan.
+// Respond to pointer release on the two camera controls and consume just its own click.
+function bindCameraButton(button,action){
+ let press=null,handled=-1
+ button.onpointerdown=e=>{press=e.pointerType==='touch'?{id:e.pointerId,x:e.clientX,y:e.clientY}:null}
+ button.onpointercancel=()=>{press=null}
+ button.onpointerup=e=>{
+  let p=press;press=null
+  if(!p||p.id!==e.pointerId||Math.hypot(p.x-e.clientX,p.y-e.clientY)>12)return
+  handled=performance.now();action()
+ }
+ button.onclick=e=>{
+  if(e.detail&&performance.now()-handled<600&&(e.pointerType==='touch'||e.sourceCapabilities?.firesTouchEvents||!e.pointerType)){handled=-1;return}
+  action()
+ }
+}
+
+
+// studio.js
+const worldW=scene.world[0],worldH=scene.world[1]
+const clockText=()=>String(Math.floor(minutes/60)).padStart(2,'0')+':'+String(Math.floor(minutes%60)).padStart(2,'0')
+const phases={day:'白晝',dusk:'黃昏',night:'夜晚'}
+const stock=structuredClone(spots),timings=[],drawTimes=[]
+let labOpen=false,labView='scene',showFoot=false,clockRate=actions.clockRate,manualCam=null,panning=false,grab=null,lastDiag=-2
+function tickWorld(dt){
+ if(!clockRunning)return
+ let was=period();minutes=(minutes+dt*clockRate)%1440
+ if(was!==period()){homeBag=[];roomEvent('時段 · '+phases[period()])
+  if(period()==='night'&&roomState.lamp)homeBag=['lamp','tv','sofa','book']}
+}
+function schedule(){
+ let list=actions.routine[period()].slice()
+ if(homeCount===0&&period()==='day')return list
+ if(period()==='night'&&roomState.record)list.unshift('record')
+ return list.map(k=>[k,Math.random()]).sort((a,b)=>a[1]-b[1]).map(q=>q[0])
+}
+function priorityActor(key,set){
+ let preference=actions.prefers[key]||[]
+ let score=a=>{
+ let c=seatedKeys.includes(key)?findSeat(key,a):null
+ let at=loc(...(c==null?spots[key].at:seats[c].at))
+ return dist(at,a)-(preference.includes(a.p.id)?164:0)+(visible(a,a,at)?0:265)
+ }
+ return set.sort((a,b)=>score(a)-score(b))[0]
+}
+function clockSet(value,freeze=true){
+ minutes=Number(value);if(freeze){clockRunning=false;rate.value='0'}
+ homeBag=[];roomEvent(phases[period()]+' · '+clockText());draw()
+}
+function updateClock(){
+ let t=phases[period()]+'　'+clockText()
+ if(clockBadge.textContent!==t){clockBadge.textContent=t;clockBadge.dataset.phase=period()}
+}
+function panMode(on){
+ panning=!!on;grab=null;dragCam.classList.toggle('active',panning)
+ if(on){
+  if(!zoomed){zoomed=true;manualCam=null;draw()}
+  manualCam=(viewport||fitView([actors[sel]].filter(a=>a?.p))).slice()
+ }else manualCam=null
+ stage.style.cursor=on?'grab':'default'
+ zoom.classList.toggle('active',zoomed);zoom.textContent=zoomed?'全景':'近看';draw()
+}
+function fitView(focus){
+ if(!focus.length)focus=[{x:worldW/2,y:worldH/2}]
+ let xmin=Math.min(...focus.map(q=>q.x)),xmax=Math.max(...focus.map(q=>q.x)),cy=focus.reduce((u,v)=>u+v.y,0)/focus.length-175
+ let w=Math.min(worldW,Math.max(scene.camera.near,xmax-xmin+565)),h=w*worldH/worldW
+ return [clamp((xmin+xmax-w)/2,0,worldW-w),clamp(cy-h/2,0,worldH-h),w,h]
+}
+function dragStart(e){
+ if(!panning)return false
+ stage.setPointerCapture(e.pointerId);grab={x:e.clientX,y:e.clientY,at:(manualCam||viewport).slice()};stage.style.cursor='grabbing';return true
+}
+function panDrag(e){
+ if(!panning)return false
+ if(grab){let r=stage.getBoundingClientRect(),[x,y,w,h]=grab.at
+ manualCam=[clamp(x+(grab.x-e.clientX)*w/r.width,0,worldW-w),clamp(y+(grab.y-e.clientY)*h/r.height,0,worldH-h),w,h];draw()}
+ return true
+}
+function stageFoot(){
+ if(!labOpen||!showFoot)return
+ ctx.save();ctx.lineWidth=3
+ let path=[...floor,[floor.at(-1)[0],bounds.baseY],[bounds.door[1],bounds.baseY],[bounds.door[1],bounds.door[2]],[bounds.door[0],bounds.door[2]],[bounds.door[0],bounds.baseY],[floor[0][0],bounds.baseY]]
+ poly(path,'rgba(90,249,192,.14)');trace([...path,path[0]],'#87efc2',3)
+ for(let seat of seats)trace([seat.at,...seat.lane],'#fbc885',5)
+ for(let k of spotNames){let p=spots[k];ctx.lineWidth=2;ctx.strokeStyle='#ffd89088';ctx.strokeRect(...p.rect)
+ oval(...p.at,8,8,'#ffe59f')}
+ for(let a of actors)if(a.p){
+ let col=a.i===sel?'#fff6ac':'#8cecff'
+ ctx.strokeStyle=col;ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(a.x,a.y,bounds.footprint[0]/2,bounds.footprint[1]/2,0,0,Math.PI*2);ctx.stroke()
+ if(a.path.length){trace([[a.x,a.y],...a.path.map(pt=>[pt.x,pt.y])],col)}
+ if(a.job){
+ let t=a.job.target;ctx.strokeStyle='#fc916c';ctx.beginPath();ctx.ellipse(t.x,t.y,84,37,0,0,Math.PI*2);ctx.stroke()
+ }
+ ctx.fillStyle=col;ctx.font='bold 26px sans-serif';ctx.fillText(a.i+1,a.x-7,a.y+8)
+ }
+ ctx.restore()
+}
+function panel(which){
+ labView=which
+ settings.hidden=which!=='scene';monitor.hidden=which!=='debug'
+ dock.hidden=labOpen&&which!=='action'
+ for(let [el,k] of [[sceneLab,'scene'],[actionLab,'action'],[debugLab,'debug']])el.classList.toggle('active',which===k)
+ if(ready){updateUI(true);draw()}
+}
+function profile(ms,dur){
+ if(ms<500&&ms>0){timings.push(ms);if(timings.length>180)timings.shift()}
+ if(dur>=0){drawTimes.push(dur);if(drawTimes.length>180)drawTimes.shift()}
+}
+function metric(list){let sorted=list.slice().sort((a,b)=>a-b);return sorted.length?sorted[Math.ceil(.95*sorted.length)-1].toFixed(1):'—'}
+function dataDownload(name,data){
+ let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=u;a.download=name+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)
+}
+function syncPanel(force){
+ updateClock()
+ if(!labOpen)return
+ if(!force&&time-lastDiag<.32&&!paused)return
+ lastDiag=time
+ if(labView==='scene'){
+ let tok=actors.map(a=>title(a)).join(',')+sel
+ if(controlLead.dataset.key!==tok){
+ controlLead.dataset.key=tok;controlLead.replaceChildren(...actors.map(a=>new Option(label(a),a.i)))
+ controlGuest.replaceChildren(...Array.from(invite.options).map(o=>new Option(o.text,o.value)))}
+ controlLead.value=sel;controlGuest.value=invite.value;population.value=capacity
+ if(document.activeElement!==clockControl)clockControl.value=Math.floor(minutes)
+ labTime.textContent=clockText()
+ modeToggle.textContent='自主 '+(auto&&free?'開':'關');fxToggle.textContent='音效 '+(sfxOn?'開':'關')
+ for(let b of document.querySelectorAll('[data-sky]'))b.classList.toggle('active',b.dataset.sky===period())
+ }else if(labView==='debug'){
+ let regs=registry()
+ metrics.textContent=actors.filter(a=>a.p).length+' 人　·　預約 '+regs.length+'　·　逾時 '+stats.aborted+'\n幀間隔 p95　'+metric(timings)+' ms\n更新與繪製 p95　'+metric(drawTimes)+' ms'
+ bookings.replaceChildren()
+ if(!regs.length)bookings.textContent='目前沒有預約'
+ for(let r of regs){let e=document.createElement('button')
+ e.textContent=r.name+'  '+taskText(actors[r.owner])+'  '+r.target.join(',')+'　×';e.onclick=()=>{let a=actors[r.owner];if(a.job?.group===r.group){a.waitTask=null;leave(a,true);pause(false)}};bookings.append(e)}
+ traceLog.textContent=journal.slice(0,9).map(e=>e[0].toFixed(1)+'s　'+e[1]).join('\n')
+ }
+}
+function restoreStudio(){
+ showFoot=false;panning=false;stage.style.cursor='default';manualCam=null;grab=null;pinMode=false;hoverId='';sfxOn=false;clockRate=actions.clockRate
+ dragCam.classList.remove('active');pins.classList.remove('active');pins.textContent='顯示物件';overlay.classList.remove('active');rate.value=String(clockRate);crowd.value='6'
+ for(let k of spotNames)spots[k].at=stock[k].at.slice()
+ if(placeKey.value)placeKey.onchange()
+}
+let sfxOn=false
+function clickFX(k){
+ if(!sfxOn||!soundOn||!snd||paused)return
+ const n=snd.createBuffer(1,Math.round(snd.sampleRate*.055),snd.sampleRate),b=n.getChannelData(0)
+ let v=128
+ for(let i=0;i<b.length;i++){v=48271*v%2147483647;b[i]=(v/2147483647-.5)*Math.exp(-i/b.length*7)*.18}
+ const z=snd.createBufferSource(),f=snd.createBiquadFilter();f.frequency.value=k==='lamp'?1600:900;z.buffer=n;z.connect(f);f.connect(snd.destination);z.start()
+}
+function setupStudio(){
+ stage.width=worldW;stage.height=worldH;stage.style.aspectRatio=worldW+'/'+worldH
+ devToggle.onclick=()=>{if(room.hidden)tab(true);labOpen=!labOpen;labs.hidden=!labOpen;devToggle.classList.toggle('active',labOpen);devToggle.textContent=labOpen?'回玩家':'開發';panel('scene')}
+ sceneLab.onclick=()=>panel('scene');actionLab.onclick=()=>panel('action');debugLab.onclick=()=>panel('debug')
+ population.onchange=()=>{let n=+population.value,ids=actors.map(a=>a.p?.id||'');while(ids.length<n)ids.push(scene.roster.find(id=>!ids.includes(id))||guests.find(id=>!ids.includes(id)));setRoster(n,ids,false)}
+ controlLead.onchange=()=>{selectActor(+controlLead.value);draw()}
+ controlGuest.onchange=()=>invite.value=controlGuest.value
+ for(let id of spotNames){
+  let name={guitar:'木色琴',bass:'深色琴',amp:'音箱',lamp:'立燈',record:'唱片機',tv:'電視'}[id]||spots[id].name
+  program.add(new Option(name,id));if(!seatedKeys.includes(id))placeKey.add(new Option(name,id))}
+ runProgram.onclick=()=>requestObject(actors[sel],program.value,controlGuest.value,true)
+ clearJobs.onclick=()=>{setAuto(false);setMode(false);pause(false);roomEvent('全員結束活動')}
+ for(let el of document.querySelectorAll('[data-sky]'))el.onclick=()=>clockSet({day:840,dusk:1090,night:1250}[el.dataset.sky])
+ clockControl.oninput=()=>clockSet(clockControl.value)
+ rate.onchange=()=>{clockRate=+rate.value;clockRunning=!!clockRate}
+ crowd.onchange=()=>{groupLimit=+crowd.value;groupMode=groupLimit>2}
+ modeToggle.onclick=()=>{if(!free)setAuto(false);autobtn.click();syncPanel(true)}
+ fxToggle.onclick=async()=>{sfxOn=!sfxOn;if(sfxOn&&!soundOn)await voiceToggle();syncPanel(true)}
+ devReset.onclick=reset
+ overlay.onclick=()=>{showFoot=!showFoot;overlay.classList.toggle('active',showFoot);draw()}
+ dump.onclick=()=>dataDownload('WildVoice-events',{scene:scene.id,minutes,timings,drawTimes,registry:registry(),stats,journal})
+ placeKey.onchange=()=>{let [x,y]=spots[placeKey.value].at;newX.value=x;newY.value=y};placeKey.onchange()
+ testPoint.onclick=()=>{let x=+newX.value,y=+newY.value,k=placeKey.value
+ if(!valid(x,y)||reserved(null,[x,y])||occupied(k))return say('這個位置在家具裡或已被預約。')
+ spots[k].at=[x,y];roomEvent(k+' 站位 '+x+', '+y);showFoot=true;overlay.classList.add('active');draw()}
+ undoPoints.onclick=()=>{for(let k of spotNames)spots[k].at=stock[k].at.slice();placeKey.onchange();draw()}
+ savePoints.onclick=()=>dataDownload('objects',{spots,seats})
+ bindCameraButton(dragCam,()=>panMode(!panning))
+ bindCameraButton(zoom,()=>{zoomed=!zoomed;panMode(false)})
+}
+
+
+// boot.js
+homeInit();setupStudio();
+reset();tab(true);bg.src=mainRoom;motion.src='assets/motion.png';Promise.all([bg,motion,veilLeft,altLife,...actors.map(a=>a.p.scene),...actors.map(a=>a.p.sheet),...cast.map(p=>p.sprite)].map(im=>im.decode())).then(()=>{validateRoom();window.readyAt=performance.now();ready=true;updateUI(true);draw();requestAnimationFrame(loop)})
+
 </script></html>
