@@ -1,0 +1,1157 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>無限元素　·　野性之聲客廳 V13</title><meta name="robots" content="noindex,nofollow">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#201e28;color:#fff1da;font:16px/1.5 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:28px 4%}header,.bar,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:22px}small,.id{font:bold 12px monospace;letter-spacing:.16em;color:#eab979}h1{font-size:clamp(21px,3vw,34px);margin:4px 0;letter-spacing:2px}button,select,input,a,.load{color:inherit;font:inherit;background:#302d3a;border:1px solid #544d59;border-radius:8px;padding:8px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover,.load:hover,select:focus{border-color:#f4c479}.active{background:#f2c382;color:#2b2227}input{width:min(100%,340px);cursor:text}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:12px;margin:20px 0}#grid button{padding:0;overflow:hidden;position:relative}.mat{display:flex;align-items:end;justify-content:center;background:linear-gradient(#a9b9b7,#d5cdc1);height:180px;padding-bottom:12px;position:relative}#grid button:nth-child(3n+1) .mat{background:linear-gradient(#bca493,#ebd0aa)}#grid button:nth-child(3n+2) .mat{background:linear-gradient(#aaa8b7,#d2cbd7)}.mat:before{content:"";position:absolute;width:54%;height:7%;background:#31213833;border-radius:50%;bottom:7px}.mat img{image-rendering:pixelated;height:min(144px,10vw);max-width:99%;object-fit:contain;position:relative}.mat em{position:absolute;top:6px;left:9px;color:#342b31;font:bold 12px monospace;opacity:.68}strong{display:block;padding:9px 4px;font-size:17px;letter-spacing:.12em}p,#count{color:#d1c3b9;font-size:14px}dialog{max-width:min(92vw,630px);background:#292634;color:#f9ead6;border:1px solid #80716b;padding:20px;border-radius:16px}dialog::backdrop{background:#10101bcc}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.pair div{background:#cec3b5;display:grid;place-items:center;border-radius:7px;overflow:hidden}.pair img{max-width:100%;display:block}.pair div:first-child{align-items:end}#pixel{image-rendering:pixelated;height:min(192px,33vw);width:auto}#detail h2{margin:0}.spacer{flex:1}canvas{object-fit:fill;aspect-ratio:16/9;border-radius:10px;display:block;width:100%;margin:14px 0;touch-action:none;cursor:grab}#slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#slots label{display:flex;gap:8px;align-items:center;color:#dfb57d}select{min-width:0;color:#f7efd8;flex:1}#slots select{width:80%}#badge{display:none} [hidden]{display:none!important}
+@media(max-width:710px){#grid{grid-template-columns:repeat(3,1fr);gap:7px}.mat{height:133px}.mat img{height:96px}strong{font-size:14px;letter-spacing:0}main{padding:19px 3%}.bar,nav{gap:7px}button,a,select,.load{font-size:14px;padding:7px 9px}#slots{grid-template-columns:repeat(2,1fr)}}
+body.print main{max-width:none;padding:36px 48px}body.print #grid{grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:0}body.print nav,body.print .bar,body.print p{display:none}body.print #badge{display:grid;place-content:center;border:1px solid #584c4b;border-radius:9px;color:#edc489;text-align:center;letter-spacing:2px;font:bold 18px/2 monospace}body.print .mat{height:214px}body.print .mat img{height:175px}body.print strong{font-size:21px}
+ .socialbar{margin-top:14px;padding:12px 14px;border:1px solid #4a4045;background:#282631;border-radius:10px}.socialbar label{display:flex;align-items:center;font-size:14px;gap:8px;flex:1;white-space:nowrap;color:#e3cdab}#report{color:#f6c587;font-size:14px;padding:10px 3px}button:disabled{opacity:.45;cursor:default}#perform{font-weight:bold}
+@media(max-width:850px){.socialbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:9px}.socialbar label{min-width:0}.socialbar select{width:80px}#slots label{min-width:0}canvas{margin:5px 0}#control{font-size:10px}}#caption{font-size:16px;text-align:center;color:#f9dfba;padding:3px 0;font-weight:600;min-height:26px}#stage{background:#352b30}.socialbar{margin-top:9px}#control{letter-spacing:.08em}header{margin-bottom:14px}#room .bar{gap:8px}#report{min-height:22px}#stage{image-rendering:pixelated}@media(max-width:710px){#caption{font-size:14px;min-height:24px}#room .bar{gap:5px}#room button,#room select{font-size:13px;padding:6px 7px}#control{display:none}.socialbar label{font-size:13px}#room .socialbar{gap:8px}#stage{margin:9px 0}main{padding-top:12px}header small{letter-spacing:.09em}nav button{font-size:12px}#slots label{gap:3px}}@media(min-width:1050px){main{max-width:min(1440px,calc((100vh - 320px)*1.8 + 170px));min-width:1000px;padding-top:15px}header h1{font-size:25px}header{margin-bottom:9px}#stage{margin:10px 0}} :root{--coal:#1c1a24;--panel:#292633;--rail:#373240;--line:#4d4551;--ink:#fff3da;--gold:#ffca81;--dim:#c1b4b0;--mint:#99daca}
+body{background:radial-gradient(ellipse 80% 70% at 50% 0,#332b37,transparent),#1c1a24;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;letter-spacing:.02em;min-height:100vh}
+main{box-sizing:border-box;max-width:1640px;min-width:0;padding:22px clamp(16px,3.5vw,58px);margin:auto}button,select,a,.load{border:1px solid var(--line);border-radius:8px;background:var(--rail);font-weight:550;font-size:14px;padding:9px 13px;transition:background .15s,border-color .15s;color:var(--ink)}button:hover,.load:hover,select:hover{border-color:#be9166;background:#433b48}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.active,.active:hover{background:var(--gold);color:#322430;border-color:var(--gold)}select{padding:6px 9px}
+header{padding:0;margin:0 0 18px;gap:12px;flex-wrap:nowrap}
+.wordmark{display:flex;gap:14px;align-items:center}.wordmark img{width:54px;height:54px;image-rendering:pixelated}
+.wordmark small{letter-spacing:.18em;font-size:11px;display:block;color:var(--gold)}.wordmark h1{font-size:26px;line-height:1.35;margin:2px 0 0;letter-spacing:.13em}
+header nav,.panes,.modeselect{background:#1d1a24;display:flex;gap:4px;padding:4px;border-radius:10px;border:1px solid #443c49;flex-wrap:nowrap}
+header button,.panes button,.modeselect button{background:transparent;border:0;border-radius:7px;margin:0;color:var(--dim);font-weight:600;padding:8px 19px}
+header button.active,.panes button.active,.modeselect button.active{background:#514351;color:var(--gold);box-shadow:0 2px 4px #0002}
+#layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,23vw,366px);gap:20px;align-items:start}
+#player,#dock{overflow:hidden;border:1px solid var(--line);background:var(--panel);border-radius:15px;box-shadow:0 6px 20px #100e161c}
+#stage{image-rendering:auto;display:block;margin:0;cursor:default;background:#14151d;border-radius:0;aspect-ratio:16/9;width:100%}
+#caption{padding:10px 14px 11px;text-align:center;letter-spacing:.05em;background:#231f2a;min-height:44px;font-size:15px;font-weight:500;color:#f5d5a5;border-bottom:1px solid #403a48}
+.transport,.actorTop,.statusline,.dockhead,.modeselect,.pick,.socgrid,#tools{display:flex;align-items:center;gap:8px}
+.transport{padding:9px 12px}.transport button{font-size:13px;padding:6px 10px;background:#37313f}
+.transport button.active{color:var(--gold);border-color:#a5784c;background:#453739}
+#stopbtn{min-width:66px}.transport #stopbtn:before{content:'Ⅱ';font-size:11px;color:#ffca81;margin-right:6px}#stopbtn.paused:before{content:'▶'}
+.actorTop{padding:16px 0 9px}.actorTop h3{margin:0;font-weight:600;font-size:15px;color:#dcccb9}
+.textbtn{border:0;font-size:13px;padding:3px 6px;background:transparent;color:var(--dim)}
+#slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#slots .slot{display:flex;gap:3px;align-items:center;border:1px solid var(--line);border-radius:11px;background:#2e2936;padding:7px 8px;min-width:0;cursor:pointer;position:relative;overflow:hidden}
+#slots .slot.selected{border-color:var(--gold);background:#45363a;box-shadow:inset 0 0 0 1px #ffca8130}#slots .slot.selected select{color:var(--gold)}
+#slots .slot img{width:49px;height:51px;image-rendering:pixelated;object-fit:contain}
+.whobox{flex:1;min-width:0;display:grid;gap:1px}#slots select{padding:1px 0;border:0;width:100%;background:none;border-radius:0;font-size:15px;font-weight:650;min-width:0}
+select option{color:var(--ink);background:var(--coal)}.whobox span{font-size:12px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:var(--dim);margin-left:4px}
+#dock{padding:18px;display:grid;gap:15px}#dock h2{font-size:21px;letter-spacing:.1em;margin:0}.dockhead small{font:500 12px sans-serif;color:var(--dim);letter-spacing:.12em}
+#autobtn{padding:8px 10px;font-size:13px}#autobtn.active{color:#b6eddc;border:1px solid #51796e;background:#30443f}
+.panes button,.modeselect button{flex:1;padding:8px 5px}
+.pick,.socgrid label{color:#d5c6bd;font-size:14px;display:flex;gap:10px;align-items:center}
+.pick select{flex:1;min-width:0}.socgrid label{flex-direction:column;align-items:stretch;flex:1;min-width:0}#pairPane{display:grid;gap:18px}#pairPane #report{font-size:14px;color:var(--gold);padding:0}
+#objects{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:15px 0 12px}
+#objects button{display:flex;align-items:center;text-align:left;gap:8px;padding:9px 7px;min-height:56px;font-size:14px;background:#36313e;border-color:#504754;white-space:nowrap;position:relative}
+#objects button img{image-rendering:pixelated;width:34px;height:34px}
+#objects button:hover,#objects button.lit{background:#4a3e42;border-color:#c59162;color:#ffe4b7}
+#objects button.on:after{content:'';position:absolute;top:6px;right:6px;width:6px;height:6px;border-radius:100%;background:#a8f2cc;box-shadow:0 0 6px #79cb94}
+.statusline{background:#211e29;min-height:40px;padding:6px 10px;border-radius:7px;font-size:13px;line-height:1.5;color:var(--dim)}
+.statusline i{width:7px;height:7px;background:var(--gold);border-radius:50%;flex:none}#taskStatus{flex:1}
+#quitTask{padding:3px 6px;font-size:12px;color:var(--gold)}#quitTask:disabled{display:none}
+#tools{margin-top:18px;padding:12px 0 0;border-top:1px solid #423946}#tools>*{font-size:13px;color:var(--dim);background:none;border-color:transparent;padding:4px 5px}
+#hint{font-size:13px;color:#b4a9ab;margin-top:8px}
+@media(min-width:1500px){#objects button{min-height:66px;padding:12px 15px;font-size:15px}#dock{gap:20px;padding:22px}}
+@media(max-width:1180px){main{padding:16px 2%}#layout{gap:12px;grid-template-columns:minmax(0,1fr) 290px}#dock{padding:13px;gap:10px}#objects{gap:6px;margin:11px 0}#objects button{padding:6px;min-height:49px}#objects button img{width:29px;height:29px}#slots .slot{padding:6px}#slots .slot img{width:39px;height:46px}}
+@media(max-width:960px){main{padding:14px 3%}#layout{display:block}.wordmark h1{font-size:22px}.wordmark img{width:41px;height:41px}header{margin-bottom:13px}#dock{margin-top:14px;grid-template-columns:1fr 1fr;gap:11px 15px}.dockhead{grid-column:1}.panes{grid-column:2}.pick{margin:4px 0}#scenePane,#pairPane{grid-column:1/-1}#objects{grid-template-columns:repeat(5,1fr)}#objects button{padding:7px 8px;font-size:13px;gap:5px}.modeselect{grid-column:1/-1}.statusline{min-height:33px}#tools{margin-top:12px}}
+@media(max-width:680px){
+main{padding:10px 10px 20px}.wordmark{gap:7px}.wordmark small{font-size:9px}.wordmark h1{font-size:18px}.wordmark img{width:33px;height:33px}header{gap:6px;margin-bottom:10px}header nav{gap:2px;padding:3px}header nav button{font-size:12px;padding:6px 10px}
+#player{border-radius:11px}#caption{font-size:13px;min-height:35px;padding:7px 5px}.transport{gap:4px;padding:6px}.transport button{font-size:12px;padding:6px 7px}#stopbtn{min-width:0}.transport #stopbtn:before{display:none}
+.actorTop{padding:9px 0 4px}.actorTop h3{font-size:13px}.actorTop .textbtn{font-size:12px}
+#slots{gap:5px}#slots .slot{padding:3px;gap:0;display:flex;flex-direction:column;align-items:center;border-radius:9px}#slots .slot img{height:33px;width:36px}#slots select{font-size:12px;width:100%;padding:0 0 0 3px}.whobox{width:100%}.whobox span{display:none}
+#dock{padding:9px;margin-top:10px;gap:8px;display:grid;grid-template-columns:1fr 1fr}.dockhead{gap:4px;grid-column:1/-1}#dock .dockhead h2{font-size:16px;margin-left:5px}.dockhead>div:first-child{display:flex;align-items:center}#autobtn{font-size:12px;padding:6px}.panes,.modeselect{grid-column:1/-1}.panes button,.modeselect button{font-size:13px;padding:5px}
+.pick{font-size:13px;margin:0 1px}.pick select{font-size:13px;padding:5px 8px}#objects{grid-template-columns:repeat(5,1fr);gap:5px;margin:8px 0}
+#objects button{flex-direction:column;gap:2px;justify-content:center;min-height:58px;font-size:12px;padding:4px 1px}#objects button img{width:28px;height:28px}
+#tools{gap:6px;justify-content:space-around}#tools>*{font-size:12px;padding:3px}#tools .spacer{display:none}
+#hint{line-height:1.6}#pairPane{gap:12px}#room #slots label{gap:0}
+}
+@media(max-width:375px){.transport button{font-size:11px;padding:5px}.wordmark img{display:none}#slots select{font-size:11px}#objects button{font-size:11px}#objects button img{width:25px;height:25px}}
+
+</style>
+<main><header><div class=wordmark><img id=houseicon alt=""><div><small>無限元素　/　野性之聲　·　V13</small><h1>共用客廳</h1></div></div><nav><button id=living>客廳</button><button id=all>角色圖鑑</button></nav></header>
+<section id=gallery><div class=bar><input id=findname placeholder="輸入名字、別名或素材鍵" aria-label="搜尋角色" type=search><button id=newonly>只看野性之聲</button><span id=count></span></div>
+<p>點選人物可對照劇場原立繪，下載透明 PNG，或指定客廳站位。36 位成員都可使用客廳物件。野性之聲四人保留四向行走，其餘角色為斜向試作。</p>
+<div id=grid></div></section>
+<dialog id=detail><div class=bar><h2 id=who></h2><div class=spacer></div><button id=closebtn>關閉 ×</button></div><div class=pair><div><img id=original alt="原始劇場立繪"></div><div><img id=pixel alt="像素全身站姿"></div></div><div class=bar><small id=keyname></small><div class=spacer></div><a id=low>48 px ↓</a><a id=high>64 px ↓</a></div><p id=note></p><div class=bar><select id=slot aria-label="站位"><option value=0>① 沙發前</option><option value=1>② 茶几旁</option><option value=2>③ 電視前</option><option value=3>④ 樓梯旁</option></select><button class=active id=place>放入客廳</button></div></dialog>
+<section id=room hidden>
+<div id=layout>
+<div class=leftSide>
+<div id=player>
+ <canvas id=stage width=2048 height=1152 aria-label="客廳。先選角色，再點物件或地面。"></canvas>
+ <div id=caption role=status></div>
+ <div class=transport>
+ <button id=stopbtn>暫停</button><button id=slowbtn>速度　1×</button><button id=zoom>近看</button>
+ <span class=spacer></span><button id=pins>顯示物件</button><button id=soundButton aria-pressed=false>聲音　關</button>
+ </div>
+</div>
+<div class=actorTop><h3>在客廳的夥伴</h3><span class=spacer></span><button class=textbtn id=nextset>換一組</button><button class=textbtn id=restore>重設四人</button></div>
+<div id=slots></div>
+</div>
+<aside id=dock>
+ <div class=dockhead><div><small>正在操作</small><h2 id=chosenName></h2></div><div class=spacer></div><button id=autobtn aria-pressed=true class=active>自主互動　開</button></div>
+ <div class=panes><button class=active id=sceneTab>客廳互動</button><button id=pairTab>雙人動作</button></div>
+ <div id=scenePane>
+ <label class=pick>夥伴<select id=invite></select></label>
+ <div id=objects></div>
+ <div class=statusline><i></i><div id=taskStatus></div><button id=quitTask>結束</button></div>
+ </div>
+ <div id=pairPane hidden>
+ <div class=socgrid><label>角色<select id=lead></select></label><label>對象<select id=partner></select></label></div>
+ <label class=pick>動作<select id=gesture><option>打招呼</option><option>交談</option><option>表情反應</option><option>拍肩</option><option>抱抱</option><option>準備較勁</option><option>轉頭不理</option><option>鼓勵</option></select></label>
+ <label class=pick>表情<select id=feeling><option>自然</option><option selected>開心</option><option>生氣</option><option>難過</option><option>驚訝</option></select></label>
+ <button class=active id=perform>開始互動</button><div id=report role=status></div>
+ </div>
+ <div class=modeselect><button id=wander>自由走動</button><button id=idle>原地待機</button></div>
+ <span hidden id=control></span>
+</aside>
+</div>
+<div class=bar id=tools><button id=save>儲存合照</button><button id=layer>透明角色層</button><span class=spacer></span><label class=load>換背景<input id=roomfile hidden type=file accept="image/*"></label><button id=homebg>還原客廳</button></div>
+<p id=hint>選一位夥伴，再點客廳裡的物件或右側動作。點地面可移動，點角色頭像可切換操作。換背景沿用原本的家具位置。</p>
+</section>
+</main>
+<script>
+const seq=[["wave","listen",1.5,[0,1,2,3,4,5,4,3,4,3,2,1,0]],["talk","listen",1.95,[0,1,2,3,4,2,3,4,5,0]],["react","listen",1.3,[0,1,2,3,4,5,0]],["pat","patted",2.85,[0,0,1,2,3,4,5,4,5,3,2,1,0,0]],["hug","hugBack",3.6,[0,0,1,1,2,3,4,4,5,5,4,4,3,2,1,1,0,0]],["brace","brace",3.1,[0,1,2,3,4,5,4,5,4,5,3,2,1,0]],["cold","listen",3.45,[0,1,2,3,4,4,5,5,5,4,3,2,1,0]],["cheer","listen",3.05,[0,1,2,3,4,5,4,5,4,3,2,1,0]]],dialogue={"note":"試播用台詞，不列入正史。專屬對話鍵為主動者 id + / + 對象 id，值為四句台詞陣列，依序由雙方輪流說。","pairs":{},"topics":[["你有聽到嗎？","嗯？窗外那個聲音？","對，雨停了。","那待會兒出去走走吧。"],["想喝點什麼？","還有熱茶嗎？","有，剛泡好。","太好了，幫我留一杯。"],["那張唱片聽完了嗎？","剛播完第一面。","我喜歡背面的第一首。","那一起聽吧。"],["沙發縫裡有東西。","是我的撥片嗎？","這片藍色的？","對！我找了一整天。"],["餅乾剩最後一塊。","一人一半？","好，你挑大塊的。","那碎屑也歸我囉。"]],"short":[["嗨！","哈囉！"],[],["嗯？","好耶！","哼！","唉……","咦？！"],["辛苦啦。","謝啦。"],["抱一下。","嗯。"],["準備好了嗎？","隨時奉陪！"],["哼。","好啦，等你想聊。"],["再試一次，我陪你。","好，一起來！"]]},clips={"idle":{"start":0,"count":6},"walk":{"start":6,"count":8},"listen":{"start":14,"count":6},"pat":{"start":20,"count":6},"patted":{"start":26,"count":6},"hug":{"start":32,"count":6},"hugBack":{"start":38,"count":6},"brace":{"start":44,"count":6},"cold":{"start":50,"count":6},"cheer":{"start":56,"count":6},"wave_calm":{"start":62,"count":6},"wave_joy":{"start":68,"count":6},"wave_anger":{"start":74,"count":6},"wave_sad":{"start":80,"count":6},"wave_surprise":{"start":86,"count":6},"talk_calm":{"start":92,"count":6},"talk_joy":{"start":98,"count":6},"talk_anger":{"start":104,"count":6},"talk_sad":{"start":110,"count":6},"talk_surprise":{"start":116,"count":6},"react_calm":{"start":122,"count":6},"react_joy":{"start":128,"count":6},"react_anger":{"start":134,"count":6},"react_sad":{"start":140,"count":6},"react_surprise":{"start":146,"count":6}};const veilLeft=new Image();veilLeft.src='assets/poses/veil_L.png';
+const cast=[{"id":"arashiyama","name":"嵐山","aliases":["嵐山長老"],"ref":"assets/portraits/arashiyama.png","p48":"assets/sprites/arashiyama_48.png","p64":"assets/sprites/arashiyama_64.png","anchor":0.65625,"frames":"assets/poses/arashiyama.png","rig":{"name":"嵐山","file":"poses/arashiyama.png","frames":"frames/arashiyama/","shoulder":[13,36],"upper":12,"forearm":11,"palm":10}},{"id":"arc","name":"亞爾克","aliases":[],"ref":"assets/portraits/arc.png","p48":"assets/sprites/arc_48.png","p64":"assets/sprites/arc_64.png","anchor":0.6041666666666666,"frames":"assets/poses/arc.png","rig":{"name":"亞爾克","file":"poses/arc.png","frames":"frames/arc/","shoulder":[11,35],"upper":12,"forearm":11,"palm":11}},{"id":"area","name":"艾瑞爾","aliases":[],"ref":"assets/portraits/area.png","p48":"assets/sprites/area_48.png","p64":"assets/sprites/area_64.png","anchor":0.6170212765957447,"frames":"assets/poses/area.png","rig":{"name":"艾瑞爾","file":"poses/area.png","frames":"frames/area/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"chitar","name":"瞬介","aliases":[],"ref":"assets/portraits/chitar.png","p48":"assets/sprites/chitar_48.png","p64":"assets/sprites/chitar_64.png","anchor":0.5833333333333334,"frames":"assets/poses/chitar.png","rig":{"name":"瞬介","file":"poses/chitar.png","frames":"frames/chitar/","shoulder":[12,33],"upper":12,"forearm":10,"palm":10}},{"id":"doutou","name":"銳步","aliases":["怒濤銳步"],"ref":"assets/portraits/doutou.png","p48":"assets/sprites/doutou_48.png","p64":"assets/sprites/doutou_64.png","anchor":0.6046511627906976,"frames":"assets/poses/doutou.png","rig":{"name":"銳步","file":"poses/doutou.png","frames":"frames/doutou/","shoulder":[10,36],"upper":10,"forearm":9,"palm":9}},{"id":"electric","name":"伊蕾琪","aliases":[],"ref":"assets/portraits/electric.png","p48":"assets/sprites/electric_48.png","p64":"assets/sprites/electric_64.png","anchor":0.64,"frames":"assets/poses/electric.png","rig":{"name":"伊蕾琪","file":"poses/electric.png","frames":"frames/electric/","shoulder":[11,35],"upper":10,"forearm":9,"palm":8}},{"id":"haosuke","name":"豪助","aliases":[],"ref":"assets/portraits/haosuke.png","p48":"assets/sprites/haosuke_48.png","p64":"assets/sprites/haosuke_64.png","anchor":0.5217391304347826,"frames":"assets/poses/haosuke.png","rig":{"name":"豪助","file":"poses/haosuke.png","frames":"frames/haosuke/","shoulder":[14,33],"upper":14,"forearm":13,"palm":12}},{"id":"horse","name":"颯太","aliases":[],"ref":"assets/portraits/horse.png","p48":"assets/sprites/horse_48.png","p64":"assets/sprites/horse_64.png","anchor":0.6071428571428571,"frames":"assets/poses/horse.png","rig":{"name":"颯太","file":"poses/horse.png","frames":"frames/horse/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"igarashi","name":"五十嵐","aliases":["小五十嵐"],"ref":"assets/portraits/igarashi.png","p48":"assets/sprites/igarashi_48.png","p64":"assets/sprites/igarashi_64.png","anchor":0.6607142857142857,"frames":"assets/poses/igarashi.png","rig":{"name":"五十嵐","file":"poses/igarashi.png","frames":"frames/igarashi/","shoulder":[13,36],"upper":13,"forearm":11,"palm":11}},{"id":"jareth","name":"賈瑞斯","aliases":[],"ref":"assets/portraits/jareth.png","p48":"assets/sprites/jareth_48.png","p64":"assets/sprites/jareth_64.png","anchor":0.6440677966101694,"frames":"assets/poses/jareth.png","rig":{"name":"賈瑞斯","file":"poses/jareth.png","frames":"frames/jareth/","shoulder":[12,35],"upper":12,"forearm":11,"palm":10}},{"id":"kage","name":"影","aliases":[],"ref":"assets/portraits/kage.png","p48":"assets/sprites/kage_48.png","p64":"assets/sprites/kage_64.png","anchor":0.6271186440677966,"frames":"assets/poses/kage.png","rig":{"name":"影","file":"poses/kage.png","frames":"frames/kage/","shoulder":[13,34],"upper":12,"forearm":10,"palm":10}},{"id":"kaiden","name":"凱登","aliases":[],"ref":"assets/portraits/kaiden.png","p48":"assets/sprites/kaiden_48.png","p64":"assets/sprites/kaiden_64.png","anchor":0.5106382978723404,"frames":"assets/poses/kaiden.png","rig":{"name":"凱登","file":"poses/kaiden.png","frames":"frames/kaiden/","shoulder":[14,32],"upper":15,"forearm":13,"palm":12}},{"id":"kang","name":"犺","aliases":[],"ref":"assets/portraits/kang.png","p48":"assets/sprites/kang_48.png","p64":"assets/sprites/kang_64.png","anchor":0.625,"frames":"assets/poses/kang.png","rig":{"name":"犺","file":"poses/kang.png","frames":"frames/kang/","shoulder":[10,36],"upper":11,"forearm":10,"palm":9}},{"id":"kokumei","name":"克明","aliases":[],"ref":"assets/portraits/kokumei.png","p48":"assets/sprites/kokumei_48.png","p64":"assets/sprites/kokumei_64.png","anchor":0.6440677966101694,"frames":"assets/poses/kokumei.png","rig":{"name":"克明","file":"poses/kokumei.png","frames":"frames/kokumei/","shoulder":[13,37],"upper":11,"forearm":10,"palm":10}},{"id":"koushou","name":"高翔","aliases":[],"ref":"assets/portraits/koushou.png","p48":"assets/sprites/koushou_48.png","p64":"assets/sprites/koushou_64.png","anchor":0.5238095238095238,"frames":"assets/poses/koushou.png","rig":{"name":"高翔","file":"poses/koushou.png","frames":"frames/koushou/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"kulu","name":"克爾","aliases":[],"ref":"assets/portraits/kulu.png","p48":"assets/sprites/kulu_48.png","p64":"assets/sprites/kulu_64.png","anchor":0.6041666666666666,"frames":"assets/poses/kulu.png","rig":{"name":"克爾","file":"poses/kulu.png","frames":"frames/kulu/","shoulder":[11,34],"upper":12,"forearm":11,"palm":10}},{"id":"kuzure","name":"崩","aliases":[],"ref":"assets/portraits/kuzure.png","p48":"assets/sprites/kuzure_48.png","p64":"assets/sprites/kuzure_64.png","anchor":0.6363636363636364,"frames":"assets/poses/kuzure.png","rig":{"name":"崩","file":"poses/kuzure.png","frames":"frames/kuzure/","shoulder":[12,36],"upper":13,"forearm":12,"palm":10}},{"id":"lanlan","name":"嵐懶","aliases":["紅焰"],"ref":"assets/portraits/lanlan.png","p48":"assets/sprites/lanlan_48.png","p64":"assets/sprites/lanlan_64.png","anchor":0.5882352941176471,"frames":"assets/poses/lanlan.png","rig":{"name":"嵐懶","file":"poses/lanlan.png","frames":"frames/lanlan/","shoulder":[13,34],"upper":13,"forearm":12,"palm":12}},{"id":"lie","name":"埒","aliases":[],"ref":"assets/portraits/lie.png","p48":"assets/sprites/lie_48.png","p64":"assets/sprites/lie_64.png","anchor":0.6382978723404256,"frames":"assets/poses/lie.png","rig":{"name":"埒","file":"poses/lie.png","frames":"frames/lie/","shoulder":[10,35],"upper":11,"forearm":10,"palm":9}},{"id":"luzi","name":"鹿茲","aliases":[],"ref":"assets/portraits/luzi.png","p48":"assets/sprites/luzi_48.png","p64":"assets/sprites/luzi_64.png","anchor":0.4864864864864865,"frames":"assets/poses/luzi.png","rig":{"name":"鹿茲","file":"poses/luzi.png","frames":"frames/luzi/","shoulder":[9,36],"upper":10,"forearm":9,"palm":8}},{"id":"osae","name":"制","aliases":[],"ref":"assets/portraits/osae.png","p48":"assets/sprites/osae_48.png","p64":"assets/sprites/osae_64.png","anchor":0.5818181818181818,"frames":"assets/poses/osae.png","rig":{"name":"制","file":"poses/osae.png","frames":"frames/osae/","shoulder":[14,36],"upper":12,"forearm":10,"palm":10}},{"id":"owl","name":"梟賢","aliases":["夜瞳梟賢"],"ref":"assets/portraits/owl.png","p48":"assets/sprites/owl_48.png","p64":"assets/sprites/owl_64.png","anchor":0.5925925925925926,"frames":"assets/poses/owl.png","rig":{"name":"梟賢","file":"poses/owl.png","frames":"frames/owl/","shoulder":[13,35],"upper":12,"forearm":11,"palm":10}},{"id":"proto","name":"普洛特","aliases":[],"ref":"assets/portraits/proto.png","p48":"assets/sprites/proto_48.png","p64":"assets/sprites/proto_64.png","anchor":0.4888888888888889,"frames":"assets/poses/proto.png","rig":{"name":"普洛特","file":"poses/proto.png","frames":"frames/proto/","shoulder":[13,35],"upper":13,"forearm":11,"palm":11}},{"id":"roar","name":"洛爾","aliases":["阿洛"],"ref":"assets/portraits/roar.png","p48":"assets/sprites/roar_48.png","p64":"assets/sprites/roar_64.png","anchor":0.5128205128205128,"frames":"assets/poses/roar.png","rig":{"name":"洛爾","file":"poses/roar.png","frames":"frames/roar/","shoulder":[11,35],"upper":12,"forearm":10,"palm":10}},{"id":"rofena","name":"羅菲娜","aliases":[],"ref":"assets/portraits/rofena.png","p48":"assets/sprites/rofena_48.png","p64":"assets/sprites/rofena_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rofena.png","rig":{"name":"羅菲娜","file":"poses/rofena.png","frames":"frames/rofena/","shoulder":[10,35],"upper":9,"forearm":8,"palm":8}},{"id":"rub","name":"劫","aliases":[],"ref":"assets/portraits/rub.png","p48":"assets/sprites/rub_48.png","p64":"assets/sprites/rub_64.png","anchor":0.6153846153846154,"frames":"assets/poses/rub.png","rig":{"name":"劫","file":"poses/rub.png","frames":"frames/rub/","shoulder":[12,35],"upper":11,"forearm":10,"palm":9}},{"id":"sugar","name":"紗母","aliases":["霜糖紗母"],"ref":"assets/portraits/sugar.png","p48":"assets/sprites/sugar_48.png","p64":"assets/sprites/sugar_64.png","anchor":0.55,"frames":"assets/poses/sugar.png","rig":{"name":"紗母","file":"poses/sugar.png","frames":"frames/sugar/","shoulder":[10,36],"upper":10,"forearm":9,"palm":8}},{"id":"takawa","name":"高和","aliases":[],"ref":"assets/portraits/takawa.png","p48":"assets/sprites/takawa_48.png","p64":"assets/sprites/takawa_64.png","anchor":0.5365853658536586,"frames":"assets/poses/takawa.png","rig":{"name":"高和","file":"poses/takawa.png","frames":"frames/takawa/","shoulder":[12,34],"upper":12,"forearm":11,"palm":10}},{"id":"teiner","name":"泰納","aliases":["翠芽泰納"],"ref":"assets/portraits/teiner.png","p48":"assets/sprites/teiner_48.png","p64":"assets/sprites/teiner_64.png","anchor":0.5116279069767442,"frames":"assets/poses/teiner.png","rig":{"name":"泰納","file":"poses/teiner.png","frames":"frames/teiner/","shoulder":[11,36],"upper":10,"forearm":9,"palm":8}},{"id":"tia","name":"緹婭","aliases":["獵牙緹婭","副頭領"],"ref":"assets/portraits/tia.png","p48":"assets/sprites/tia_48.png","p64":"assets/sprites/tia_64.png","anchor":0.6538461538461539,"frames":"assets/poses/tia.png","rig":{"name":"緹婭","file":"poses/tia.png","frames":"frames/tia/","shoulder":[10,35],"upper":10,"forearm":9,"palm":8}},{"id":"ultima","name":"阿爾提瑪","aliases":[],"ref":"assets/portraits/ultima.png","p48":"assets/sprites/ultima_48.png","p64":"assets/sprites/ultima_64.png","anchor":0.5227272727272727,"frames":"assets/poses/ultima.png","rig":{"name":"阿爾提瑪","file":"poses/ultima.png","frames":"frames/ultima/","shoulder":[13,36],"upper":11,"forearm":10,"palm":9}},{"id":"veil","name":"白珥","aliases":[],"ref":"assets/portraits/veil.png","p48":"assets/sprites/veil_48.png","p64":"assets/sprites/veil_64.png","anchor":0.5128205128205128,"frames":"assets/poses/veil.png","rig":{"name":"白珥","file":"poses/veil.png","frames":"frames/veil/","shoulder":[11,35],"upper":11,"forearm":9,"palm":9}},{"id":"volt","name":"弗爾特","aliases":["映像者","映像者船長"],"ref":"assets/portraits/volt.png","p48":"assets/sprites/volt_48.png","p64":"assets/sprites/volt_64.png","anchor":0.5333333333333333,"frames":"assets/poses/volt.png","rig":{"name":"弗爾特","file":"poses/volt.png","frames":"frames/volt/","shoulder":[18,36],"upper":11,"forearm":10,"palm":10}},{"id":"wakima","name":"瓦奇瑪","aliases":[],"ref":"assets/portraits/wakima.png","p48":"assets/sprites/wakima_48.png","p64":"assets/sprites/wakima_64.png","anchor":0.5,"frames":"assets/poses/wakima.png","rig":{"name":"瓦奇瑪","file":"poses/wakima.png","frames":"frames/wakima/","shoulder":[12,37],"upper":12,"forearm":11,"palm":10}},{"id":"zarion","name":"澤里恩","aliases":[],"ref":"assets/portraits/zarion.png","p48":"assets/sprites/zarion_48.png","p64":"assets/sprites/zarion_64.png","anchor":0.5333333333333333,"frames":"assets/poses/zarion.png","rig":{"name":"澤里恩","file":"poses/zarion.png","frames":"frames/zarion/","shoulder":[13,33],"upper":15,"forearm":14,"palm":14}},{"id":"zoma","name":"詛碼","aliases":[],"ref":"assets/portraits/zoma.png","p48":"assets/sprites/zoma_48.png","p64":"assets/sprites/zoma_64.png","anchor":0.5116279069767442,"frames":"assets/poses/zoma.png","rig":{"name":"詛碼","file":"poses/zoma.png","frames":"frames/zoma/","shoulder":[13,36],"upper":11,"forearm":10,"palm":10}}],initial=['arc','zarion','kulu','lanlan'],pos=[[545,912,false],[864,938,true],[1162,897,false],[1490,847,true]],ctx=stage.getContext('2d'),actors=[],bg=new Image();
+let fresh=false,chosen,hold,ready=false;
+for(let p of cast){p.sprite=new Image();p.sprite.src=p.p64;p.sheet=new Image()}
+function tab(show){room.hidden=!show;gallery.hidden=show;all.classList.toggle('active',!show);living.classList.toggle('active',show);if(show)draw();audioTick()}
+all.onclick=()=>tab(false);living.onclick=()=>tab(true)
+function showInfo(p){chosen=p;who.textContent=p.name;keyname.textContent=p.id;original.src=p.ref;pixel.src=p.p64;low.href=p.p48;high.href=p.p64;low.download=p.id+'_48.png';high.download=p.id+'_64.png';note.textContent=(p.aliases.length?'亦可搜尋「'+p.aliases.join('、')+'」。':'')+(p.id=='arc'?'全身造型依亞爾克動畫母圖。':'原立繪未顯示的下裝及足部為試作。')+(p.id=='veil'?'保留單片眼鏡的位置。':'');detail.showModal()}
+closebtn.onclick=()=>detail.close()
+function list(){grid.innerHTML='';let q=findname.value.toLowerCase().trim(),n=0;
+cast.forEach((p,i)=>{if(fresh&&!initial.includes(p.id)||![p.id,p.name,...p.aliases].join(' ').toLowerCase().includes(q))return;let btn=document.createElement('button');btn.innerHTML='<span class=mat><em>'+String(i+1).padStart(2,'0')+'</em><img alt="" src="'+p.p64+'"></span><strong>'+p.name+'</strong>';btn.onclick=()=>showInfo(p);grid.append(btn);n++})
+count.textContent=n+' / 36 位';if(!n)grid.textContent='找不到角色，請換個名字試試。';if(false)grid.insertAdjacentHTML('beforeend','<div id=badge>36 / 36<br>◆<br>64 PX</div>')}
+findname.oninput=list;newonly.onclick=()=>{fresh=!fresh;newonly.classList.toggle('active',fresh);list()};list()
+for(let i=0;i<4;i++){let label=document.createElement('label'),s=document.createElement('select');label.append('①②③④'[i],s);slots.append(label);s.add(new Option('空位',''));cast.forEach(p=>s.add(new Option(p.name,p.id)));s.onchange=()=>assign(i,s.value);actors.push({i,s})}
+const motion=new Image(),keys=new Set(),lineup=['kulu','arc','lanlan','zarion',...cast.filter(p=>!initial.includes(p.id)).map(p=>p.id)],clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const floor=[[350,960],[420,883],[510,803],[587,765],[668,730],[771,730],[799,833],[854,844],[1192,844],[1230,833],[1273,728],[1302,730],[1380,767],[1495,768],[1538,804],[1582,861],[1690,953],[1710,964]]
+function ymin(x){let i=1;while(i<floor.length-1&&x>floor[i][0])i++;let [l,m]=floor[i-1],[r,n]=floor[i];return m+(x-l)*(n-m)/(r-l)}
+function ymax(x){return x>=914&&x<=1132?1029:998}
+function valid(x,y){return x>=350&&x<=1710&&y<=ymax(x)&&y>=ymin(x)}
+let sel=0,paused=false,time=0,last=0,free=true,marker=null;
+function can(a,x,y){if(routeGuide)return valid(x,y)&&!actors.some(b=>b!==a&&b.p&&b.job&&((x-b.x)/168)**2+((y-b.y)/74)**2<1);if(pair?.phase===1&&a!==pair.a&&a!==pair.b&&Math.abs(y-pair.a.y)<83&&x>pair.l.x-152&&x<pair.r.x+152)return false;return valid(x,y)&&!actors.some(b=>b!==a&&b.p&&((x-b.x)/168)**2+((y-b.y)/74)**2<1)}
+function visible(a,u,v){
+ const dx=(v.x-u.x)/168,dy=(v.y-u.y)/74
+ for(let b of actors){
+ if(b===a||!b.p||routeGuide&&!b.job)continue
+ let px=(b.x-u.x)/168,py=(b.y-u.y)/74,f=clamp((dx*px+dy*py)/(dx*dx+dy*dy||1),0,1)
+ if((px-f*dx)**2+(py-f*dy)**2<.999999999999)return false
+ }
+ if(v.x!==u.x)for(let [x] of floor){
+ let f=(x-u.x)/(v.x-u.x)
+ if(f>0&&f<1&&u.y+(v.y-u.y)*f<ymin(x))return false
+ }
+ const n=Math.ceil(Math.hypot(v.x-u.x,v.y-u.y)/10);for(let j=1;j<=n;j++)if(!can(a,u.x+(v.x-u.x)*j/n,u.y+(v.y-u.y)*j/n))return false;return true}
+const nodes=[];for(let x=354;x<1710;x+=38)for(let y=732;y<=1029;y+=24)if(valid(x,y))nodes.push({x,y})
+const distance=(a,b)=>Math.hypot(a.x-b.x,(a.y-b.y)*1.55)
+for(let p of nodes)p.near=nodes.filter(q=>Math.abs(q.x-p.x)<=38&&Math.abs(q.y-p.y)<=24&&p!==q)
+function route(a,t){
+ if(visible(a,a,t))return [t]
+ let front=[],seen=new Map(),best=null,min=1e9
+ for(let p of nodes)if(distance(p,a)<116&&visible(a,a,p)){front.push(p);seen.set(p,null)}
+ for(let n=0;n<front.length;n++){
+ let p=front[n],d=distance(p,t);if(d<min){best=p;min=d;if(d<16)break}
+ for(let q of p.near)if(!seen.has(q)&&visible(a,p,q)){seen.set(q,p);front.push(q)}
+ }
+ if(!best)return []
+ let way=[];for(let p=best;p;p=seen.get(p))way.unshift(p)
+ let result=[],u=a
+ while(way.length){let j=way.length-1;while(j>0&&!visible(a,u,way[j]))j--;u=way[j];result.push(u);way.splice(0,j+1)}
+ return result
+}
+function plan(a,x,y,manual=false){if(manual)directInput();
+ x=clamp(x,351,1709);y=clamp(y,ymin(x)+1,ymax(x)-1);a.goal={x,y};a.path=route(a,a.goal);a.retries=0;a.manual=manual
+ if(manual){sel=a.i;marker={...(a.path.at(-1)||a),until:time+1.2};a.next=time+7}
+}
+function stand(a){a.path=[];a.moving=false;a.next=time+(a.manual?7:1.4+Math.random()*3.1);a.idle=time;a.manual=false;a.face=0}
+function step(a,dt){
+ if(!a.p||a.idx<0||a.social)return;if(a.job){updateJob(a,dt);return}
+ let vx=Number(keys.has('ArrowRight'))-Number(keys.has('ArrowLeft')),vy=Number(keys.has('ArrowDown'))-Number(keys.has('ArrowUp')),direct=a.i==sel&&(vx||vy)
+ let t=a.path[0]
+ if(direct){a.path=[];a.manual=true;t={x:a.x+vx*100,y:a.y+vy*68}}
+ if(!t){
+  if(a.moving)stand(a)
+  if(free&&!a.join&&time>a.next&&!jobs().some(q=>q.job.phase==="go"||q.job.phase==="exit")&&!(pair&&pair.phase<=0)){
+   let options=nodes.filter(q=>{let d=distance(q,a);return d>260&&d<990&&can(a,q.x,q.y)&&!actors.some(b=>b!==a&&b.path?.length&&distance(b.path.at(-1),q)<215)})
+   let q=options[Math.floor(Math.random()*options.length)];if(q)plan(a,q.x,q.y);a.next=time+2
+  }
+  return
+ }
+ let dx=t.x-a.x,dy=t.y-a.y,d=distance(a,t)
+ if(!direct&&d<2){a.path.shift();if(!a.path.length)stand(a);return}
+ let k=Math.min(1,(direct?207:a.join?182:a.manual?185:a.speed)*dt/Math.max(.001,d)),x=a.x+dx*k,y=a.y+dy*k
+ if(direct&&!can(a,x,y)){if(can(a,x,a.y))y=a.y;else if(can(a,a.x,y))x=a.x}
+ if(!can(a,x,y)){
+  a.moving=false
+  if(!direct&&time>a.retry){a.retry=time+.22;if(++a.retries>5)stand(a);else a.path=route(a,a.goal)}
+  return
+ }
+ a.moving=true;a.dist+=distance(a,{x,y});a.x=x;a.y=y;
+ if(Math.abs(dx)>2)a.flip=dx<0
+ a.face=Math.abs(dy)*1.52>Math.abs(dx)?(dy<0?1:0):(dx<0?3:2)
+}
+function tick(dt){if(paused||!ready)return;time+=dt;for(let a of actors)step(a,dt);runHome(dt);if(!jobs().length&&!pendingPair)socialize()}
+function loop(ms){let dt=Math.min(.05,(ms-last)/1000);last=ms;if(!room.hidden&&!paused&&ready){tick(slow?dt/2:dt);draw()}requestAnimationFrame(loop)}
+function selectActor(i){sel=i;controls();actors.forEach(a=>a.s.style.borderColor=a.i==i?'#ffbf62':'');let a=actors[i];control.textContent=a?.p?(a.p.name+(a.idx<0?' · 空位':' · 已選取')):'空位'}
+function assign(i,id){if(pair)cancelPair();let a=actors[i];a.waitTask=null;unassign(a);a.s.value=id;a.p=cast.find(p=>p.id==id);a.idx=lineup.indexOf(id);prepLife(a.p);if(a.p&&!a.p.sheet.src)a.p.sheet.src=a.p.frames;a.flip=pos[i][2];a.dist=0;a.speed=[129,113,140,119][i];a.retry=0;a.manual=false;stand(a);a.next=time+0.55+i*.64;a.idle=time-i*.43;selectActor(i);draw()}
+function reset(){restoreRoom();homeCount=0;batchIndex=0;nextset.textContent='換一組';zoomed=false;zoom.textContent='近看';zoom.classList.remove('active');slow=false;slowbtn.classList.remove('active');slowbtn.textContent='速度　1×';cancelPair();lockUntil=0;setAuto(true);actors.forEach((a,i)=>{[a.x,a.y]=pos[i];assign(i,initial[i])});marker=null;selectActor(0);setMode(true);pause(false)}
+restore.onclick=reset;place.onclick=()=>{assign(+slot.value,chosen.id);detail.close();tab(true);window.scrollTo(0,0)}
+function setMode(v){free=v;wander.classList.toggle('active',free);idle.classList.toggle('active',!free);if(!v){cancelPair();stopAll();for(const a of actors)if(!a.job)stand(a)}controls()}
+function pause(v){paused=v;audioTick();stopbtn.textContent=v?'繼續':'暫停';draw()}
+wander.onclick=()=>{setMode(true);pause(false);actors.forEach((a,i)=>a.next=time+.17*i)}
+idle.onclick=()=>{setMode(false);pause(false)}
+stopbtn.onclick=()=>pause(!paused)
+function frame(a){if(a.moving)return 6+(Math.floor(a.dist/(a.face<2?9:12))%8)
+let ms=(time-a.idle)*1000%2580;return ms<480?0:ms<810?1:ms<1260?2:ms<1650?3:ms<2460?4:5}
+function draw(clear=false,ui=true){
+ if(!ready)return;ctx.clearRect(0,0,2048,1152);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';let z=Math.min(2048/bg.width,1152/bg.height);if(!clear)ctx.drawImage(bg,(2048-z*bg.width)/2,(1152-z*bg.height)/2,z*bg.width,z*bg.height)
+ if(ui&&marker&&marker.until>time){ctx.strokeStyle='#ffe7a8';ctx.lineWidth=3;ctx.beginPath();ctx.ellipse(marker.x,marker.y,28,10,0,0,Math.PI*2);ctx.stroke()}
+ ctx.imageSmoothingEnabled=false; if(!clear)worldBase()
+ for(let a of [...actors].sort((a,b)=>a.y+(a.social?.dy||0)+Number(!!a.social?.top)*3-b.y-(b.social?.dy||0)-Number(!!b.social?.top)*3)){
+ if(!a.p)continue;let z=clockPose(a),im=a.p.sprite,h=z.h||heightAt(a.y),w=Math.round(h*im.width/64)
+ a.w=w;a.h=h;ctx.save();ctx.translate(Math.round(a.x+(a.social?.dx||z.dx||0)),Math.round(a.y+(a.social?.dy||z.dy||0)));ctx.save();if(z.chair&&a.y<715)ctx.translate(0,-56);ctx.scale(1,.21);let g=ctx.createRadialGradient(0,0,0,0,0,h*.34);g.addColorStop(0,'#271312d9');g.addColorStop(.53,'#3618116b');g.addColorStop(1,'#341b1200');ctx.fillStyle=g;ctx.fillRect(-h,-h,2*h,2*h);ctx.restore()
+ if(!z.kind||!drawLife(a,h,z))showFrame(a,h)
+ ctx.restore()
+ if(!clear&&z.fx)actorFX(a,z)
+ if(!clear&&a.y<797)tableFront()
+ }
+ if(!clear)lights()
+ decorate(ui);if(ui)updateUI()
+}
+function xy(e){let r=stage.getBoundingClientRect();let [x,y,w,h]=viewport||[0,0,2048,1152];return [x+(e.clientX-r.left)*w/r.width,y+(e.clientY-r.top)*h/r.height]}
+stage.onpointerdown=e=>{
+ let [x,y]=xy(e),k=hitObject(x,y)
+ let a=[...actors].sort((a,b)=>b.y-a.y).find(a=>a.p&&Math.abs(a.x+(a.social?.dx||0)-x)<a.h*.31&&y>a.y-a.h&&y<a.y)
+ if((pinMode||!a)&&k&&!pairTabOpen&&bg.src===mainRoom){hoverId='';sceneRequest(actors[sel],k,true,invite.value);draw();return}
+ if(a){selectActor(a.i);focusActor=a.job?a:null;hold={a,x,y,dx:a.x-x,dy:a.y-y};stage.setPointerCapture(e.pointerId);updateUI(true);return}
+ a=actors[sel];if(a?.p)goTo(a,x,y)
+}
+function goTo(a,x,y){
+ const run=()=>{pause(false);plan(a,x,y,true)}
+ directInput()
+ if(a.job){a.waitTask=run;leave(a,true);pause(false)}else run()
+}
+stage.onpointermove=e=>{let [x,y]=xy(e);if(!hold){let id=hitObject(x,y)
+ if(hoverId!==id){hoverId=pairTabOpen||bg.src!==mainRoom?'':id;stage.style.cursor=hoverId?'pointer':'grab';if(paused)draw()}
+ return}
+ if(Math.hypot(x-hold.x,y-hold.y)>10)hold.move=true}
+stage.onpointerleave=()=>{hoverId='';if(paused)draw()}
+stage.onpointerup=e=>{
+ if(!hold)return;let {a,move,dx,dy}=hold,[x,y]=xy(e);hold=null
+ if(move)goTo(a,x+dx,y+dy);else if(!a.job&&!a.social&&!a.join){stand(a);a.next=time+7}
+ draw()
+}
+stage.onpointercancel=()=>hold=null
+window.onkeydown=e=>{if(room.hidden||e.target.matches('select,input')||!e.key.startsWith('Arrow'))return;e.preventDefault();directInput();let a=actors[sel];if(a.job){a.waitTask=null;leave(a,true)}keys.add(e.key);if(paused)pause(false)}
+
+window.onkeyup=e=>keys.delete(e.key);window.onblur=()=>keys.clear()
+actors.forEach(a=>{a.s.onfocus=()=>selectActor(a.i);a.s.onchange=()=>{assign(a.i,a.s.value);a.s.blur()}})
+homebg.onclick=async()=>{bg.src=mainRoom;await bg.decode();roomfile.value="";draw();hint.textContent="已還原指定客廳。"};roomfile.onchange=async()=>{if(!roomfile.files[0])return;const url=URL.createObjectURL(roomfile.files[0]);try{let temp=new Image();temp.src=url;await temp.decode();bg.src=url;await bg.decode();draw();hint.textContent='已載入本機圖片。行走範圍仍依野性之聲客廳配置。'}catch{hint.textContent='圖片無法載入。'}finally{URL.revokeObjectURL(url)}}
+function saveAs(clear){draw(clear,false);let l=document.createElement('a');l.download=clear?'人物.png':'客廳合照.png';l.href=stage.toDataURL();l.click();draw()}
+save.onclick=()=>saveAs(false);layer.onclick=()=>saveAs(true);
+
+const social=new Image(),talkNames=['打招呼','交談','表情反應','拍肩','抱抱','準備較勁','轉頭不理','鼓勵'],feelNames=['自然','開心','生氣','難過','驚訝']
+const label=a=>'①②③④'[a.i]+' '+(a.p?.name||'空位')
+let auto=true,pair=null,when=1.3,done=0,failed=0,previous='',lockUntil=0
+function controls(){
+ let was=partner.value
+ lead.replaceChildren();partner.replaceChildren()
+ for(let a of actors){lead.add(new Option(label(a),a.i));if(a.i!==sel&&a.idx>=0)partner.add(new Option(label(a),a.i))}
+ if([...partner.options].some(o=>o.value===was))partner.value=was
+ lead.value=String(sel);perform.disabled=actors[sel].idx<0||!partner.options.length
+ if(ready)updateUI(true); if(perform.disabled)report.textContent='請先選兩位角色。'
+ else if(!pair)report.textContent=free?'自由走動中':'原地待機中'
+}
+function setAuto(v){auto=v;autobtn.textContent='自主互動　'+(v?'開':'關');autobtn.classList.toggle('active',v);autobtn.setAttribute('aria-pressed',String(v));when=time+2.5}
+function cancelPair(msg=''){
+ if(pair)for(const a of [pair.a,pair.b,...(pair.waiting||[])]){a.social=null;a.join=false;stand(a);a.next=time+.4+Math.random()*1.2}
+ caption.textContent=msg||"選兩位角色，試試拍肩或抱抱。";pair=null;when=time+2+Math.random()*2
+ report.textContent=msg||(free?'自由走動中':'原地待機中')
+}
+function begin(a,b,act,feel,manual,retry=false){
+ if(!a||!b||a===b||a.idx<0||b.idx<0)return false
+ if(pair)cancelPair()
+ let l=a.x<=b.x?a:b,r=l===a?b:a
+ // Choose two level positions far enough apart for the hands; each must be reachable.
+ let options=[]
+ for(let y=760;y<994;y+=24)for(let x=360;x<=1440;x+=32){
+  let u={x,y},v={x:x+252,y}
+  if(!valid(x,y)||!valid(v.x,y)||!can(l,x,y)||!can(r,v.x,y)||[1,2,3,4,5,6,7].some(j=>!valid(x+31.5*j,y)))continue
+  if(actors.some(q=>q.p&&q!==l&&q!==r&&q.x>x-160&&q.x<v.x+160&&Math.abs(q.y-y)<100))continue
+  options.push({u,v,cost:distance(l,u)+distance(r,v)+Math.abs(distance(l,u)-distance(r,v))*.38+Math.abs(y-900)*.25})
+ }
+ options.sort((p,q)=>p.cost-q.cost)
+ for(let {u,v} of options.slice(0,20)){
+  let R=route(r,v),L=route(l,u);if(!manual&&(R.length>1||L.length>1||distance(r,v)>780||distance(l,u)>780))continue
+  if(!manual){
+ let safe=true,dl=distance(l,u),dr=distance(r,v)
+ for(let step=0;step<=Math.max(dl,dr)+4;step+=4){
+   let fl=Math.min(1,step/Math.max(dl,.001)),fr=Math.min(1,step/Math.max(dr,.001))
+   let x=l.x+(u.x-l.x)*fl,y=l.y+(u.y-l.y)*fl,X=r.x+(v.x-r.x)*fr,Y=r.y+(v.y-r.y)*fr
+   if(Math.hypot((x-X)/176,(y-Y)/81)<1||!can(l,x,y)||!can(r,X,Y)){safe=false;break}
+ }
+ if(!safe)continue
+ }
+ if(!R.length||!L.length||distance(R.at(-1),v)>24||distance(L.at(-1),u)>24)continue
+  for(let [p,t,way] of [[l,u,L],[r,v,R]]){
+   stand(p);p.goal=t;p.path=way;p.join=true;p.retries=0;p.retry=0
+  }
+  for(let z of actors)if(z!==l&&z!==r&&z.idx>=0&&!z.manual&&z.path.length){
+ let points=[u,v,l,r,...R,...L]
+ if(points.some(t=>distance(t,z)<550||z.path.some(p=>distance(t,p)<550)))stand(z)
+ }
+  pair={a,b,act,feel,manual,phase:0,start:time,deadline:time+11,u,v,l,r}
+  caption.textContent='正在靠近　·　'+talkNames[act];report.textContent=a.p.name+' 正走向 '+b.p.name+'　·　'+talkNames[act]
+  return true
+ }
+ if(manual&&!retry){
+  let bystanders=actors.filter(q=>q!==a&&q!==b&&q.idx>=0).sort((q,w)=>q.x-w.x)
+  if(bystanders.length){
+   stand(a);stand(b);a.join=b.join=true
+   let waiting=[]
+   for(let [j,q] of bystanders.entries()){
+    let dest=q.x<1030?[710,754]:[1390,785]
+    if(bystanders.length==2)dest=j==0?[710,754]:[1390,785]
+    let candidates=[dest,[585,805],[1498,818],[410,967],[1640,967]]
+    for(let [x,y] of candidates){
+     if(!can(q,x,y)||waiting.some(w=>distance(w.goal,{x,y})<180))continue
+     let path=route(q,{x,y})
+     if(path.length&&distance({x,y},path.at(-1))<27){
+      stand(q);q.path=path;q.goal={x,y};q.join=true;q.retries=0;waiting.push(q);break
+     }
+    }
+   }
+   pair={a,b,l,r,act,feel,manual,phase:-1,waiting,start:time}
+   report.textContent='正在讓出交談空間…';return true
+  }
+ }
+ if(manual)report.textContent='附近沒有足夠空間，請移動後再試。'
+ return false
+}
+function socialize(){
+ if(!pair){
+  if(!auto||!free||time<when||keys.size||hold||time<lockUntil)return
+  let opts=[]
+  for(let a of actors)for(let b of actors)if(distance(a,b)<650&&a!==b&&a.idx>=0&&b.idx>=0&&!a.manual&&!b.manual){
+   let key=[a.i,b.i].sort().join('')
+   opts.push({a,b,key,z:distance(a,b)*.7+Math.random()*520+(previous===key?900:0)})
+  }
+  when=time+1.2
+  for(let {a,b,key} of opts.sort((p,q)=>p.z-q.z)){
+   let g=Math.floor(Math.random()*8)
+   if(begin(a,b,g,g==0?1:Math.floor(Math.random()*5),false)){previous=key;break}
+  }
+  return
+ }
+ const {a,b,act,feel,start,phase,l,r}=pair
+ if(phase===-1){
+  if(time-start<4.8&&pair.waiting.some(q=>q.path.length))return
+  let other=pair.waiting;cancelPair()
+  for(let q of other)q.next=time+6
+  if(!begin(a,b,act,feel,true,true))failed++
+  return
+ }
+ if(!phase){
+  if(time-start>5.8&&!pair.replanned){
+   let was=pair.manual
+   cancelPair()
+   if(begin(a,b,act,feel,was,true)||!was&&begin(a,b,act,feel,true,true)){pair.replanned=true;pair.manual=was;return}
+   failed++;return
+  }
+  if(time>pair.deadline){failed++;cancelPair('這次沒能會合，已恢復行動。');return}
+  if(a.path.length||b.path.length)return
+  let space=r.x-l.x
+  if(space<209||space>300||Math.abs(a.y-b.y)>40){
+   if(pair.retry&&time<pair.retry)return
+   pair.retry=time+.4
+   for(let [p,t] of [[l,pair.u],[r,pair.v]])if(distance(p,t)>10){p.path=route(p,t);p.retries=0}
+   return
+  }
+  if(actors.some(q=>q.p&&q!==a&&q!==b&&Math.abs(q.y-a.y)<83&&q.x>l.x-152&&q.x<r.x+152)){
+ if(!pair.retryCheck){pair.retryCheck=time;return}
+ if(time-pair.retryCheck<.5)return
+ let holdManual=pair.manual;cancelPair();if(!begin(a,b,act,feel,holdManual,true)&&!begin(a,b,act,feel,true,true))failed++;if(pair)pair.manual=holdManual;return
+ }
+ pair.phase=1;pair.start=time;l.flip=false;r.flip=true;l.face=r.face=0
+  report.textContent=a.p.name+' 和 '+b.p.name+'　·　'+talkNames[act]+'　/　'+feelNames[feel]
+ }
+ let d=time-pair.start,[role,other,period,steps]=seq[act]
+ let count=act===1?4:act<3?2:1,turn=Math.floor(d/period)
+ if(turn>=count){done++;cancelPair();return}
+ if(!pair.lines)pair.lines=dialogue.pairs[a.p.id+'/'+b.p.id]||(act===1?dialogue.topics[topicCursor++%dialogue.topics.length]:dialogue.short[act])
+ let t=d/period-turn, beat=Math.min(steps.length-1,Math.floor(t*steps.length)),j=steps[beat]
+ let rightNow=act<3?turn%2: +(t>.56),speaker=rightNow?b:a
+ const scale=heightAt((a.y+b.y)/2)/64
+ let gap=act==3?a.p.rig.shoulder[0]+b.p.rig.shoulder[0]+24:act==4?24:act==5?Math.max(61,a.p.rig.shoulder[0]+b.p.rig.shoulder[0]+36):0
+ let close=gap?clamp(Math.min(t,1-t)*(act===4?3.5:5.2),0,1):0
+ close=close*close*(3-2*close)
+ let text=act==1?pair.lines[turn]:act==2?dialogue.short[2][rightNow&&feel==2?4:feel]:pair.lines[rightNow]
+ if(act>2&&(t<.13||t>.88)||act<3&&t>.96)text=''
+ for(let p of [a,b]){
+  let isLead=act<3?speaker===p:p===a, m=p===a?feel:(feel===2?4:feel===3?3:act===0?1:feel)
+  let pose=isLead?role:other,fr=j
+  if(pose==='listen'){fr=Math.floor(t*6);if(act==6&&t>.35){pose='react';m=4}}
+  if(act==3&&p===b)fr=j==4?3:0
+  if(act==7&&p===b&&t>.43){pose='react';m=1;fr=3}
+  if(act==4&&j<2&&j>0){pose='walk';fr=t<.5?2:6}
+  if(['wave','talk','react'].includes(pose))pose+='_'+['calm','joy','anger','sad','surprise'][m]
+  let dx=close*(r.x-l.x-gap*scale)*.5*(p===l?1:-1)
+  let dy=close*((a.y+b.y)*.5-p.y+(act===4&&p===a?2*scale:0))
+  p.social={pose,j:fr,act,m,dx,dy,active:speaker===p,msg:p===speaker?text:'',top:p===a&&(act===3||act===4)}
+ }
+ let title=a.p.name+' × '+b.p.name+'　·　'+talkNames[act]
+ report.textContent=title
+ caption.textContent=text?speaker.p.name+'　「'+text+'」':title
+}
+lead.onchange=()=>{selectActor(+lead.value);lead.blur();updateUI(true);draw()}
+autobtn.onclick=()=>{setAuto(!auto);if(!auto&&pair&&!pair.manual)cancelPair();if(auto){setMode(true);nextHome=time+1.1;pause(false)}else{for(let a of jobs())if(!a.job.manual)leave(a,true)}}
+perform.onclick=startPairNow
+function directInput(){if(pair)cancelPair();pendingPair=null;lockUntil=time+6}
+let topicCursor=0,batchIndex=0,zoomed=false,slow=false
+const heightAt=y=>Math.round(231+47*clamp((y-730)/300,0,1))
+const guests=lineup.slice(4)
+nextset.onclick=()=>{
+ const members=guests.slice(batchIndex*4,batchIndex*4+4)
+ cancelPair();restoreRoom()
+ actors.forEach((a,i)=>{[a.x,a.y]=pos[i];assign(i,members[i])})
+ selectActor(0);partner.value=1;pause(false);setMode(true);batchIndex=(batchIndex+1)%8
+ nextset.textContent='換一組　'+(batchIndex||8)+'/8';when=time+2.5
+}
+slowbtn.onclick=()=>{slow=!slow;slowbtn.textContent=slow?'速度　½×':'速度　1×';slowbtn.classList.toggle('active',slow)}
+zoom.onclick=()=>{zoomed=!zoomed;zoom.classList.toggle('active',zoomed);zoom.textContent=zoomed?'看全景':'近看';draw()}
+function showFrame(a,h){
+ const s=a.social,p=a.p,f=frame(a),v=p.id==='veil'&&a.flip
+ if(a.idx<4&&!s){
+  if(a.face==0&&a.flip)ctx.scale(-1,1)
+  ctx.drawImage(motion,88*f,72*(a.idx*4+a.face),88,72,-Math.round(44*h/64),-Math.round(69*h/64),Math.round(88*h/64),Math.round(72*h/64))
+ }else{
+  let k=s?s.pose:f<6?'idle':'walk',idx=clips[k].start+(s?s.j:f<6?f:f-6),sheet=v?veilLeft:p.sheet
+  if(!v&&a.flip)ctx.scale(-1,1)
+  if(!sheet.naturalWidth){ctx.drawImage(p.sprite,-Math.round(p.anchor*a.w),-h,a.w,h);return}
+  ctx.drawImage(sheet,idx%12*96,Math.floor(idx/12)*76,96,76,-Math.round(48*h/64),-Math.round(70*h/64),Math.round(96*h/64),Math.round(76*h/64))
+ }
+}
+let viewport=null
+function decorate(ui){
+ viewport=null
+ if(!ui)return
+ let leadAct=focusActor?.job?focusActor:jobs()[0]
+ let focus=leadAct?actors.filter(q=>q.job&&sameGroup(q,leadAct)):pair?.phase===1?[pair.a,pair.b]:[actors[sel],actors[+partner.value]].filter(a=>a?.p)
+ if(zoomed&&focus.length){
+ let xmin=Math.min(...focus.map(q=>q.x)),xmax=Math.max(...focus.map(q=>q.x)),cy=focus.reduce((u,v)=>u+v.y,0)/focus.length-175
+ let w=Math.min(2048,Math.max(920,xmax-xmin+565)),h=w*9/16
+ viewport=[clamp((xmin+xmax-w)/2,0,2048-w),clamp(cy-h/2,0,1152-h),w,h]
+ }
+ for(let a of actors)if(a.social?.msg)signal(a)
+ let msg=conversation()
+ if(msg)signal(msg.actor,{msg:msg.text,m:msg.actor.job?.lead?0:1,dx:0,dy:0})
+ if(pinMode||hoverId)highlight()
+ if(viewport){ctx.imageSmoothingEnabled=false;ctx.drawImage(stage,...viewport,0,0,2048,1152)}
+}
+function signal(p,adHoc){
+ let s=adHoc||p.social,text=s.msg
+ ctx.save();ctx.font='bold 34px "Noto Sans CJK TC", sans-serif'
+ let w=Math.max(115,Math.ceil(ctx.measureText(text).width)+54),y=p.y+s.dy-p.h-67
+ let x=p.x+s.dx,l=viewport?viewport[0]+16:15,r=viewport?viewport[0]+viewport[2]-16:2033,u=clamp(x+(p.job?.k==='lamp'?-121:p.job?.k==='tv'&&!isSofa(p.job)?66:0),l+w/2,r-w/2)
+ ctx.fillStyle='#271e26ab';ctx.beginPath();ctx.roundRect(u-w/2-2,y-29,w+4,67,22);ctx.fill()
+ ctx.fillStyle=['#fff8e8','#ffe8b6','#ffb298','#cce7f9','#edd5ff'][s.m]
+ ctx.beginPath();ctx.roundRect(u-w/2,y-30,w,62,21);ctx.fill()
+ ctx.beginPath();ctx.moveTo(x-13,y+26);ctx.lineTo(x,y+47);ctx.lineTo(x+10,y+26);ctx.fill()
+ ctx.fillStyle='#2b2128';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,u,y+1);ctx.restore()
+}
+
+const {spots,seats}={"spots":{"guitar":{"name":"彈吉他","at":[646,771],"spot":[529,574],"rect":[487,473,164,238],"flip":true,"sec":10.4,"talk":["來試一小段。","這段我喜歡！","副歌一起？","好啊，算我一個。"]},"sofa":{"name":"坐沙發","at":[755,765],"spot":[1023,576],"rect":[828,528,397,134],"sec":15,"talk":["終於可以坐一下了。","旁邊還有位子嗎？","來，這邊。","好舒服……"]},"record":{"name":"放唱片","off":"停唱片","at":[1508,787],"spot":[1701,589],"rect":[1620,506,205,167],"sec":10.4,"talk":["想聽點輕鬆的。","這個節奏不錯。","換你選下一張。","好，聽完這面再換。"]},"tv":{"name":"開電視","off":"關電視","at":[554,881],"spot":[345,596],"rect":[260,491,159,245],"flip":true,"sec":13,"talk":["看看今天播什麼。","等我，我也要看。","海上的風好像很大。","那條小船好厲害。"]},"amp":{"name":"開音箱","off":"關音箱","at":[416,965],"spot":[234,867],"rect":[151,795,155,194],"flip":true,"sec":4,"talk":["音箱接好了。","試一下音量？","再彈幾個和弦吧。","這樣剛剛好。"]},"lamp":{"name":"關燈","off":"開燈","at":[1494,773],"spot":[1573,507],"rect":[1525,453,101,209],"sec":3.4,"talk":["燈調暗一點吧。","這樣剛剛好。"]},"coffee":{"name":"喝咖啡","at":[1290,767],"spot":[1055,654],"rect":[1008,620,65,101],"sec":12.6,"talk":["還好，咖啡還熱著。","聞起來好香。","要不要也泡一杯？","好，等等換我來泡。"]},"window":{"name":"看窗外","at":[755,735],"spot":[838,411],"rect":[676,303,339,223],"sec":8.8,"talk":["你看，窗外！","那隻小鳥又來啦。","牠在看我們嗎？","可能在找早餐吧。"]},"book":{"name":"翻書","at":[1290,767],"spot":[1129,683],"rect":[1074,639,101,82],"sec":13.6,"talk":["我上次看到哪了……","書籤在後面那頁。","啊，找到了！","看完借我。"]},"plant":{"name":"澆水","at":[1618,943],"spot":[1851,850],"rect":[1768,738,159,265],"sec":6.8,"talk":["土有點乾了。","慢慢澆，別灑了。","這裡長新葉了！","真的耶。"]}},"seats":[{"at":[753,775],"lane":[[759,734],[795,706],[928,703]],"flip":false},{"at":[1295,777],"lane":[[1283,736],[1252,706],[1111,703]],"flip":true}]},lifeMeta={"size":[96,76],"anchor":[48,70],"columns":10,"clips":{"seat":{"start":0,"count":6},"sitdown":{"start":6,"count":4},"gaze":{"start":10,"count":6},"groove":{"start":16,"count":8},"clap":{"start":24,"count":6},"touchMid":{"start":30,"count":6},"touchHigh":{"start":36,"count":6},"touchLow":{"start":42,"count":6},"touchLamp":{"start":48,"count":6},"tv":{"start":54,"count":6},"play":{"start":60,"count":8},"sip":{"start":68,"count":8},"read":{"start":76,"count":8},"water":{"start":84,"count":8},"sofaCup":{"start":92,"count":8},"sofaBook":{"start":100,"count":8},"takeCup":{"start":108,"count":8},"takeBook":{"start":116,"count":8}},"cast":{"arashiyama":"life/arashiyama.png","arc":"life/arc.png","area":"life/area.png","chitar":"life/chitar.png","doutou":"life/doutou.png","electric":"life/electric.png","haosuke":"life/haosuke.png","horse":"life/horse.png","igarashi":"life/igarashi.png","jareth":"life/jareth.png","kage":"life/kage.png","kaiden":"life/kaiden.png","kang":"life/kang.png","kokumei":"life/kokumei.png","koushou":"life/koushou.png","kulu":"life/kulu.png","kuzure":"life/kuzure.png","lanlan":"life/lanlan.png","lie":"life/lie.png","luzi":"life/luzi.png","osae":"life/osae.png","owl":"life/owl.png","proto":"life/proto.png","roar":"life/roar.png","rofena":"life/rofena.png","rub":"life/rub.png","sugar":"life/sugar.png","takawa":"life/takawa.png","teiner":"life/teiner.png","tia":"life/tia.png","ultima":"life/ultima.png","veil":"life/veil.png","volt":"life/volt.png","wakima":"life/wakima.png","zarion":"life/zarion.png","zoma":"life/zoma.png"}},lifeSource={"arashiyama":"assets/life/arashiyama.png","arc":"assets/life/arc.png","area":"assets/life/area.png","chitar":"assets/life/chitar.png","doutou":"assets/life/doutou.png","electric":"assets/life/electric.png","haosuke":"assets/life/haosuke.png","horse":"assets/life/horse.png","igarashi":"assets/life/igarashi.png","jareth":"assets/life/jareth.png","kage":"assets/life/kage.png","kaiden":"assets/life/kaiden.png","kang":"assets/life/kang.png","kokumei":"assets/life/kokumei.png","koushou":"assets/life/koushou.png","kulu":"assets/life/kulu.png","kuzure":"assets/life/kuzure.png","lanlan":"assets/life/lanlan.png","lie":"assets/life/lie.png","luzi":"assets/life/luzi.png","osae":"assets/life/osae.png","owl":"assets/life/owl.png","proto":"assets/life/proto.png","roar":"assets/life/roar.png","rofena":"assets/life/rofena.png","rub":"assets/life/rub.png","sugar":"assets/life/sugar.png","takawa":"assets/life/takawa.png","teiner":"assets/life/teiner.png","tia":"assets/life/tia.png","ultima":"assets/life/ultima.png","veil":"assets/life/veil.png","volt":"assets/life/volt.png","wakima":"assets/life/wakima.png","zarion":"assets/life/zarion.png","zoma":"assets/life/zoma.png"},lifeLeft="assets/life/veil_L.png",musicFiles={"guitar":"assets/music/guitar.mp3","record":"assets/music/record.mp3"};
+// Home activities. Anchors use room pixels. All times are simulation seconds.
+const jobs=()=>actors.filter(a=>a.job)
+const spotNames=Object.keys(spots),seatedKeys=['sofa','coffee','book']
+let nextHome=1.45,homeCount=0,partyCount=0,homeBag=[],pinMode=false,hoverId='',focusActor=null,notice='',noticeUntil=0,pendingPair=null,chain=0,weather=0
+let roomState={tv:false,record:false,lamp:false,amp:false,lastWater:-99,recordStart:0,nightStart:0}
+const stats={start:0,complete:0,joined:0,interrupted:0,aborted:0,played:{},switches:0,help:{lamp:0,record:0}}
+const objName=k=>roomState[k]&&spots[k]?.off?spots[k].off:spots[k]?.name
+const isSofa=j=>j?.seat!=null
+const clamp01=n=>clamp(n,0,1)
+const ramp=t=>clamp01(t)**2*(3-2*clamp01(t))
+const loc=(x,y)=>({x,y}),dist=(a,b)=>Math.hypot(a.x-b.x,(a.y-b.y)*1.55)
+const nearest=(a,options)=>options.sort((p,q)=>dist(a,p)-dist(a,q))[0]
+const freeSpot=(a,x,y,margin=166)=>valid(x,y)&&actors.every(b=>!b.p||b===a||((b.x-x)/margin)**2+((b.y-y)/74)**2>=1)
+const say=(s,d=3.2)=>{notice=s;noticeUntil=time+d;caption.textContent=s}
+function stationLabel(a){let j=a.job;if(!j)return ''
+ return j.lead?({sofa:'一起坐',clap:'聽琴',groove:'跟著節拍',look:'一起看',watch:'一起看',friend:'陪伴',guitar:'試音'}[j.k]||'一起休息'):j.title}
+const effects={guitar:'play',sofa:'seat',record:'touchHigh',tv:'tv',lamp:'touchLamp',amp:'touchMid',window:'gaze',plant:'water',coffee:'sofaCup',book:'sofaBook',look:'gaze',groove:'groove',clap:'clap',friend:'listen',watch:'seat'}
+const resting=(a)=>a.job&&['settle','use','stay','lift','back'].includes(a.job.phase)
+function held(k){return actors.find(a=>a.job?.k===k&&a.job.carry)}
+function sameGroup(a,b){return a.job&&b.job&&a.job.group===b.job.group}
+function title(a){return a?.p?.name||''}
+function setPhase(a,k){const j=a.job;j.phase=k;j.t0=time;j.slide=null;a.moving=false}
+function restoreRoom(){
+ for(let a of actors){a.job=null;a.join=false;a.waitTask=null}
+ pendingPair=null;focusActor=null;notice='';noticeUntil=0;homeBag=[];chain=0
+ roomState={tv:false,record:false,lamp:false,amp:false,lastWater:-99,recordStart:0,nightStart:0}
+ nextHome=time+1.45
+}
+function unassign(a){
+ if(!a?.job)return
+ let j=a.job
+ for(let z of actors)if(z.job?.lead===a){
+ z.job.lead=null
+ if(j.interrupted||!z.job.started&&z.job.k!=='guitar')leave(z,true)
+ else if(z.job.k!=='guitar')z.job.end=Math.min(z.job.end,time+1.25)
+ }
+ if(!valid(a.x,a.y)){
+ let best=nearest(a,nodes.filter(q=>freeSpot(a,q.x,q.y)))
+ if(best){a.x=best.x;a.y=best.y}
+ }
+ a.job=null;a.join=false;stand(a);a.next=time+1.3
+}
+function finishJob(a,aborted=false){
+ let j=a.job;if(!j)return
+ if(j.interrupted)stats.interrupted++
+ else if(aborted){stats.aborted++;if(j.manual)say('附近有點擠，'+title(a)+' 先讓出通道。')}
+ else stats.complete++
+ let next=a.waitTask;a.waitTask=null
+ if(focusActor===a)focusActor=actors.find(q=>q!==a&&q.job?.group===j.group)||null
+ unassign(a)
+ if(!jobs().length){nextHome=time+2.5;when=time+1.6;chain++;if(chain%3)when=nextHome+3.4}
+ if(next)next()
+}
+function leave(a,interrupted=false){
+ let j=a.job;if(!j)return
+ if(interrupted)j.interrupted=true
+ if(['putBack','rise','exit'].includes(j.phase))return
+ if(j.phase==='use'&&j.carry&&(j.k==='coffee'||j.k==='book')){setPhase(a,'putBack');return}
+ if(j.phase==='entrance'||isSofa(j)&&j.phase!=='go'){
+ if(j.phase==='entrance'){
+ let back=seats[j.seat].lane.slice(0,j.passage).reverse()
+ j.lane=back.concat([seats[j.seat].at]);j.passage=0;setPhase(a,'exit');return
+ }
+ setPhase(a,'rise');return}
+ finishJob(a)
+}
+let routeGuide=false
+function yieldTo(walker,guide){
+ const t=guide.at(-1)
+ function margin(p){
+ let g=5
+ for(let i=1;i<guide.length;i++){
+ let a=guide[i-1],b=guide[i],dx=(b.x-a.x)/168,dy=(b.y-a.y)/74,px=(p.x-a.x)/168,py=(p.y-a.y)/74
+ let u=clamp01((px*dx+py*dy)/(dx*dx+dy*dy||1))
+ g=Math.min(g,Math.hypot(px-u*dx,py-u*dy))
+ }
+ return g}
+ for(let a of actors){
+ if(!a.p||a===walker||a.job||a.social||a.join||a.manual||margin(a)>1.09&&(!a.path.length||margin(a.path.at(-1))>1.1))continue
+ if(a.path?.length&&margin(a.path.at(-1))>1.18&&a.moving)continue
+ let v=[]
+ for(let n of nodes){
+ if(!freeSpot(a,n.x,n.y,172)||dist(a,n)<18||actors.some(o=>o!==a&&o.p&&o.path.length&&dist(o.path.at(-1),n)<174))continue
+ let d=margin(n)
+ if(d<1.04)continue
+ let score=dist(a,n)+Math.max(0,1.3-d)*260+Math.max(0,210-dist(n,t))*1.2
+ if(jobs().some(b=>b!==walker&&dist(b.job.target,n)<185))score+=250
+ v.push({n,score})}
+ v.sort((p,q)=>p.score-q.score)
+ let p=v.find(q=>visible(a,a,q.n))?.n
+ if(p){a.goal=p;a.path=[p];a.retry=0;a.retries=0;a.next=time+3}
+ else if(v.length&&!a.path.length)plan(a,v[0].n.x,v[0].n.y)
+ }
+}
+function steer(a,j,force){
+ let t=j.target,path=route(a,t)
+ if(path.length&&path.at(-1)!==t&&visible(a,path.at(-1),t))path.push(t)
+ let blocked=!path.length||dist(t,path.at(-1))>.1
+ if(blocked&&force){
+ let guide=[]
+ try{routeGuide=true;guide=route(a,t)}finally{routeGuide=false}
+ if(!guide.length||guide.at(-1)!==t)guide.push(t)
+ yieldTo(a,[a,...guide])
+ if(!path.length||dist(a,path.at(-1))<6)path=[]
+ }
+ a.goal=t;a.path=path;j.reroute=time+.36
+}
+function takeStep(a,t,dt,speed,passage=false){
+ let d=dist(a,t);if(d<.01)return true
+ let dx=t.x-a.x,dy=t.y-a.y,s=Math.min(1,dt*speed/d),x=a.x+dx*s,y=a.y+dy*s
+ if((!passage&&!valid(x,y))||actors.some(b=>b!==a&&b.p&&((x-b.x)/168)**2+((y-b.y)/74)**2<1)){
+ a.moving=false;return false
+ }
+ a.x=x;a.y=y;a.dist+=d*s;a.moving=true
+ if(Math.abs(dx)>1.2)a.flip=dx<0
+ a.face=Math.abs(dy)*1.52>Math.abs(dx)?(dy<0?1:0):(dx<0?3:2)
+ return s>=1
+}
+function startPath(a,j,at){
+ a.path=[];j.target=loc(...at);setPhase(a,'go');a.join=true;j.reroute=0;j.last=time;j.progress=dist(a,j.target);steer(a,j,true)
+}
+function seatAvailable(c,a){return !actors.some(o=>o!==a&&o.job?.seat===c)}
+function findSeat(k,a,prefer){
+ let order=prefer!=null?[prefer,1-prefer]:k==='book'||k==='coffee'?[1,0]:a.x<=1024?[0,1]:[1,0]
+ return order.find(c=>seatAvailable(c,a)&&!jobs().some(b=>b!==a&&[0,1].includes(c)&&((c===0&&['window','look'].includes(b.job.k))||(c===1&&b.job.k==='lamp'))))
+}
+function planSeat(a,j,c){
+ j.seat=c
+ startPath(a,j,seats[c].at)
+}
+function addJob(a,k,opt={}){
+ let lead=opt.lead,j={k,group:lead?lead.job.group:++partyCount,lead,manual:!!opt.manual,phase:'go',t0:time,title:objName(k),sec:opt.sec||spots[k]?.sec||8,faceLeft:!!spots[k]?.flip,choice:opt.choice??'auto',effect:effects[k],target:loc(a.x,a.y),order:time}
+ if(lead){j.choice='solo';j.reply=true}
+ let chair=seatedKeys.includes(k)||k==='watch'?findSeat(k,a,opt.prefer):undefined
+ if((seatedKeys.includes(k)||k==='watch')&&chair==null)return false
+ let dest=opt.at||spots[k]?.at
+ if(chair==null&&!dest)return false
+ if(a.job)return false
+ a.job=j;a.join=true;a.manual=false;a.path=[];a.social=null;a.retry=0;a.retries=0;a.face=0
+ if(opt.flip!=null)j.faceLeft=opt.flip
+ if(chair!=null)planSeat(a,j,chair);else startPath(a,j,dest)
+ if(!lead){stats.start++;focusActor=a}
+ return true
+}
+function inviteFor(a){
+ let j=a.job,k=j.k
+ if(j.reply||j.choice==='solo'||j.wasOff||!a.p)return
+ j.reply=true
+ if(j.choice==='auto'&&!j.manual&&Math.random()>.72)return
+ let opt={lead:a,manual:j.manual},kind
+ if(['coffee','book','sofa'].includes(k)){kind='sofa';opt.prefer=1-j.seat}
+ if(k==='sofa'&&!j.manual&&opt.prefer===1&&Math.random()<.55)kind=roomState.tv?'watch':Math.random()<.5?'book':'coffee'
+ if(k==='tv'){kind='watch';opt.prefer=1}
+ if(k==='guitar'){kind='clap';opt.at=[950,879];opt.flip=true}
+ if(k==='record'){kind='groove';opt.at=[1190,920];opt.flip=false}
+ if(k==='window'){kind='look';opt.at=[565,813];opt.flip=false}
+ if(k==='plant'){kind='friend';opt.at=[1395,935];opt.flip=false}
+ if(k==='amp'){kind='guitar';opt.at=[646,771];opt.flip=true}
+ if(k==='lamp'&&j.choice!='auto'){kind='friend';opt.at=[1214,910];opt.flip=false}
+ if(!kind)return
+ let t=opt.at||seats[opt.prefer]?.at||[1040,880]
+ let people=actors.filter(o=>o!==a&&o.p&&!o.job&&!o.join&&!o.manual&&(j.choice==='auto'||+j.choice===o.i))
+ let b=nearest(loc(...t),people)
+ if(!b||jobs().some(o=>o!==a&&(o.job.k===kind&&kind!=='sofa'||opt.at&&dist(o.job.target,loc(...opt.at))<166)))return
+ if(!addJob(b,kind,opt))return
+ j.partner=b;j.pairTime=null
+}
+function beginUse(a){
+ let j=a.job,k=j.k
+ a.face=0;a.flip=j.faceLeft;a.moving=false
+ setPhase(a,'use');j.since=time;j.started=true
+ if(!j.reply&&!j.lead&&!j.switched){stats.played[k]=(stats.played[k]||0)+1}
+ if(k==='window'||k==='look'){a.face=a.idx<4?1:0;if(k==='window')weather=time}
+ if(isSofa(j)){a.flip=k==='watch'||k==='tv'?true:seats[j.seat].flip;j.carry=false}
+ if(j.lead&&sameGroup(a,j.lead)){
+ stats.joined++;let parent=j.lead.job
+ parent.pairTime=time
+ if(parent.started){parent.end=Math.max(parent.end||0,time+(parent.k=='guitar'?4:7))}
+ if(isSofa(j)&&isSofa(parent)&&parent.k!=='tv'&&k!=='watch'){j.lead.flip=parent.seat===1;a.flip=j.seat===1}
+ }
+ if(!j.lead&&j.partner&&sameGroup(a,j.partner)&&j.partner.job.started)j.pairTime=time
+ j.end=time+j.sec
+ if(j.lead&&k!=='guitar')j.end=Math.max(time+5,(j.lead.job?.end||time+9)-.45)
+ if(!j.lead&&!j.switched&&['tv','lamp','amp','record'].includes(k)){j.wasOff=roomState[k];if(j.wasOff&&k!=='lamp'||k==='lamp')j.end=time+3.2}
+ if(j.reply&&k==='guitar')j.end=time+10.4
+}
+function arrive(a){
+ let j=a.job;a.path=[];a.face=0;a.moving=false
+ if(isSofa(j)){setPhase(a,'entrance');j.lane=seats[j.seat].lane;j.passage=0}
+ else beginUse(a)
+}
+function sceneRequest(a,k,manual=true,choice='auto'){
+ if(!a?.p||!spots[k]){if(manual)say('請先選一位角色。');return false}
+ if(manual){if(pair)cancelPair();pendingPair=null;lockUntil=time+4;pause(false)}
+ if(a.job){
+ if(!manual)return false
+ if(a.job.k===k&&!['amp','tv','lamp','record'].includes(k)){a.waitTask=null;leave(a,true);say(title(a)+' 準備收尾。');return true}
+ if(a.job.seat!=null&&seatedKeys.includes(k)&&a.job.phase==='use'&&!jobs().some(b=>b!==a&&b.job.k===k&&k!=='sofa')){
+ Object.assign(a.job,{k,switched:false,title:objName(k),sec:spots[k].sec,effect:effects[k],manual:true,carry:false})
+ beginUse(a);focusActor=a;return true
+ }
+ a.waitTask=()=>sceneRequest(a,k,manual,choice);leave(a,true);return true
+ }
+ const conflict=jobs().find(b=>b!==a&&(b.job.k===k&&k!=='sofa'||!seatedKeys.includes(k)&&dist(b.job.target,loc(...spots[k].at))<163))
+ if(conflict){
+ if(manual&&!conflict.job.manual&&!isSofa(conflict.job)){leave(conflict,true)}
+ else{if(manual)say(title(conflict)+' 正在這裡，等一下再試。');return false}}
+ if(!addJob(a,k,{manual,choice})){if(manual)say('沙發已經有人了。');return false}
+ if(manual){say(title(a)+'　·　'+objName(k),1.6);a.job.manual=true}
+ return true
+}
+function clearView(a){
+ // Help bystanders see the performer and leave the route to the coffee table open.
+ const key=a.job.k
+ let point=q=>({x:q.x+(q.job?.k==='guitar'?47:q.job?.k==='record'?-47:0),y:q.y+(q.job?.k==='guitar'?42:0)})
+ let busy=jobs().filter(q=>q.job.phase==='use').map(point)
+ function blocks(p,u){return p.y>u.y+24&&p.y<u.y+255&&Math.abs(p.x-u.x)<155}
+ for(let b of actors){
+ if(!b.p||b.job||b.manual||b.join||b.social||b.path.length||!blocks(b,point(a)))continue
+ let v=nodes.filter(p=>freeSpot(b,p.x,p.y,175)&&!busy.some(u=>blocks(p,u))&&!actors.some(o=>o!==b&&o.p&&o.path.length&&dist(p,o.path.at(-1))<170)&&!jobs().some(o=>o.job.seat!=null&&dist(p,loc(...seats[o.job.seat].at))<165))
+ v.sort((p,q)=>dist(b,p)-dist(b,q));let n=v.find(p=>visible(b,b,p))
+ if(n){b.goal=n;b.path=[n];b.retry=0;b.retries=0;b.next=time+3.5}}
+}
+function lendAHand(a,j,d){
+ if(j.considered||j.manual||j.lead||j.helper||!free||!auto||!isSofa(j)||d<2.9||time<lockUntil||keys.size||hold)return
+ if(!j.partner||!sameGroup(a,j.partner)||j.partner.job.phase!=='use')return
+ let k=j.k==='tv'&&!roomState.lamp?'lamp':j.k==='sofa'&&!roomState.tv&&!roomState.record&&d>4.8?'record':''
+ if(!k||j.end-time<3.5||jobs().some(b=>b.job.k===k))return
+ let at=loc(...spots[k].at)
+ let b=nearest(at,actors.filter(o=>o.p&&!o.manual&&!o.social&&!o.job&&!o.join))
+ if(!b||dist(b,at)>790)return
+ j.considered=true
+ if(k==='record'&&Math.random()>.55)return
+ let old=focusActor
+ if(addJob(b,k,{manual:false,choice:'solo'})){b.job.helper=true;stats.help[k]++}
+ focusActor=old
+}
+function updateJob(a,dt){
+ let j=a.job,d=time-j.t0,k=j.k
+ if(j.phase==='go'){
+ let t=j.target,gap=dist(a,t)
+ if(gap<1.4&&freeSpot(a,t.x,t.y,168)){a.x=t.x;a.y=t.y;arrive(a);return}
+ if(gap<j.progress-3){j.progress=gap;j.last=time}
+ if(d>16||time-j.last>7.5){finishJob(a,true);return}
+ if(!a.path.length||!a.moving&&time>=j.reroute){if(time>=j.reroute)steer(a,j,true)}
+ if(a.path.length&&takeStep(a,a.path[0],dt,205))a.path.shift()
+ else if(!a.path.length)a.moving=false
+ return
+ }
+ if(['entrance','exit'].includes(j.phase)){
+ let lane=j.lane
+ if(j.passage<lane.length){
+ let goal=loc(...lane[j.passage])
+ if(takeStep(a,goal,dt,172,true))j.passage++
+ if(!a.moving&&d>.4)yieldTo(a,[a,goal])
+ if(d>10){finishJob(a,true);return}
+ }else if(j.phase==='exit'){finishJob(a);return}
+ else{a.face=0;a.flip=j.k==='tv'||j.k==='watch'||seats[j.seat].flip;setPhase(a,'settle')}
+ return
+ }
+ if(j.phase==='settle'){if(d>.68)beginUse(a);return}
+ if(j.phase==='putBack'){
+ j.carry=d<.50
+ if(d>.80)setPhase(a,'rise')
+ return}
+ if(j.phase==='rise'){
+ if(d>.59){j.carry=false;j.lane=seats[j.seat].lane.slice(0,-1).reverse().concat([seats[j.seat].at]);j.passage=0;setPhase(a,'exit')}
+ return}
+ if(j.phase!=='use')return
+ if(k==='book'||k==='coffee')j.carry=d>=.30
+ lendAHand(a,j,d)
+ if(d>.1&&(!j.clearAt||time>=j.clearAt)){j.clearAt=time+1.2;clearView(a)}
+ if(k==='guitar'){
+ j.carry=d>.65&&d<9.95
+ a.flip=d<.95||d>9.7
+ }
+ if(k==='plant'&&d>2&&d<5)roomState.lastWater=time
+ if(!j.switched&&['tv','record','amp','lamp'].includes(k)&&d>.81){
+ j.switched=true;roomState[k]=!roomState[k];stats.switches++
+ if(k==='record')roomState.recordStart=time
+ if(k==='lamp')roomState.nightStart=time
+ }
+ if(!j.reply&&!j.lead&&d>1.12)inviteFor(a)
+ if(k==='tv'&&!j.wasOff&&j.switched&&!isSofa(j)&&d>2.12&&!j.tried){
+ j.tried=true;let c=findSeat('tv',a,0)
+ if(c!=null){j.sec=11;planSeat(a,j,c);return}
+ }
+ if(k==='window'&&d>5.5&&d<6.85){a.face=0;a.flip=true}
+ else if(k==='window'||k==='look')a.face=a.idx<4?1:0
+ if(k==='clap'&&j.lead&&sameGroup(a,j.lead))a.flip=j.lead.x<a.x
+ if(j.lead&&!sameGroup(a,j.lead)&&k!=='guitar')j.end=Math.min(j.end,time+1.4)
+ if((k==='amp'||k==='lamp')&&d>2.1&&j.partner&&sameGroup(a,j.partner)){a.flip=k==='lamp'}
+ if(time>=j.end){
+ if(j.partner&&sameGroup(a,j.partner)&&!j.partner.job.started&&d<13.8)return
+ leave(a);return}
+}
+function stopAll(){
+ pendingPair=null;if(pair)cancelPair()
+ for(let a of actors){a.waitTask=null;if(a.job)leave(a,true)}
+ nextHome=time+6;when=time+6;focusActor=null;noticeUntil=0
+}
+function runHome(dt){
+ if(pendingPair&&!jobs().length){let p=pendingPair;pendingPair=null;begin(...p);return}
+ if(pair)return
+ if(!jobs().length&&free&&auto&&time>=nextHome&&time>=lockUntil&&!hold&&!keys.size){
+ let set=actors.filter(a=>a.p&&!a.manual&&!a.join)
+ if(set.length){
+ if(!homeBag.length)homeBag=homeCount===0?['sofa','guitar','plant','record','coffee','window','book','lamp','tv','amp']:spotNames.map(k=>[k,Math.random()]).sort((a,b)=>a[1]-b[1]).map(q=>q[0])
+ let key=homeBag.shift(),a=nearest(loc(...spots[key].at),set)
+ if(sceneRequest(a,key,false)){homeCount++;when=time+30}
+ }
+ nextHome=time+3
+ }
+}
+function startPairNow(){
+ let args=[actors[sel],actors[+partner.value],gesture.selectedIndex,feeling.selectedIndex,true]
+ pause(false);if(jobs().length){stopAll();pendingPair=args;say('稍等，先把東西放好。',1.5)}
+ else begin(...args)
+}
+
+const byId=id=>document.getElementById(id)
+const ix=Math.round,pi=Math.PI
+function imageAsset(src){let im=new Image();im.src=src;return im}
+const altLife=imageAsset(lifeLeft)
+function prepLife(p){if(p&&!p.scene){p.scene=imageAsset(lifeSource[p.id]);p.scene.onload=()=>{if(ready&&paused)draw()}}}
+function clockPose(a){
+ const j=a.job;if(!j)return {}
+ const t=time-j.t0,k=j.k,ph=j.phase,chair=isSofa(j),sh=j.switched
+ let frame=0,kind,dx=0,dy=0,h,fx=''
+ const loop=(list,hz,ts=t)=>list[Math.floor(Math.max(0,ts)*hz)%list.length]
+ const reach=(ts,offset=0)=>[0,1,2,3,4,5,4,3,2,1,0][clamp(Math.floor((ts-offset)*6),0,10)]
+ if(ph==='entrance'||ph==='exit'){h=215+ix(clamp((a.y-703)/74,0,1)*19)}
+ if(ph==='settle'||ph==='rise'){
+ let u=clamp01(t/(ph==='rise'?.57:.67));if(ph==='rise')u=1-u
+ kind='sitdown';frame=ix(u*3);h=215;dy=ix(-11*ramp(u))
+ }
+ if(ph==='putBack'||ph==='use'&&chair&&(k==='coffee'||k==='book')&&t<.8){
+ h=215;dy=-11;kind=k==='coffee'?'takeCup':'takeBook'
+ frame=clamp(Math.floor(t*10),0,7);if(ph==='putBack')frame=7-frame
+ }else if(ph==='use'){
+ if(chair){
+ h=215;dy=-11
+ kind='seat';frame=loop([0,0,1,2,1,0,0,3,4,0,5,1],2.4)
+ if(k==='coffee'){let d=t%6.15;kind='sofaCup';frame=d<1.2?0:d<3?[1,2,3,4,5,4,5,6,7][Math.floor((d-1.2)*5)]:0;fx='steam'}
+ if(k==='book'){kind='sofaBook';let d=t%4.2;frame=d<2.6?0:Math.min(7,1+Math.floor((d-2.6)*4.6))}
+ }else if(k==='guitar'){
+ if(t<.67||t>9.95){kind='touchMid';frame=t<.67?Math.min(4,ix(t*7)):clamp(ix((10.4-t)*9),0,4)}
+ else{kind='play';frame=loop([0,1,2,3,4,5,6,7],8,Math.max(0,t-1));fx=t>=1&&t<9?'notes':''
+ let v=ramp(Math.min((t-.7)/.65,(10-t)/.65));dx=ix(46*v);dy=ix(45*v);h=ix(heightAt(a.y)+8*v)}
+ }else if(k==='record'){
+ if(t<1.87){kind='touchHigh';frame=reach(t)}
+ else if(!j.wasOff){kind='groove';frame=loop([0,1,2,3,4,5,6,7],5.33);dx=-ix(48*ramp((t-1.9)*1.7));dy=ix(24*ramp((t-1.9)*1.7))}
+ }else if(k==='amp'||k==='lamp'||k==='tv'){
+ kind=effects[k];frame=reach(t);if(t>1.8&&k==='tv')frame=1
+ if(k==='lamp'){dx=ix(2*frame);dy=-ix(1.3*frame)}
+ if(t>2.1&&j.partner&&sameGroup(a,j.partner)&&(k==='amp'||k==='lamp')){
+ kind='gaze';frame=loop([0,1,2,3,4,5],2.4)
+ if(k==='amp'&&j.pairTime&&time-j.pairTime>1.45){kind='clap';frame=loop([0,1,2,3,4,5],8);if(frame===2)fx='claps'}
+ }
+ }else if(k==='window'||k==='look'){
+ if(a.idx>=4||a.face===0){kind='gaze';frame=loop([0,1,2,2,3,3,4,5],1.8)}
+ }else if(k==='plant'){
+ kind='water';let d=t%3.25;frame=t>6?0:Math.min(7,Math.floor(d*2.5));fx=frame>=2&&frame<=5?'pour':''
+ }else if(k==='clap'){kind='clap';frame=loop([0,1,2,3,4,5],9);if(frame===2)fx='claps'}
+ else if(k==='groove'){kind='groove';frame=loop([0,1,2,3,4,5,6,7],5.33)}
+ else if(k==='friend'){kind='gaze';frame=loop([0,1,2,3,4,5],2.4)}
+ }
+ return {kind,frame,dx,dy,h,fx,chair,ph}
+}
+function drawLife(a,h,z){
+ const p=a.p,v=p.id==='veil'&&a.flip,im=v?altLife:p.scene,n=lifeMeta.clips[z.kind].start+z.frame
+ if(!im?.naturalWidth)return false
+ if(!v&&a.flip)ctx.scale(-1,1)
+ ctx.drawImage(im,n%10*96,Math.floor(n/10)*76,96,76,-ix(48*h/64),-ix(70*h/64),ix(96*h/64),ix(76*h/64))
+ return true
+}
+function box(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(ix(x),ix(y),ix(w),ix(h))}
+function polyPath(points){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(ix(x),ix(y)):ctx.moveTo(ix(x),ix(y)));ctx.closePath()}
+function poly(p,c){ctx.fillStyle=c;polyPath(p);ctx.fill()}
+function trace(p,c,w=3){ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();p.forEach(([x,y],i)=>i?ctx.lineTo(ix(x),ix(y)):ctx.moveTo(ix(x),ix(y)));ctx.stroke()}
+function oval(x,y,w,h,c){ctx.fillStyle=c;ctx.beginPath();ctx.ellipse(ix(x),ix(y),w,h,0,0,pi*2);ctx.fill()}
+function glow(x,y,r,color){let g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,2*r,2*r)}
+function sparkle(x,y,c,s=3){for(let i=-2;i<=2;i++){box(x+i*s,y,s,s,c);box(x,y+i*s,s,s,c)}}
+function note(x,y,c,s=4){
+ box(x,y+1,s,5*s,'#30182f');box(x,y,3*s,s,'#30182f');box(x-2*s,y+4*s,s*3,s*2,'#30182f')
+ box(x+1,y+1,s-1,5*s,c);box(x+1,y,3*s-1,s,c);box(x-2*s+1,y+4*s+1,s*3-1,s*2-2,c)}
+function actorFX(a,z){
+ let k=a.job.k,t=time-a.job.t0
+ ctx.save();ctx.translate(a.x+z.dx,a.y+z.dy);ctx.scale(a.flip?-1:1,1)
+ const s=a.h/64
+ if(z.fx==='steam'){
+ let u=z.frame>1&&z.frame<7?16:0
+ for(let i=0;i<2;i++){
+ let f=(time*.82+i*.5)%1,x=(16-u*.26)*s+Math.sin(f*7)*5,y=-(30+u)*s-f*37
+ ctx.globalAlpha=.72*(1-f);trace([[x,y],[x+3,y-5],[x-1,y-11],[x+2,y-16]],'#fff1d2',3)}
+ }else if(z.fx==='notes'){
+ for(let i=0;i<3;i++){let f=(t*.83+i/3)%1
+ ctx.globalAlpha=Math.sin(pi*f);note((25+f*13)*s+Math.sin(f*9)*9,(-35-f*33)*s,['#ffd770','#b2edce','#fff5df'][i],4)}
+ }else if(z.fx==='claps'){
+ trace([[21*s,-31*s],[24*s,-34*s]],'#fff09d');trace([[22*s,-28*s],[26*s,-28*s]],'#fff09d')
+ }else if(z.fx==='pour'){
+ let x=(z.frame==2?43:44)*s,y=(z.frame==2?-24:-21)*s
+ for(let n=0;n<3;n++){
+ let p=[];for(let i=0;i<=12;i++){
+ let f=i/12;p.push([x+f*(1847-a.x-x+7*n)-6,y+f*f*(922-a.y-y)+Math.sin(n+t*13+f*10)*2])}
+ trace(p,n==0?'#a6e1f2':'#65c5de',3)
+ let f=(time*4+n*.335)%1;box(1843-a.x+n*7,920-a.y-14*Math.sin(pi*f),5,5,'#cbfbff')
+ }
+ }
+ ctx.restore()
+}
+function maskPatch(points,fn){ctx.save();polyPath(points);ctx.clip();fn();ctx.restore()}
+function rack(){
+ // Reuse unobstructed wall and floor swatches under the lifted instrument
+ maskPatch([[495,487],[521,487],[527,551],[541,575],[541,605],[559,605],[562,646],[575,665],[574,700],[552,710],[507,708],[492,679],[492,638],[489,616],[492,604],[504,604],[502,573],[495,532]],()=>{
+ ctx.drawImage(bg,524,480,41,58,499,480,44,58);ctx.drawImage(bg,492,480,4,56,492,480,7,56)
+ for(let x=487;x<580;x+=39){ctx.drawImage(bg,542,536,39,64,x,536,39,64);ctx.drawImage(bg,720,600,39,53,x,600,39,53)}
+ for(let x=487;x<580;x+=18)ctx.drawImage(bg,747,653,18,64,x,653,18,64)
+ box(484,652,94,64,'rgba(57,21,22,.22)')
+ })
+ trace([[536,596],[536,680],[506,718]],'#201820',8);trace([[536,680],[570,713]],'#271e23',7)
+ trace([[517,677],[521,690],[556,692],[559,679]],'#211b23',6);trace([[523,591],[535,597],[549,591]],'#231d21',5)
+ trace([[536,603],[536,680]],'#77614b',2)
+}
+function cleanTable(){
+ if(held('coffee'))maskPatch([[1039,645],[1069,645],[1069,657],[1078,657],[1078,676],[1068,687],[1039,684]],()=>{
+  ctx.drawImage(bg,1009,645,29,21,1038,645,42,21);ctx.drawImage(bg,867,665,10,4,1038,665,42,5)
+  ctx.drawImage(bg,1012,673,25,14,1038,670,42,18);oval(1054,679,15,5,'#845639');oval(1054,679,12,4,'#af754e')})
+ if(held('book'))maskPatch([[1068,691],[1095,667],[1120,666],[1144,675],[1144,697],[1128,709],[1070,708]],()=>{
+ ctx.drawImage(bg,910,711,70,7,1068,669,77,39);box(1071,670,73,34,'#b07a4c');box(1071,705,72,4,'#895537')
+ poly([[1074,695],[1097,678],[1139,683],[1118,703],[1074,699]],'#402e2e')
+ poly([[1077,693],[1098,678],[1136,683],[1117,700],[1077,697]],'#ecd5a4')
+ poly([[1076,691],[1097,676],[1137,680],[1118,696]],'#546469')})
+}
+function tableFront(){
+ if(bg.src!==mainRoom)return
+ let table=[[879,722],[878,707],[895,664],[1041,664],[1041,650],[1064,650],[1066,659],[1073,659],[1074,664],[1152,664],[1171,708],[1171,725],[1160,725],[1160,790],[1140,790],[1140,773],[907,773],[907,791],[887,791],[887,725]]
+ maskPatch(table,()=>{ctx.drawImage(bg,868,644,316,155,868,644,316,155);cleanTable()})
+}
+function tvScreen(){
+ // Paint a tiny original sailboat cartoon in the tilted screen
+ let l=290,r=401,w=111,t=time
+ ctx.save()
+ polyPath([[290,555],[401,512],[401,629],[290,696]]);ctx.clip()
+ let colors=['#3c5781','#507eac','#679cbb','#f5b98a','#ffcc85','#5b9baf','#35839f','#316587','#244d6c']
+ for(let x=0;x<112;x+=3){
+ let top=555-x*.39,h=142-x*.218
+ let sun=18+Math.sin(t*.12)*2,boat=15+Math.floor((t*6)%92)
+ for(let i=0;i<42;i++){
+ let c=colors[Math.floor(i/5)]
+ if((x-71)**2*.094+(i-sun)**2<42)c='#ffebab'
+ if(i<24&&i>=21+Math.sin(x/9)*2)c='#435776'
+ if(i>24&&i%2&&Math.sin(x*.28+i*8+t*3)>.38)c=x>53&&x<90?'#e9b979':'#74c4c5'
+ let dx=x-boat,dy=i-29-Math.floor(Math.sin(t*3))
+ if(dx>=-15&&dx<13&&dy>=0&&dy<=1)c='#602e2a'
+ if(dx>=-11&&dx<9&&dy==2)c='#de7750'
+ if(dx>=-10&&dx<=0&&dy<0&&dy>-13-dx)c='#fff1c9'
+ if(dx>2&&dx<11&&dy<0&&dy>-12+dx)c='#ef6844'
+ box(l+x,top+h*i/42,3,Math.ceil(h/42)+1,c)
+ }}
+ ctx.restore();box(382,655,5,4,'#82efa2');glow(373,610,180,'rgba(96,188,252,.18)')
+}
+const panes=[[692,721],[732,772],[795,845],[856,905],[930,970],[981,1012]]
+function onGlass(fn){
+ ctx.save();ctx.beginPath()
+ for(let [l,r] of panes)for(let [top,bot] of [[312,357],[368,415],[429,475],[487,526]])ctx.rect(l,top,r-l,bot-top)
+ ctx.clip();fn();ctx.restore()
+}
+function sky(){
+ let dark=roomState.lamp
+ onGlass(()=>{
+ if(dark){
+ let g=ctx.createLinearGradient(0,300,0,534);g.addColorStop(0,'#182744');g.addColorStop(1,'#605c80');ctx.fillStyle=g;ctx.fillRect(682,300,340,234)
+ for(let i=0;i<37;i++)box(684+(i*71)%329,311+(i*83)%132,2+(i%3),2+(i%3),Math.sin(i+time)>0?'#ffeeae':'#98a5de')
+ oval(825,339,15,15,'#fff0c0');oval(830,335,12,12,'#25314d')
+ for(let i=0;i<11;i++){let x=682+i*32,y=404+(i*29)%65;box(x,y,30,132,'#2d3555');box(x+4,y-6,12,7,'#373451')
+ for(let j=0;j<5;j++)for(let m=0;m<2;m++)if((i+j*7+m)%3)box(x+6+m*14,y+8+j*15,6,7,(i+j)%3?'#e5a961':'#6e7598')}
+ }else{
+ for(let i=0;i<3;i++){let x=694+(i*145+time*4.5)%366-32,y=341+(i*27)%44
+ box(x,y,60,5,'#fff9e7ad');box(x+20,y-6,25,6,'#fff9e7ad')}
+ }
+ let watched=jobs().some(a=>a.job.k==='window'&&a.job.phase==='use')
+ if(watched){
+ let u=time-weather,x=997-182*ramp(u/2.7)+Math.sin(u*2)*6,y=346+122*ramp(u/2.6)+Math.sin(u*3)*5
+ if(u>5){x-=180*ramp((u-5)/3);y-=92*ramp((u-5)/3)}
+ let z=ix(Math.sin(time*15)*6)
+ trace([[x-13,y+z],[x-6,y-2],[x,y+1],[x+8,y-4],[x+14,y+z]],dark?'#f8cd90':'#443b52',4)
+ box(x-5,y+2,9,5,dark?'#fff1b7':'#bf663d')
+ }
+ })
+}
+function worldBase(){
+ if(bg.src!==mainRoom)return
+ if(held('guitar'))rack()
+ sky()
+ if(held('coffee')||held('book'))cleanTable()
+ if(roomState.tv)tvScreen()
+ if(roomState.record){
+ let t=time-roomState.recordStart
+ oval(1695,592,43,8,'#1e1b25');oval(1695,592,13,5,'#d57842')
+ box(1693+Math.cos(t*3.5)*31,591+Math.sin(t*3.5)*6,8,3,'#d2bc9b')
+ trace([[1753,603],[1723,591],[1718,597]],'#ded4bb',4)
+ box(1653,612,9,4,'#bcff88')
+ for(let j=0;j<3;j++){let p=(t*.45+j/3)%1;ctx.globalAlpha=Math.sin(pi*p);note(1701+35*Math.sin(p*5+j),540-p*115,j==1?'#baf7d2':'#ffde88',5);ctx.globalAlpha=1}
+ }
+ if(roomState.amp){
+ box(246,850,7,6,'#b5ff79');glow(250,849,19,'rgba(160,250,90,.36)')
+ if(roomState.record||held('guitar'))for(let i=0;i<6;i++)box(236+i*7,876-i*4,4,4+Math.sin(time*14+i)*3,i%2?'#ffce6d':'#ff986b')
+ }
+ if(roomState.lamp)poly([[1536,535],[1552,476],[1599,476],[1616,537],[1606,543],[1544,543]],'#776551')
+ else glow(1575,519,112,'rgba(255,206,116,.26)')
+ let pull=jobs().some(a=>a.job.k==='lamp'&&a.job.phase==='use'&&time-a.job.t0<1.15&&time-a.job.t0>.55)
+ trace([[1593,546],[1593,575+12*pull]],'#ebbf7b',2);oval(1593,574+12*pull,4,6,'#dec282')
+ if(time-roomState.lastWater<13){
+ for(let i=0;i<6;i++){let f=(i*.44+time*.6)%1;ctx.globalAlpha=.25+Math.sin(f*pi)*.65
+ sparkle(1798+i*18,853+(i%2)*25-f*62,'#fffaa6',i%2?3:2)}
+ ctx.globalAlpha=1
+ }}
+function lights(){
+ if(!roomState.lamp||bg.src!==mainRoom)return
+ ctx.save();polyPath([[72,87],[1976,87],[1976,1037],[1192,1037],[1192,1073],[857,1073],[857,1037],[72,1037]]);ctx.clip()
+ ctx.fillStyle='rgba(24,25,68,.53)';ctx.fillRect(0,0,2048,1152)
+ glow(857,509,418,'rgba(149,198,255,.20)');if(roomState.tv)glow(385,627,350,'rgba(117,200,255,.38)')
+ if(roomState.record)glow(1700,598,162,'rgba(255,206,122,.19)')
+ ctx.restore()
+}
+
+function icon(name){
+ const can=document.createElement('canvas');can.width=24;can.height=24
+ let g=can.getContext('2d'),ink='#211927',wood='#985034',honey='#f4b467',cream='#fff2cb',mint='#83dac5',blue='#5d97b6',rust='#da7351',grape='#665874',navy='#47395b'
+ const r=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)}
+ const l=(x,y,u,v,c)=>{let n=Math.max(Math.abs(u-x),Math.abs(v-y));for(let i=0;i<=n;i++)r(ix(x+(u-x)*i/n),ix(y+(v-y)*i/n),1,1,c)}
+ const o=(x,y,n,c)=>{for(let j=-n;j<=n;j++){let k=Math.round(Math.sqrt(n*n-j*j));r(x-k,y+j,2*k+1,1,c)}}
+ const square=(x,y,w,h,c)=>{r(x,y,w,h,ink);r(x+1,y+1,w-2,h-2,c)}
+ switch(name){
+ case 'house':for(let y=2;y<=11;y++){r(12-y,y,2*y,2,ink);r(13-y,y+1,2*y-2,2,honey)}r(15,3,4,5,rust);square(4,11,16,11,wood);r(5,12,14,8,rust);o(12,15,5,ink);o(12,15,3,navy);o(12,15,1,honey);l(4,11,12,3,cream);l(12,3,20,11,honey);break
+ case 'sofa':square(4,6,16,12,wood);r(5,7,14,7,rust);r(5,7,14,1,honey);r(11,7,1,8,wood);square(3,13,18,7,wood);r(4,14,16,2,honey);r(4,16,16,2,rust);square(1,11,5,8,rust);square(18,11,5,8,rust);r(2,12,3,2,honey);r(19,12,3,2,honey);r(4,19,3,2,ink);r(17,19,3,2,ink);break
+ case 'guitar':o(7,16,5,ink);o(10,12,4,ink);o(7,16,4,rust);o(10,12,3,honey);o(7,16,2,honey);for(let i=0;i<13;i++){r(7+i,13-i,4,4,ink);r(8+i,14-i,2,2,i>9?honey:wood)}l(8,16,19,5,cream);r(6,15,2,2,ink);l(9,11,12,14,cream);r(4,16,1,3,honey);break
+ case 'record':o(12,12,10,ink);o(12,12,9,navy);o(12,12,8,ink);o(12,12,6,'#39304b');o(12,12,5,ink);o(12,12,4,rust);o(12,12,2,honey);r(12,12,1,1,ink);l(5,9,9,5,'#bbb0c1');l(14,20,19,15,'#918095');break
+ case 'tv':l(11,6,7,2,honey);l(12,6,15,3,honey);square(1,6,22,14,wood);r(2,7,20,10,honey);square(3,8,14,9,blue);r(4,9,12,4,mint);l(4,15,8,11,cream);l(8,11,12,15,cream);r(18,9,2,2,ink);r(18,13,2,2,rust);r(4,19,3,2,ink);r(17,19,3,2,ink);break
+ case 'lamp':r(11,6,2,15,wood);r(11,11,1,9,honey);r(7,20,10,2,wood);r(8,20,7,1,honey);r(15,9,1,7,honey);r(15,16,2,2,cream);for(let i=0;i<9;i++){let k=Math.floor(i/2);r(8-k,3+i,8+2*k,2,ink);r(9-k,4+i,6+2*k,1,i>6?honey:cream)}r(4,12,16,1,rust);break
+ case 'coffee':square(16,10,6,7,honey);r(17,12,3,3,navy);square(3,8,15,11,honey);r(4,9,12,8,cream);r(5,10,10,2,wood);r(2,19,18,1,cream);r(5,20,12,1,honey);for(let x of [7,12]){r(x,3,1,2,cream);r(x-1,5,1,2,cream)}break
+ case 'plant':square(6,14,12,5,wood);square(8,16,8,6,rust);r(7,15,10,1,honey);r(11,8,2,7,'#92ac55');for(let [x,y,d] of [[5,7,1],[18,8,-1],[10,4,1]])for(let i=0;i<6;i++){let w=[2,4,5,5,4,2][i];r(x+d*i-1,y+i,w,2,'#41784f');r(x+d*i,y+i,w-1,1,i<3?'#c9db70':'#82b763')}break
+ case 'book':r(2,7,20,13,ink);r(3,8,18,11,rust);for(let i=0;i<9;i++){let y=5+Math.floor(i/3);r(3+i,y,1,11,cream);r(20-i,y,1,11,'#efd4a3');if(i<6)for(let j=0;j<3;j++){r(5+i,y+3+j*2,1,1,wood);r(18-i,y+3+j*2,1,1,wood)}}r(12,8,1,11,wood);r(14,14,2,7,rust);break
+ case 'amp':square(4,2,16,20,wood);r(5,3,14,4,honey);r(5,7,14,14,grape);o(12,14,6,ink);o(12,14,4,navy);o(12,14,2,'#958398');r(6,4,2,2,rust);r(11,4,2,2,ink);r(15,4,2,2,ink);break
+ case 'window':square(3,3,18,18,wood);r(5,5,14,13,mint);r(5,13,14,5,blue);o(15,7,2,cream);r(5,11,14,2,wood);r(11,5,2,14,wood);r(2,19,20,2,honey);r(4,4,16,1,honey);break
+ }
+ return can.toDataURL()
+}
+
+let uiClock=-1,uiToken='',pairTabOpen=false,inviteToken='',soundOn=false,snd=null,audioGain=null
+const musicSource={},buttons={},faceCache={}
+function audioTick(){
+ if(!snd)return
+ let audible=soundOn&&!paused&&!room.hidden&&!document.hidden,pl=held('guitar'),playing=pl&&time-pl.job.t0>=1&&time-pl.job.t0<9
+ for(let k of ['record','guitar']){
+ let rec=k==='record',need=audible&&(rec?roomState.record:playing)
+ let q=musicSource[k];if(!q||!q.buffer)continue
+ if(!need){if(q.node){q.node.stop();q.node=null}continue}
+ if(!q.node){
+ let node=snd.createBufferSource();node.buffer=q.buffer;node.loop=rec
+ node.connect(q.vol);node.start(0,Math.max(0,(rec?time-roomState.recordStart:time-pl.job.t0-1))%q.buffer.duration);q.node=node}
+ let speed=slow?.5:1
+ if(q.rate!==speed||q.node.playbackRate.value!==speed){q.rate=speed;q.node.playbackRate.value=speed}
+ let vol=(rec?(playing?.2:.72):.84)*(roomState.amp?1:.58)
+ if(q.level!==vol){q.level=vol;q.vol.gain.setTargetAtTime(vol,snd.currentTime,.07)}
+ }}
+async function voiceToggle(){
+ try{
+ if(!snd){
+ let AudioCtx=window.AudioContext||window.webkitAudioContext;snd=new AudioCtx()
+ let task=snd.resume()
+ for(let k of Object.keys(musicFiles)){
+ let vol=snd.createGain();vol.connect(snd.destination);let response=await fetch(musicFiles[k]);if(!response.ok)throw new Error("Audio unavailable");let buf=new Uint8Array(await response.arrayBuffer())
+ musicSource[k]={vol,buffer:await snd.decodeAudioData(buf.buffer)}}
+ await task}
+ soundOn=!soundOn
+ if(soundOn)await snd.resume()
+ soundButton.classList.toggle('active',soundOn);soundButton.setAttribute('aria-pressed',soundOn)
+ soundButton.textContent=soundOn?'聲音　開':'聲音　關';audioTick()
+ if(soundOn&&!roomState.record&&!held('guitar'))say('已開啟聲音，試試彈吉他或放唱片。',2)
+ }catch(e){say('瀏覽器未能啟用聲音，可以繼續看動作。');soundOn=false}
+}
+function conversation(){
+ let group=jobs().filter(a=>!a.job.lead&&a.job.phase==='use')
+ let a=group.find(q=>q.job.helper&&time-q.job.t0<2.3)||group.find(q=>q===focusActor)||group.at(-1)
+ if(!a)return
+ let j=a.job,b=j.partner,k=j.k,t=time-j.t0
+ if(!spots[k])return
+ let lines=spots[k].talk
+ if(j.wasOff)lines=[{tv:'先把電視關了。',amp:'音箱先關掉。',record:'讓耳朵休息一下。',lamp:'開燈囉。'}[k]||'好啦。']
+ if(k==='window'&&roomState.lamp)lines=['今晚的星星好多。','那邊還有月亮！','明天應該是晴天吧。','那就出去走走。']
+ if(k==='sofa'&&b&&sameGroup(a,b)){
+ if(b.job.k==='book')lines=['這邊還有位子。','我想把這一章看完。','看到哪裡啦？','剛好到最精彩的地方。']
+ if(b.job.k==='coffee')lines=['休息一下吧。','小心，還燙著呢。','聞起來好香。','等會兒也幫你泡一杯。']
+ if(b.job.k==='watch')lines=['要不要一起看？','好啊，挪一點給我。','船快靠岸了。','我還以為會迷路呢。']
+ }
+ if(k==='tv'&&isSofa(j))lines=['剛好趕上。','我也要看。','海上的風好像很大。','那條小船好厲害。']
+ if(k==='record'&&roomState.lamp&&!j.wasOff)lines=['晚上就放這張吧。','好舒服的聲音。','有想睡了嗎？','再聽一首。']
+ if(k==='lamp'&&roomState.tv&&!j.wasOff)lines=['關燈看更清楚。','有電影院的感覺！']
+ if(k==='record'&&j.helper)lines=['幫你們放點音樂吧。']
+ if(t<.25)return
+ if(j.pairTime!=null&&b&&sameGroup(a,b)&&b.job.phase==='use'&&lines.length>1){
+ let q=time-j.pairTime-.3;if(q>=0){
+ let n=1+Math.floor(q/2.18);if(lines[n]&&q%2.18<1.98)return {actor:n%2?b:a,text:lines[n]}
+ return}}
+ if(t<2.35)return {actor:a,text:lines[0]}
+ if(k==='plant'&&t>4&&t<6)return {actor:a,text:lines[2]}
+}
+function taskText(a){
+ if(!a?.p)return '空位'
+ if(a.social||a.join&&pair)return talkNames[pair.act]
+ let j=a.job
+ if(!j)return a.moving?'走動中':'休息中'
+ if(j.phase==='putBack')return j.k==='coffee'?'放回杯子':'放回書本'
+ if(j.phase==='rise'||j.phase==='exit')return '起身離開'
+ if(j.phase==='entrance'||j.phase==='settle')return '入座'
+ return (j.phase==='go'?'前往 · ':'')+stationLabel(a)
+}
+function updateUI(force=false){
+ if(!force&&time-uiClock<.09&&time>=uiClock&&!paused)return
+ uiClock=time
+ let a=actors[sel];if(!a)return
+ let token=actors.map(q=>q.p?.id||'').join('/')+sel
+ if(token!==inviteToken){
+ inviteToken=token;let old=invite.value
+ invite.replaceChildren(new Option('自然加入','auto'),new Option('自己一人','solo'))
+ for(let q of actors)if(q!==a&&q.p)invite.add(new Option(label(q),q.i))
+ if(old&&[...invite.options].some(o=>o.value===old))invite.value=old
+ chosenName.textContent=title(a)||'空位'
+ }
+ for(let q of actors){
+ let str=taskText(q)
+ if(q.badge.textContent!==str)q.badge.textContent=str
+ q.holder.classList.toggle('selected',sel===q.i)
+ if(q.vname!==(q.p?.id||'-')){
+ q.vname=q.p?.id||'-';q.facePic.style.visibility=q.p?'visible':'hidden'
+ if(q.p){if(faceCache[q.p.id])q.facePic.src=faceCache[q.p.id]
+ else if(q.p.sprite.naturalWidth){let im=q.p.sprite,c=document.createElement('canvas');c.width=48;c.height=46;c.getContext('2d').drawImage(im,24-Math.round(q.p.anchor*im.width),2);q.facePic.src=faceCache[q.p.id]=c.toDataURL()}
+ else q.vname=null}
+ }}
+ for(let id of spotNames){
+ let btn=buttons[id],lit=jobs().some(q=>q.job.k===id),on=id==='lamp'?!roomState.lamp:!!roomState[id]
+ btn.classList.toggle('lit',lit||id===hoverId);btn.classList.toggle('on',on)
+ btn.disabled=!a.p;let s=objName(id);if(btn.lastChild.textContent!==s)btn.lastChild.textContent=s
+ }
+ let status=title(a)+'　'+taskText(a)
+ if(taskStatus.textContent!==status)taskStatus.textContent=status
+ quitTask.disabled=!(a.job||pair)
+ let talk=conversation()
+ if(!pair){let t=time<noticeUntil&&notice?notice:talk?title(talk.actor)+'　「'+talk.text+'」':jobs().length?jobs().map(b=>title(b)+' · '+taskText(b)).join('　／　'):free?(auto?'自由走動中　·　夥伴會自己找事情做':'自由走動中　·　點選家具開始互動'):'原地待機　·　點選家具開始互動'
+ if(caption.textContent!==t)caption.textContent=t}
+ stopbtn.classList.toggle('paused',paused);audioTick()
+}
+function toPane(dual){
+ pairTabOpen=dual
+ scenePane.hidden=dual;pairPane.hidden=!dual;sceneTab.classList.toggle('active',!dual);pairTab.classList.toggle('active',dual)
+}
+function hitObject(x,y){
+ for(let k of ['coffee','book','sofa','record','lamp','guitar','tv','window','plant','amp']){
+ let [l,t,w,h]=spots[k].rect,[u,v]=spots[k].spot
+ if(pinMode&&Math.hypot(x-u,y-v)<35||x>=l&&x<=l+w&&y>=t&&y<=t+h)return k}
+ return ''
+}
+function highlight(){
+ let list=pinMode?spotNames:hoverId?[hoverId]:[]
+ for(let id of list){
+ let [x,y]=spots[id].spot,z=id===hoverId?1.12:1
+ ctx.save();ctx.translate(x,y);ctx.scale(z,z)
+ oval(0,2,29,29,'#211928a6');oval(0,0,26,26,id===hoverId?'#ffe4b4':'#efc186')
+ oval(0,0,23,23,'#2a2330');ctx.drawImage(buttons[id].firstChild,-20,-20,40,40)
+ if(id===hoverId){let txt=objName(id);ctx.font='bold 26px sans-serif';let w=ctx.measureText(txt).width+26
+ ctx.fillStyle='#211a28';ctx.beginPath();ctx.roundRect(-w/2,-80,w,44,9);ctx.fill()
+ ctx.fillStyle='#fce5b6';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,0,-59)}
+ ctx.restore()}
+}
+function homeInit(){
+ byId('houseicon').src=icon('house')
+ actors.forEach((a,i)=>{
+ let h=a.s.parentNode,box=document.createElement('div'),im=new Image(),desc=document.createElement('span')
+ a.s.setAttribute('aria-label','第 '+(i+1)+' 位夥伴')
+ h.className='slot';box.className='whobox';im.alt='';box.append(a.s,desc);h.replaceChildren(im,box)
+ h.addEventListener('click',e=>{if(e.target!==a.s){e.preventDefault();selectActor(i);focusActor=a.job?a:null;updateUI(true);draw()}})
+ a.holder=h;a.badge=desc;a.facePic=im
+ })
+ for(let id of spotNames){
+ let b=document.createElement('button'),im=new Image(),txt=document.createElement('span')
+ im.src=icon(id);im.alt='';b.dataset.action=id;txt.textContent=objName(id);b.append(im,txt);buttons[id]=b
+ b.onclick=()=>{hoverId="";sceneRequest(actors[sel],id,true,invite.value);updateUI(true);draw()}
+ b.onmouseenter=()=>{hoverId=id;if(paused)draw()};b.onmouseleave=()=>{hoverId='';if(paused)draw()};objects.append(b)}
+ soundButton.onclick=voiceToggle
+ pins.onclick=()=>{pinMode=!pinMode;pins.classList.toggle('active',pinMode);pins.textContent=pinMode?'隱藏物件':'顯示物件';draw()}
+ sceneTab.onclick=()=>toPane(false);pairTab.onclick=()=>toPane(true)
+ quitTask.onclick=()=>{if(pair)cancelPair();let a=actors[sel];a.waitTask=null;leave(a,true);when=time+5;nextHome=time+5;pause(false);updateUI(true)}
+}
+
+document.addEventListener('visibilitychange',audioTick)
+
+homeInit();
+const mainRoom='assets/backgrounds/living-room.jpg';reset();tab(true);bg.src=mainRoom;motion.src='assets/motion.png';Promise.all([bg,motion,veilLeft,altLife,...actors.map(a=>a.p.scene),...actors.map(a=>a.p.sheet),...cast.map(p=>p.sprite)].map(im=>im.decode())).then(()=>{ready=true;updateUI(true);draw();requestAnimationFrame(loop)})
+</script></html>
