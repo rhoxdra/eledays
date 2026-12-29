@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>無限元素　·　野性之聲客廳 V17</title><meta name="robots" content="noindex,nofollow">
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>無限元素　·　野性之聲客廳 V19</title><meta name="robots" content="noindex,nofollow">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#201e28;color:#fff1da;font:16px/1.5 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:28px 4%}header,.bar,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:22px}small,.id{font:bold 12px monospace;letter-spacing:.16em;color:#eab979}h1{font-size:clamp(21px,3vw,34px);margin:4px 0;letter-spacing:2px}button,select,input,a,.load{color:inherit;font:inherit;background:#302d3a;border:1px solid #544d59;border-radius:8px;padding:8px 14px;cursor:pointer;text-decoration:none}button:hover,a:hover,.load:hover,select:focus{border-color:#f4c479}.active{background:#f2c382;color:#2b2227}input{width:min(100%,340px);cursor:text}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:12px;margin:20px 0}#grid button{padding:0;overflow:hidden;position:relative}.mat{display:flex;align-items:end;justify-content:center;background:linear-gradient(#a9b9b7,#d5cdc1);height:180px;padding-bottom:12px;position:relative}#grid button:nth-child(3n+1) .mat{background:linear-gradient(#bca493,#ebd0aa)}#grid button:nth-child(3n+2) .mat{background:linear-gradient(#aaa8b7,#d2cbd7)}.mat:before{content:"";position:absolute;width:54%;height:7%;background:#31213833;border-radius:50%;bottom:7px}.mat img{image-rendering:pixelated;height:min(144px,10vw);max-width:99%;object-fit:contain;position:relative}.mat em{position:absolute;top:6px;left:9px;color:#342b31;font:bold 12px monospace;opacity:.68}strong{display:block;padding:9px 4px;font-size:17px;letter-spacing:.12em}p,#count{color:#d1c3b9;font-size:14px}dialog{max-width:min(92vw,630px);background:#292634;color:#f9ead6;border:1px solid #80716b;padding:20px;border-radius:16px}dialog::backdrop{background:#10101bcc}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.pair div{background:#cec3b5;display:grid;place-items:center;border-radius:7px;overflow:hidden}.pair img{max-width:100%;display:block}.pair div:first-child{align-items:end}#pixel{image-rendering:pixelated;height:min(192px,33vw);width:auto}#detail h2{margin:0}.spacer{flex:1}canvas{object-fit:fill;aspect-ratio:16/9;border-radius:10px;display:block;width:100%;margin:14px 0;touch-action:none;cursor:grab}#slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#slots label{display:flex;gap:8px;align-items:center;color:#dfb57d}select{min-width:0;color:#f7efd8;flex:1}#slots select{width:80%}#badge{display:none} [hidden]{display:none!important}
 @media(max-width:710px){#grid{grid-template-columns:repeat(3,1fr);gap:7px}.mat{height:133px}.mat img{height:96px}strong{font-size:14px;letter-spacing:0}main{padding:19px 3%}.bar,nav{gap:7px}button,a,select,.load{font-size:14px;padding:7px 9px}#slots{grid-template-columns:repeat(2,1fr)}}
@@ -159,9 +159,33 @@ button,select,.slot,.load{touch-action:manipulation}
 
 .outdoors #scenePane:not([hidden]){display:block}.outdoors #scenePane .pick{display:flex}.outdoors #scenePane .guitarPick{display:none!important}.outdoors #scenePane select{width:auto;max-width:65%;padding:7px 8px}
 
+#small18{display:grid;gap:8px;margin:14px 0;padding:12px;border-radius:10px;background:#19282c;color:#c2e7df;font-size:14px}
+#small18 select{width:100%;min-width:0;font-size:14px}#small18 small{color:#b1c8c8;font-size:12px}
+header nav button.active:is(:hover,:focus),header nav #living.active{background:#514351;color:#ffce8c}
+#mix18{display:flex;align-items:center;font-size:13px;gap:6px;padding:7px 10px;border-radius:13px;background:#2f2936;margin-top:7px;color:#ffdbad}
+.outdoors #mix18{background:#1e3341;color:#acede8}
+#mix18 button{padding:3px 9px;min-width:34px;min-height:33px;font-size:17px;color:inherit;background:#ffffff08;border:1px solid #ffffff22}
+#mix18 strong,#mix18 select{flex:1;min-width:0;font-size:14px;letter-spacing:.03em}
+#mix18 strong{overflow:hidden;white-space:pre-line;overflow-wrap:anywhere;line-height:1.4}#mix18 strong::first-line{color:#8cd7cd;font-size:12px;font-weight:500}#skyLab .pick select{min-width:0;max-width:68%}
+#mix18 span{font-variant-numeric:tabular-nums;white-space:nowrap}
+#mix18 input{width:85px;accent-color:currentColor}
+#mix18 i{height:25px;display:flex;align-items:center;gap:3px;padding:0 4px}
+#mix18 b{width:3px;height:4px;background:currentColor}
+#mix18.sounding b{animation:levels18 .8s ease-in-out alternate infinite}
+#mix18.sounding b:nth-child(2){animation-delay:-.4s}#mix18.sounding b:nth-child(3){animation-delay:-.9s}#mix18.sounding b:nth-child(4){animation-delay:-.19s}
+@keyframes levels18{to{height:17px}}
+#team18{margin:0 0 7px}#team18 label{display:flex;align-items:center;gap:7px;justify-content:space-between;color:#caf5e8;font-size:13px}
+#team18 label:nth-child(2){justify-content:flex-end;margin-top:5px}
+#team18 input{accent-color:#aae9d7}#team18 select{font-size:14px;min-width:0}
+#team18 [hidden],#mix18 [hidden]{display:none!important}
+#testPlay{font-size:13px;width:100%;background:#275e63;color:#fff;margin-top:8px}
+.encore details{margin-bottom:8px}
+@media(max-width:600px){#mix18{gap:4px;padding:5px 4px}#mix18 button{font-size:14px;min-width:33px;min-height:35px;padding:3px}#mix18 select{font-size:12px;padding:6px 3px}#mix18 span{font-size:11px}#mix18 input{width:52px}#mix18 i{display:none}}
+
+
 
 </style>
-<main><header><div class=wordmark><img id=houseicon alt=""><div><small>無限元素　/　野性之聲　·　V17</small><h1>共用客廳</h1></div></div><nav><button id=living>客廳</button><button id=outdoor>舞台</button><button id=all>圖鑑</button><button id=devToggle>開發</button></nav></header>
+<main><header><div class=wordmark><img id=houseicon alt=""><div><small>無限元素　/　野性之聲　·　V19</small><h1>共用客廳</h1></div></div><nav><button id=living>客廳</button><button id=outdoor>舞台</button><button id=all>圖鑑</button><button id=devToggle>開發</button></nav></header>
 <section id=gallery><div class=bar><input id=findname placeholder="輸入名字、別名或素材鍵" aria-label="搜尋角色" type=search><button id=newonly>只看野性之聲</button><span id=count></span></div>
 <p>點選人物可對照劇場原立繪，下載透明 PNG，或指定客廳站位。36 位成員都可使用客廳物件。野性之聲四人保留四向行走，其餘角色為斜向試作。</p>
 <div id=grid></div></section>
@@ -195,6 +219,11 @@ button,select,.slot,.load{touch-action:manipulation}
    <label class="field">指定夥伴<select id="controlGuest"></select></label>
    <label class="field">活動<select id="program"></select></label>
    <div class="labrow"><button class="gold" id="runProgram">開始活動</button><button id="clearJobs">全員收尾</button></div>
+   <section id=small18><b>生活小事　·　台詞草案</b>
+   <select id=asidePick aria-label="生活小事"></select>
+   <label><input type=checkbox id=asideFlip> 左右換位</label>
+   <div class="labrow"><button id=asidePlay>試演小事</button><button id=asideClear>重置小事</button></div>
+   <small>試演會暫換名單。重置後還原名單，不寫入玩家進度。</small></section>
    <section id=momentTest><b>客廳小事 · 留給你的位子</b><div id=sandboxCount></div>
    <div class="labrow"><button id=previewMoment>直接預覽</button><button id=resetMoment>重置測試紀錄</button></div>
    <small>開發模式的事件紀錄只供測試，不會改動玩家存檔。</small></section>
@@ -245,10 +274,14 @@ button,select,.slot,.load{touch-action:manipulation}
 </section>
 </main>
 <script>
-const scene={"id":"wildvoice.lounge","world":[2048,1152],"image":"assets/backgrounds/living-room.jpg","camera":{"near":920,"max":2048},"roster":["arc","zarion","kulu","lanlan","kokumei","area"],"spawn":[[545,912,false],[864,938,true],[1162,897,false],[1490,847,true],[1014,1015,false],[1360,972,true]],"guitarRack":[[529,574],[613,565]],"stands":{"first":[667,754],"second":[516,819],"audience":[[965,881],[1163,967],[1372,899],[1452,787]],"record":[[1190,920],[972,954],[760,889],[565,814],[1382,977]]},"fixedNpc":null,"special":{"id":"reserved-seat","title":"留給你的位子","need":4,"delay":8,"unlock":"wildvoice.lounge.reserved-seat","requires":[],"labels":{"seat":"休息","cup":"咖啡","leaf":"澆花","book":"閱讀","window":"窗景","tune":"音樂","talk":"交談","care":"鼓勵與擁抱","tv":"看電視"}}},bounds={"floor":[[350,960],[420,883],[510,803],[587,765],[668,730],[771,730],[799,833],[854,844],[1192,844],[1230,833],[1273,728],[1302,730],[1380,767],[1495,768],[1538,804],[1582,861],[1690,953],[1710,964]],"baseY":998,"door":[914,1132,1029],"footprint":[168,74],"foreground":[[879,722],[878,707],[895,664],[1041,664],[1041,650],[1064,650],[1066,659],[1073,659],[1074,664],[1152,664],[1171,708],[1171,725],[1160,725],[1160,790],[1140,790],[1140,773],[907,773],[907,791],[887,791],[887,725]]},actions={"pairSequences":[["wave","listen",1.5,[0,1,2,3,4,5,4,3,4,3,2,1,0]],["talk","listen",1.95,[0,1,2,3,4,2,3,4,5,0]],["react","listen",1.3,[0,1,2,3,4,5,0]],["pat","patted",2.85,[0,0,1,2,3,4,5,4,5,3,2,1,0,0]],["hug","hugBack",3.6,[0,0,1,1,2,3,4,4,5,5,4,4,3,2,1,1,0,0]],["brace","brace",3.1,[0,1,2,3,4,5,4,5,4,5,3,2,1,0]],["cold","listen",3.45,[0,1,2,3,4,4,5,5,5,4,3,2,1,0]],["cheer","listen",3.05,[0,1,2,3,4,5,4,5,4,3,2,1,0]]],"music":{"guitar":"assets/music/guitar.mp3","record":"assets/music/record.mp3"},"followSeconds":1.12,"clockRate":2.5,"players":["arc","kulu","lanlan","zarion","roar","takawa"],"routine":{"day":["sofa","guitar","plant","record","coffee","window","book","lamp","tv","amp"],"dusk":["record","window","coffee","sofa","amp","guitar","tv","book"],"night":["sofa","window","book","tv","lamp","coffee"]},"prefers":{"plant":["zarion","teiner"],"sofa":["lanlan","zarion"],"book":["takawa","kokumei"],"guitar":["arc","kulu"],"record":["lanlan"],"window":["arc"]}},mainRoom=scene.image,{spots,seats}={"spots":{"guitar":{"name":"彈吉他","at":[667,754],"spot":[529,574],"rect":[482,478,89,243],"flip":true,"sec":10.4,"talk":["來試一小段。","這段我喜歡！","副歌一起？","好啊，算我一個。"]},"sofa":{"name":"坐沙發","at":[755,765],"spot":[1023,576],"rect":[828,528,397,134],"sec":15,"talk":["終於可以坐一下了。","旁邊還有位子嗎？","來，這邊。","好舒服……"]},"record":{"name":"放唱片","off":"停唱片","at":[1508,787],"spot":[1701,589],"rect":[1620,506,205,167],"sec":10.4,"talk":["想聽點輕鬆的。","這個節奏不錯。","換你選下一張。","好，聽完這面再換。"]},"tv":{"name":"開電視","off":"關電視","at":[554,881],"spot":[345,596],"rect":[260,491,159,245],"flip":true,"sec":13,"talk":["看看今天播什麼。","等我，我也要看。","海上的風好像很大。","那條小船好厲害。"]},"amp":{"name":"開音箱","off":"關音箱","at":[416,965],"spot":[234,867],"rect":[151,795,155,194],"flip":true,"sec":4,"talk":["音箱接好了。","試一下音量？","再彈幾個和弦吧。","這樣剛剛好。"]},"lamp":{"name":"關燈","off":"開燈","at":[1494,773],"spot":[1573,507],"rect":[1525,453,101,209],"sec":3.4,"talk":["燈調暗一點吧。","這樣剛剛好。"]},"coffee":{"name":"喝咖啡","at":[1290,767],"spot":[1055,654],"rect":[1008,620,65,101],"sec":12.6,"talk":["還好，咖啡還熱著。","聞起來好香。","要不要也泡一杯？","好，等等換我來泡。"]},"window":{"name":"看窗外","at":[755,735],"spot":[838,411],"rect":[676,303,339,223],"sec":8.8,"talk":["你看，窗外！","那隻小鳥又來啦。","牠在看我們嗎？","可能在找早餐吧。"]},"book":{"name":"翻書","at":[1290,767],"spot":[1129,683],"rect":[1074,639,101,82],"sec":13.6,"talk":["我上次看到哪了……","書籤在後面那頁。","啊，找到了！","看完借我。"]},"plant":{"name":"澆水","at":[1618,943],"spot":[1851,850],"rect":[1768,738,159,265],"sec":6.8,"talk":["土有點乾了。","慢慢澆，別灑了。","這裡長新葉了！","真的耶。"]},"bass":{"name":"深色琴","at":[516,819],"spot":[614,541],"rect":[571,443,93,269],"flip":false,"sec":10.4,"talk":["這次我來墊低音。","好，我接上面那句。","結尾留一拍？","聽你的。"]}},"seats":[{"at":[753,775],"lane":[[759,734],[795,706],[928,703]],"flip":false},{"at":[1295,777],"lane":[[1283,736],[1252,706],[1111,703]],"flip":true}]},lifeMeta={"size":[96,76],"anchor":[48,70],"columns":10,"clips":{"seat":{"start":0,"count":6},"sitdown":{"start":6,"count":4},"gaze":{"start":10,"count":6},"groove":{"start":16,"count":8},"clap":{"start":24,"count":6},"touchMid":{"start":30,"count":6},"touchHigh":{"start":36,"count":6},"touchLow":{"start":42,"count":6},"touchLamp":{"start":48,"count":6},"tv":{"start":54,"count":6},"play":{"start":60,"count":8},"sip":{"start":68,"count":8},"read":{"start":76,"count":8},"water":{"start":84,"count":8},"sofaCup":{"start":92,"count":8},"sofaBook":{"start":100,"count":8},"takeCup":{"start":108,"count":8},"takeBook":{"start":116,"count":8},"playBass":{"start":124,"count":8}},"cast":{"arashiyama":"life/arashiyama.png","arc":"life/arc.png","area":"life/area.png","chitar":"life/chitar.png","doutou":"life/doutou.png","electric":"life/electric.png","haosuke":"life/haosuke.png","horse":"life/horse.png","igarashi":"life/igarashi.png","jareth":"life/jareth.png","kage":"life/kage.png","kaiden":"life/kaiden.png","kang":"life/kang.png","kokumei":"life/kokumei.png","koushou":"life/koushou.png","kulu":"life/kulu.png","kuzure":"life/kuzure.png","lanlan":"life/lanlan.png","lie":"life/lie.png","luzi":"life/luzi.png","osae":"life/osae.png","owl":"life/owl.png","proto":"life/proto.png","roar":"life/roar.png","rofena":"life/rofena.png","rub":"life/rub.png","sugar":"life/sugar.png","takawa":"life/takawa.png","teiner":"life/teiner.png","tia":"life/tia.png","ultima":"life/ultima.png","veil":"life/veil.png","volt":"life/volt.png","wakima":"life/wakima.png","zarion":"life/zarion.png","zoma":"life/zoma.png"}},lifeSource={"arashiyama":"assets/life/arashiyama.png","arc":"assets/life/arc.png","area":"assets/life/area.png","chitar":"assets/life/chitar.png","doutou":"assets/life/doutou.png","electric":"assets/life/electric.png","haosuke":"assets/life/haosuke.png","horse":"assets/life/horse.png","igarashi":"assets/life/igarashi.png","jareth":"assets/life/jareth.png","kage":"assets/life/kage.png","kaiden":"assets/life/kaiden.png","kang":"assets/life/kang.png","kokumei":"assets/life/kokumei.png","koushou":"assets/life/koushou.png","kulu":"assets/life/kulu.png","kuzure":"assets/life/kuzure.png","lanlan":"assets/life/lanlan.png","lie":"assets/life/lie.png","luzi":"assets/life/luzi.png","osae":"assets/life/osae.png","owl":"assets/life/owl.png","proto":"assets/life/proto.png","roar":"assets/life/roar.png","rofena":"assets/life/rofena.png","rub":"assets/life/rub.png","sugar":"assets/life/sugar.png","takawa":"assets/life/takawa.png","teiner":"assets/life/teiner.png","tia":"assets/life/tia.png","ultima":"assets/life/ultima.png","veil":"assets/life/veil.png","volt":"assets/life/volt.png","wakima":"assets/life/wakima.png","zarion":"assets/life/zarion.png","zoma":"assets/life/zoma.png","veil_L":"assets/life/veil_L.png"},lifeLeft=lifeSource.veil_L,musicFiles=actions.music;
+
+
+const scene={"id":"wildvoice.lounge","world":[2048,1152],"image":"assets/backgrounds/living-room.jpg","camera":{"near":920,"max":2048},"roster":["arc","zarion","kulu","lanlan","koushou","area"],"spawn":[[545,912,false],[864,938,true],[1162,897,false],[1490,847,true],[1014,1015,false],[1360,972,true]],"guitarRack":[[529,574],[613,565]],"stands":{"first":[667,754],"second":[516,819],"audience":[[965,881],[1163,967],[1372,899],[1452,787]],"record":[[1190,920],[972,954],[760,889],[565,814],[1382,977]]},"fixedNpc":null,"special":{"id":"reserved-seat","title":"留給你的位子","need":4,"delay":8,"unlock":"wildvoice.lounge.reserved-seat","requires":[],"labels":{"seat":"休息","cup":"咖啡","leaf":"澆花","book":"閱讀","window":"窗景","tune":"音樂","talk":"交談","care":"鼓勵與擁抱","tv":"看電視"}}},bounds={"floor":[[350,960],[420,883],[510,803],[587,765],[668,730],[771,730],[799,833],[854,844],[1192,844],[1230,833],[1273,728],[1302,730],[1380,767],[1495,768],[1538,804],[1582,861],[1690,953],[1710,964]],"baseY":998,"door":[914,1132,1029],"footprint":[168,74],"foreground":[[879,722],[878,707],[895,664],[1041,664],[1041,650],[1064,650],[1066,659],[1073,659],[1074,664],[1152,664],[1171,708],[1171,725],[1160,725],[1160,790],[1140,790],[1140,773],[907,773],[907,791],[887,791],[887,725]]},actions={"pairSequences":[["wave","listen",1.5,[0,1,2,3,4,5,4,3,4,3,2,1,0]],["talk","listen",1.95,[0,1,2,3,4,2,3,4,5,0]],["react","listen",1.3,[0,1,2,3,4,5,0]],["pat","patted",2.85,[0,0,1,2,3,4,5,4,5,3,2,1,0,0]],["hug","hugBack",3.6,[0,0,1,1,2,3,4,4,5,5,4,4,3,2,1,1,0,0]],["brace","brace",3.1,[0,1,2,3,4,5,4,5,4,5,3,2,1,0]],["cold","listen",3.45,[0,1,2,3,4,4,5,5,5,4,3,2,1,0]],["cheer","listen",3.05,[0,1,2,3,4,5,4,5,4,3,2,1,0]]],"music":{},"followSeconds":1.12,"clockRate":2.5,"players":["arc","kulu","lanlan","zarion","roar","takawa"],"routine":{"day":["sofa","guitar","plant","record","coffee","window","book","lamp","tv","amp"],"dusk":["record","window","coffee","sofa","amp","guitar","tv","book"],"night":["sofa","window","book","tv","lamp","coffee"]},"prefers":{"plant":["zarion","teiner"],"sofa":["lanlan","zarion"],"book":["takawa","kokumei"],"guitar":["arc","kulu"],"record":["lanlan"],"window":["arc"]}},mainRoom=scene.image,{spots,seats}={"spots":{"guitar":{"name":"彈吉他","at":[667,754],"spot":[529,574],"rect":[482,478,89,243],"flip":true,"sec":10.4,"talk":["來試一小段。","這段我喜歡！","副歌一起？","好啊，算我一個。"]},"sofa":{"name":"坐沙發","at":[755,765],"spot":[1023,576],"rect":[828,528,397,134],"sec":15,"talk":["終於可以坐一下了。","旁邊還有位子嗎？","來，這邊。","好舒服……"]},"record":{"name":"放唱片","off":"停唱片","at":[1508,787],"spot":[1701,589],"rect":[1620,506,205,167],"sec":10.4,"talk":["想聽點輕鬆的。","這個節奏不錯。","換你選下一張。","好，聽完這面再換。"]},"tv":{"name":"開電視","off":"關電視","at":[554,881],"spot":[345,596],"rect":[260,491,159,245],"flip":true,"sec":13,"talk":["看看今天播什麼。","等我，我也要看。","海上的風好像很大。","那條小船好厲害。"]},"amp":{"name":"開音箱","off":"關音箱","at":[416,965],"spot":[234,867],"rect":[151,795,155,194],"flip":true,"sec":4,"talk":["音箱接好了。","試一下音量？","再彈幾個和弦吧。","這樣剛剛好。"]},"lamp":{"name":"關燈","off":"開燈","at":[1494,773],"spot":[1573,507],"rect":[1525,453,101,209],"sec":3.4,"talk":["燈調暗一點吧。","這樣剛剛好。"]},"coffee":{"name":"喝咖啡","at":[1290,767],"spot":[1055,654],"rect":[1008,620,65,101],"sec":12.6,"talk":["還好，咖啡還熱著。","聞起來好香。","要不要也泡一杯？","好，等等換我來泡。"]},"window":{"name":"看窗外","at":[755,735],"spot":[838,411],"rect":[676,303,339,223],"sec":8.8,"talk":["你看，窗外！","那隻小鳥又來啦。","牠在看我們嗎？","可能在找早餐吧。"]},"book":{"name":"翻書","at":[1290,767],"spot":[1129,683],"rect":[1074,639,101,82],"sec":13.6,"talk":["我上次看到哪了……","書籤在後面那頁。","啊，找到了！","看完借我。"]},"plant":{"name":"澆水","at":[1618,943],"spot":[1851,850],"rect":[1768,738,159,265],"sec":6.8,"talk":["土有點乾了。","慢慢澆，別灑了。","這裡長新葉了！","真的耶。"]},"bass":{"name":"深色琴","at":[516,819],"spot":[614,541],"rect":[571,443,93,269],"flip":false,"sec":10.4,"talk":["這次我來墊低音。","好，我接上面那句。","結尾留一拍？","聽你的。"]}},"seats":[{"at":[753,775],"lane":[[759,734],[795,706],[928,703]],"flip":false},{"at":[1295,777],"lane":[[1283,736],[1252,706],[1111,703]],"flip":true}]},lifeMeta={"size":[96,76],"anchor":[48,70],"columns":10,"clips":{"seat":{"start":0,"count":6},"sitdown":{"start":6,"count":4},"gaze":{"start":10,"count":6},"groove":{"start":16,"count":8},"clap":{"start":24,"count":6},"touchMid":{"start":30,"count":6},"touchHigh":{"start":36,"count":6},"touchLow":{"start":42,"count":6},"touchLamp":{"start":48,"count":6},"tv":{"start":54,"count":6},"play":{"start":60,"count":8},"sip":{"start":68,"count":8},"read":{"start":76,"count":8},"water":{"start":84,"count":8},"sofaCup":{"start":92,"count":8},"sofaBook":{"start":100,"count":8},"takeCup":{"start":108,"count":8},"takeBook":{"start":116,"count":8},"playBass":{"start":124,"count":8}},"cast":{"arashiyama":"life/arashiyama.png","arc":"life/arc.png","area":"life/area.png","chitar":"life/chitar.png","doutou":"life/doutou.png","electric":"life/electric.png","haosuke":"life/haosuke.png","horse":"life/horse.png","igarashi":"life/igarashi.png","jareth":"life/jareth.png","kage":"life/kage.png","kaiden":"life/kaiden.png","kang":"life/kang.png","kokumei":"life/kokumei.png","koushou":"life/koushou.png","kulu":"life/kulu.png","kuzure":"life/kuzure.png","lanlan":"life/lanlan.png","lie":"life/lie.png","luzi":"life/luzi.png","osae":"life/osae.png","owl":"life/owl.png","proto":"life/proto.png","roar":"life/roar.png","rofena":"life/rofena.png","rub":"life/rub.png","sugar":"life/sugar.png","takawa":"life/takawa.png","teiner":"life/teiner.png","tia":"life/tia.png","ultima":"life/ultima.png","veil":"life/veil.png","volt":"life/volt.png","wakima":"life/wakima.png","zarion":"life/zarion.png","zoma":"life/zoma.png"}},lifeSource={"arashiyama":"assets/life/arashiyama.png","arc":"assets/life/arc.png","area":"assets/life/area.png","chitar":"assets/life/chitar.png","doutou":"assets/life/doutou.png","electric":"assets/life/electric.png","haosuke":"assets/life/haosuke.png","horse":"assets/life/horse.png","igarashi":"assets/life/igarashi.png","jareth":"assets/life/jareth.png","kage":"assets/life/kage.png","kaiden":"assets/life/kaiden.png","kang":"assets/life/kang.png","kokumei":"assets/life/kokumei.png","koushou":"assets/life/koushou.png","kulu":"assets/life/kulu.png","kuzure":"assets/life/kuzure.png","lanlan":"assets/life/lanlan.png","lie":"assets/life/lie.png","luzi":"assets/life/luzi.png","osae":"assets/life/osae.png","owl":"assets/life/owl.png","proto":"assets/life/proto.png","roar":"assets/life/roar.png","rofena":"assets/life/rofena.png","rub":"assets/life/rub.png","sugar":"assets/life/sugar.png","takawa":"assets/life/takawa.png","teiner":"assets/life/teiner.png","tia":"assets/life/tia.png","ultima":"assets/life/ultima.png","veil":"assets/life/veil.png","volt":"assets/life/volt.png","wakima":"assets/life/wakima.png","zarion":"assets/life/zarion.png","zoma":"assets/life/zoma.png","veil_L":"assets/life/veil_L.png"},lifeLeft=lifeSource.veil_L,musicFiles=actions.music;
 const traitSpec={"columns":8,"size":[96,76],"anchor":[48,70],"frames":16,"normalSeconds":2.6,"cast":{"arashiyama":{"kind":"welcome","path":"traits/arashiyama.png"},"area":{"kind":"glass","path":"traits/area.png"},"chitar":{"kind":"ball","path":"traits/chitar.png"},"doutou":{"kind":"watch","path":"traits/doutou.png"},"electric":{"kind":"mic","path":"traits/electric.png"},"haosuke":{"kind":"notebook","path":"traits/haosuke.png"},"horse":{"kind":"fist","path":"traits/horse.png"},"igarashi":{"kind":"pointer","path":"traits/igarashi.png"},"jareth":{"kind":"crane","path":"traits/jareth.png"},"kage":{"kind":"ace","path":"traits/kage.png"},"kaiden":{"kind":"flex","path":"traits/kaiden.png"},"kang":{"kind":"diary","path":"traits/kang.png"},"kokumei":{"kind":"tea","path":"traits/kokumei.png"},"koushou":{"kind":"map","path":"traits/koushou.png"},"kuzure":{"kind":"scarf","path":"traits/kuzure.png"},"lie":{"kind":"yarn","path":"traits/lie.png"},"luzi":{"kind":"paint","path":"traits/luzi.png"},"osae":{"kind":"spanner","path":"traits/osae.png"},"owl":{"kind":"pulse","path":"traits/owl.png"},"proto":{"kind":"chant","path":"traits/proto.png"},"roar":{"kind":"mug","path":"traits/roar.png"},"rofena":{"kind":"seal","path":"traits/rofena.png"},"rub":{"kind":"halt","path":"traits/rub.png"},"sugar":{"kind":"cake","path":"traits/sugar.png"},"takawa":{"kind":"book","path":"traits/takawa.png"},"teiner":{"kind":"leaf","path":"traits/teiner.png"},"tia":{"kind":"conduct","path":"traits/tia.png"},"ultima":{"kind":"model","path":"traits/ultima.png"},"veil":{"kind":"chess","path":"traits/veil.png"},"volt":{"kind":"switch","path":"traits/volt.png"},"wakima":{"kind":"fork","path":"traits/wakima.png"},"zoma":{"kind":"fan","path":"traits/zoma.png"}}},traitFiles={"arashiyama":"assets/traits/arashiyama.png","area":"assets/traits/area.png","chitar":"assets/traits/chitar.png","doutou":"assets/traits/doutou.png","electric":"assets/traits/electric.png","haosuke":"assets/traits/haosuke.png","horse":"assets/traits/horse.png","igarashi":"assets/traits/igarashi.png","jareth":"assets/traits/jareth.png","kage":"assets/traits/kage.png","kaiden":"assets/traits/kaiden.png","kang":"assets/traits/kang.png","kokumei":"assets/traits/kokumei.png","koushou":"assets/traits/koushou.png","kuzure":"assets/traits/kuzure.png","lie":"assets/traits/lie.png","luzi":"assets/traits/luzi.png","osae":"assets/traits/osae.png","owl":"assets/traits/owl.png","proto":"assets/traits/proto.png","roar":"assets/traits/roar.png","rofena":"assets/traits/rofena.png","rub":"assets/traits/rub.png","sugar":"assets/traits/sugar.png","takawa":"assets/traits/takawa.png","teiner":"assets/traits/teiner.png","tia":"assets/traits/tia.png","ultima":"assets/traits/ultima.png","veil":"assets/traits/veil.png","volt":"assets/traits/volt.png","wakima":"assets/traits/wakima.png","zoma":"assets/traits/zoma.png","veil_L":"assets/traits/veil_L.png"},profileRows=[["arashiyama","招手留座","回來啦。外頭風大，先進來。","這個位子背風，留給你。","怎麼一直看門口？","我喜歡看一個人進門時，肩膀慢慢鬆下來。","我也陪你等","那好，你坐裡面。我去應門就成。","sofa","替他留盞燈？","好主意。窗子亮著，老遠就看得見。","window","91","wave"],["area","舉鏡追光","小聲些。我差一點就抓到它了。","哈！這一圈光藏在鏡片的邊上。","在抓什麼？","一小點會跑的彩虹。你先別挪那個杯子。","把窗簾拉開？","讓光斜著進來。對，就在你指尖上！","window","杯裡也有嗎？","等我轉半圈。咖啡可以喝，實驗記得留給我。","coffee","112","talk"],["chitar","掌上拋接","接著！……真伸手了啊？","別眨眼，球可不一定落在原來那隻手。","有把握不砸到燈？","有啊。我只往上拋半個球，你猜我用哪隻手接？","靠窗那隻","眼力不賴。再往窗邊一點，別撞到桌角。","window","我猜兩隻","你看穿了！坐著也能接，換你。","sofa","149","dash"],["doutou","按錶計時","先別看秒數。告訴我，剛才覺得快嗎？","停。剛才最後一步，早了半拍。","為什麼要閉著眼數？","看著秒針，你只會追它。先試著自己抓十秒。","跟唱片數","有了規律就快多了。下一輪我會抽掉一拍。","record","聽窗外的聲音","風不會照你的步子走。這一題有意思。","window","153","brace"],["electric","舉麥邀觀眾","今天這場，最前排留給你喔！","麥克風轉過去啦。讓我聽見你！","只剩一個觀眾也唱？","當然。只剩你，就可以讓你決定開場啊。","先放一點前奏","收到。前面四拍，我們一起進來！","record","安靜的開場","那我坐到你旁邊，小聲到只有你聽得見。","sofa","134","wave"],["haosuke","翻開筆記","抱歉，借一點桌角就好。我不會弄亂的。","我多抄了一份，你看這樣清楚嗎？","怎麼用兩種顏色？","深色記我確定的，淺色是還想請教別人的。","看看淺色那段","你也注意到了？我們一起找找前面那張圖。","book","先休息一下","那……讓我把這行寫完。你先坐，我馬上來。","sofa","99","nod"],["horse","握拳打氣","今天還能再來一趟。你要一起嗎？","穩住！我就在你旁邊，最後一下。","跑到累了怎麼辦？","我就把前面那段路，分成好幾小段。先到窗邊。","我陪你數","好，一、二……慢慢來，兩個人一起到。","window","今天就在這裡停","成。歇夠才有下趟，我陪你坐一會兒。","sofa","132","cheer"],["igarashi","抬手指點","你來得正好。我也有一題想請教你。","從這一點往外看，還能看見什麼？","老師也有不會的？","當然。你剛剛停在這頁那麼久，我就猜不出原因。","這張圖畫反了","哦？把書轉過來看看。你還真抓到了。","book","我在想別的事","那先把書闔上。想聊的時候，我都在。","sofa","104","nod"],["jareth","展開紙鳥","你來了。可願借我一點時間？","把這裡輕輕展開。瞧，像不像翅膀？","這隻紙鳥要去哪裡？","造出它的時候，我也很好奇它會選哪裡。","讓它看看窗外","那就陪它看。飛不飛，留給它自己決定。","window","留在大家身邊","很好。待在喜歡的人身邊，也是它的去處。","sofa","92","nod"],["kage","翻亮手牌","要不要跟我玩一局？賭注嘛……你選。","你盯著牌的時候，錯過我的另一隻手了。","猜中有什麼好處？","猜中的人選下一張唱片。猜錯了，就得陪對方聽完。","我選紅色","翻開來……紅的。這下連我都期待你選什麼了。","record","我先不猜","哎，你還真坐得住。行，我陪你慢慢耗。","sofa","137","laugh"],["kaiden","雙臂展力","喂！要搬什麼嗎？咱這雙手正閒著！","看好囉，這邊也能再鼓一點！","這麼大力能做細活嗎？","小看咱啦？越是輕的東西，越考驗收力。","只倒一點水","瞧好，只澆旁邊這一圈，葉子都碰不著！","plant","幫我翻一頁","一張？這可比舉重還難……嘿，成了！","book","138","brace"],["kang","合起手記","……你來了。剛才那行字還沒乾。","寫到這裡就好。後面先留白。","留白有什麼用？","假如明天那一頁寫得滿滿的，你還會自己選嗎？","我想自己選","那你翻過去。我不先看。","book","我想知道天氣","這個倒用不著翻書。過來，看看雲往哪裡走。","window","99","nod"],["kokumei","捧杯聞香","來嚐嚐看。我還不太熟悉這裡的喝法。","先聞，再小小地喝一口……是這樣嗎？","怎麼沒用同一種杯子？","原來每個人都能挑自己喜歡的。我還以為要一樣呢。","試試我的喝法","好啊。你示範一次，我照著來。","coffee","說說你那邊的習慣","那可得坐著慢慢說。我也想聽聽你們的。","sofa","105","nod"],["koushou","攤開路線圖","嘿，等你呢！有條小路想一起去看看。","從這裡繞過去，回頭還能趕上晚餐！","地圖上哪有小路？","那是我剛畫上去的。先找一棵歪歪的樹。","窗邊那棵嗎？","對，就是它！看來從這裡也認得出方向。","window","高和看過了嗎？","糟了，比例尺還沒補。快借我翻一下那本書。","book","142","dash"],["kuzure","整理紅圍巾","……這邊能坐。我把路讓開。","等等。圍巾的邊，得這樣收進去。","很珍惜那條圍巾？","嗯。每一針都要花時間。不能隨便扯。","線頭鬆了","我知道。坐下來，我慢慢把它收好。","sofa","要不要看清楚些？","到窗邊吧。別拉，扶著就好。","window","100","nod"],["lie","交針織一行","過來吧。毛線放在另一邊，不會絆到你。","一針接一針。你握這頭，我來收尾。","怎麼知道要織多長？","圍起來以後，轉頭還得留一點餘裕。","我替你試試","好。你先坐，別讓線勾到椅腳。","sofa","想學打第一針","那先把圖翻開。我慢一點，你跟著我的手。","book","96","nod"],["luzi","對光調色","來得正好！這間屋裡有一道影子很可疑。","這裡添一點涼色……窗子就亮了。","影子能告訴你什麼？","光從哪裡來、剛才誰走過，都有線索。偵探先查哪個？","查窗框","木頭的影子裡有藍色！觀察得真仔細。","window","查畫裡的人","把那本畫冊拿來。我記得上一頁的腳印不一樣。","book","119","talk"],["osae","轉動扳手","別緊張。我今天還沒拆過你們家的東西。","就轉四分之一圈。這下可沒雜音了吧？","你手上那個是拿來做什麼？","修東西呀。或者，在它還沒壞之前先改得更好玩。","聽聽音箱","噓……這聲是箱子響，還是你在抖腳？","amp","手離唱片遠一點","行，行。我放首歌，保證只碰開關。","record","136","laugh"],["owl","看錶數脈搏","先坐穩。慢慢說，我在聽。","手放鬆，我把這幾拍數完。","看書看太久了？","剛才翻了三頁，你都沒抬過頭。現在試著看遠一點。","一起看遠處","看那棟屋頂就行。不急著找最遠的。","window","我想閉眼休息","好。我把書放一邊，陪你安靜坐一會兒。","sofa","96","nod"],["proto","握麥接唱","剛才那一段，誰挑的？挺有眼光嘛！","這裡停半拍，接下來讓我接！","最喜歡哪一段？","主唱吸完氣，所有人一起進來的那一瞬間。","放來聽聽","從前面開始。少了前面那點安靜，味道就差了。","record","要不要自己來？","你幫我聽聽。這一句我可練了好久！","guitar","138","cheer"],["roar","端杯迎客","進來吧，正好有空位。想喝點什麼？","拿穩囉。杯耳朝你這邊，慢慢來。","每次都先招呼別人？","看大家坐定了，我才想得起自己那一杯。","這杯換我給你","那我就不客氣了。這次我陪你一起喝。","coffee","你也坐下吧","好。往裡面挪一點？我不想擋著你看電視。","sofa","121","wave"],["rofena","核對蓋章","臨時來訪？好，我看看行程還有沒有空檔。","申請通過。下一項，誰負責選唱片？","在客廳也要申請？","只有兩件事要先說好。誰先選，還有音量多大。","投票決定","通過。唱片由你選，下一面就換人。","record","我想安靜一會兒","那我替你保留這個位子。沒人會打擾你。","sofa","112","talk"],["rub","抬掌示意停下","有事直說。門口留著，不要圍過來。","停。等我把這一段聽完。","為什麼要站在這裡？","從這裡能看見入口，也能看見所有人的動靜。","我看另一頭","可以。留意窗上的倒影。","window","替你留了位置","……我只坐外側。","sofa","104","brace"],["sugar","端出小蛋糕","剛好趕上。先聞聞，猜猜裡面加了什麼？","奶油剛好站住了。這一小塊給你。","怎麼知道什麼時候出爐？","邊緣先變色，接下來香味會告訴我。你先聞到什麼？","一點焦糖","那就配不加糖的咖啡。試試看，甜味會慢慢上來。","coffee","聞到一點水果香","真靈！這一口別急著吞，坐著慢慢嚐。","sofa","98","wave"],["takawa","翻到標記頁","等我一下。這句和前面的圖好像對不上。","找到了！我把有疑問的地方夾了書籤。","讀到一半怎麼又往回翻？","我想知道他是怎麼得出這個結論的。跟我一起找嗎？","從圖開始","好。你看箭頭，我來對旁邊那排數字。","book","先講給我聽","說出來正好能理清楚。來，我們坐近一點。","sofa","109","talk"],["teiner","托起嫩苗","噓……別把光擋住了。你瞧，今天多長了一片！","看最上面。這片葉子昨天還捲著呢。","新葉怎麼都往一邊長？","你把自己當成小苗試試，哪邊比較亮？","往窗戶那邊","答對啦。你來看，連小葉柄也轉過去了。","window","要不要補點水？","先看盆土。嗯，這回可以沿邊補一點點。","plant","105","nod"],["tia","示範起拍收拍","跟我看同一個方向。好，等我給信號。","三、四，進。看見手心就一起收。","沒跟上還能再來嗎？","當然。先告訴我，你是聽不清楚，還是太急了？","聽不到第一拍","我陪你從前奏數。這次先只聽鼓。","record","手比腦袋快","那先按住弦。等我的手落下來，你再彈。","guitar","122","count"],["ultima","轉看幾何模型","一個有趣的問題。你也得出了不同答案？","轉過這一面，原先的推論就不成立了。","你還會改變想法？","只要證據夠好。現在，說說你會怎麼驗證。","重看條件","很好。翻回第一頁，逐條排除。","book","換個角度看","移到光線另一側。嗯……這個結果值得記下。","window","94","talk"],["veil","落下一枚棋子","哎呀，你挑的位置真好。看得見全局呢。","我先走這一步。接下來換你決定。","你已經猜到我的下一步了？","有兩個猜法。你打算讓我知道哪一個？","我先坐下","原來你不急著走。這就有意思了。","sofa","翻開書找答案","當然可以。只是那一頁，我也讀過。","book","107","talk"],["volt","舉起遙控器","別靠那麼近。我要自己看。","按一下，畫面就能安靜下來。","想看哪一段？","船開出去以後。那時候畫面裡就沒有別人。","我坐遠一點","……行。遙控器留給我。","tv","那我不出聲","窗邊還有地方。你別一直回頭看我就好。","window","111","nod"],["wakima","舉叉試吃","等一下！誰動了本大明神留到最後的那一口？","這塊有兩層奶油。好，准你嚐一口。","最後一口怎麼分？","自然得看誰最珍惜它！你打算怎麼吃？","配一口咖啡","嗯，懂得用苦味襯甜味。這個提議可以。","coffee","切成兩小口","好吧。你坐這邊，切歪了我可是看得見的。","sofa","128","laugh"],["zoma","展開手中的牌","今天的光線不錯。你站在那裡就好。","最後一張稍微偏一點。這才有意思。","為什麼故意留一道縫？","全排得一模一樣，眼睛會直接滑過去。你先看到哪裡？","正中間的金色","這麼說來，還得換個角度試試反光。","window","我先看到那道縫","果然。來，坐下看看我怎麼把它藏回去。","sofa","113","talk"]],welcomeRows=[["arc","快過來！這回我沒搶第一，真的。"],["kulu","坐這吧。等你坐好，我再數第一拍。"],["lanlan","欸，這個位子聽鼓最清楚。過來啊。"],["zarion","那個……靠墊我拍鬆了。你試試？"],["arashiyama","來，往裡坐，門口的風我來擋。"],["area","坐這兒。杯子裡那道彩虹，剛好給你看。"],["chitar","我用球占的位子。球拿走，你來坐！"],["doutou","坐下吧，這段休息不用計時。"],["electric","這裡是第一排喔。最好的位子給你！"],["haosuke","我再數過一次了。這個位子剛好是你的。"],["horse","我可以再往裡挪一點。來吧！"],["igarashi","你坐這吧，抬頭就看得見大家。"],["jareth","我折了隻紙鳥，替你守著這個位子。"],["kage","抽到哪張都是你坐這。這回我認了。"],["kaiden","咱往這頭靠。怎麼樣，夠寬吧？"],["kang","這一頁先空著。你來了，再一起記。"],["kokumei","我把杯耳轉過來了。你坐這邊正好。"],["koushou","我看過了，這裡到茶几最近。給你。"],["kuzure","你坐我旁邊吧。我把圍巾收一收。"],["lie","這裡還有一點暖。坐吧，我慢慢織。"],["luzi","就這裡。陽光落在你身上，顏色剛好。"],["osae","試坐看看。我保證沒動過沙發。"],["owl","坐下之前，先鬆一鬆肩。對，就這樣。"],["proto","這裡聽得見每個人唱歌。你一定要試！"],["roar","我說還少了誰呢。來，這回輪到你休息。"],["rofena","這個位子不必預約，已經留給你了。"],["rub","你坐這裡。我看著門就行。"],["sugar","先坐好。我想聽你說第一口的味道。"],["takawa","這一頁留了記號。等你坐下來一起看。"],["teiner","從這裡能看見新葉子。坐下來瞧瞧。"],["tia","我把拍子放慢一點。來，慢慢坐。"],["ultima","這個角度能看見所有人。你坐最合適。"],["veil","這一格我留著。輪到你了。"],["volt","那個位子……我沒讓別人坐。你去吧。"],["wakima","這裡離點心最近。本大明神特地讓你的！"],["zoma","這張牌翻過來，就是你的位子。"]],afterRows=[["roar","takawa","你連今天的日期都寫了。","怕你下次又說「改天」。","這頁讀多久？","讀到你肯閉上眼睛。"],["arashiyama","igarashi","怎麼還往旁邊挪？","給您多一點地方。","您看，真的抱得下。","像這樣坐著，就很好。"],["jareth","lanlan","風從哪裡來？","你看窗簾，就一點點。","原來你留了兩隻。","這回牠們能一起飛了。"],["kokumei","kulu","這樣，兩杯就分得出來。","嗯。靠你那杯不加糖。","還是燙。","所以我才說，等一下。"],["koushou","tia","這拍先留著。","嗯，現在才進。","我沒看你喔。","妳有在聽就好！"],["chitar","horse","你怎麼坐得這麼穩？","我在數你抖了幾下。","球呢？","放心，這回沒往上丟。"],["doutou","arc","你看，葉子過線了。","我竟然真的沒跑！","牠們先動了嗎？","嗯，比你早了半拍。"],["electric","rofena","這樣聽得清嗎？","剛好。下一首也請妳。","音量就停在這格。","收到，會長大人！"],["kage","electric","最後一張，請。","上面果然寫著「合唱」。","觀眾席上有人笑了。","那就是我輸得值得。"],["haosuke","kaiden","我把小數點描深了。","難怪咱少看一個點。","從這行開始？","對，別又跳到最下面。"],["kang","rub","原來你等的是這一刻。","嗯。安靜一會兒。","還記得那句嗎？","記得。今天就不用寫下來了。"],["kuzure","lie","鬆緊剛好。","下回覺得緊就跟我說。","你摸摸這一針。","找不到接縫了。"],["luzi","kokumei","看，影子又挪了一點。","原來是時間留下的線索。","現在還看得見藍色嗎？","看見了，在窗框下面。"],["osae","area","聽，這下乾淨了吧？","好，我量過再答你。","我數到三再試。","已經好了，快聽！"],["osae","rub","就這樣，別再往右。","嗯。我聽得見了。","這次沒閃。","我記得你不喜歡。"],["owl","roar","第一項，肩膀放鬆。","好像比想的難。","您還在看我？","我在等你靠上椅背。"],["proto","kulu","等一下，就是這裡！","對。換氣也要算進去。","我有跟上吧？","你一開始我就聽見了！"],["sugar","wakima","這次有等到香氣嗎？","有，我還多等了一秒。","那最底下呢？","那層得配最後一口咖啡。"],["teiner","kokumei","看，水都滲進土裡了。","我記下來了，下次換我。","右邊那盆先不澆。","對，明天再摸摸看。"],["ultima","jareth","這一面多出一條線。","現在，還只有一個解嗎？","把兩張圖疊在一起呢？","……把書再往這裡放一點。"],["veil","zoma","我把這格空下來。","好，那就看看誰先走。","換你猜我下一張。","你先把笑收起來。"],["volt","area","那邊也看得到吧？","嗯，我還想量一下角度。","我只按了一下喔。","現在坐好，先看完。"],["wakima","area","這一口誰都不許碰！","那我保管咖啡。","這杯的溫度剛剛好。","甜點的溫度就不勞你了。"]],storyRows=[["roar","takawa","夾在書裡的紙條","book","你把杯墊夾進書了？","我在上面寫了要問你的事。","那我現在有空。","好，我們從第一條看起。","阿洛，你跳過這一頁了。","上面寫「先休息」那頁？","對。我特地寫那麼大的。","好好好，我坐下來。"],["arashiyama","igarashi","門邊的位置","sofa","今天怎麼站那麼遠？","怕您還在忙。","忙著把你的位子騰出來。","那……我就坐這裡了。","這個靠墊您還留著啊。","你以前坐哪兒都抱著它。","我現在個頭可大多了。","嗯，還是抱得下。"],["jareth","lanlan","紙鳥與風","window","替這孩子選個方向吧。","它是紙做的，能飛多遠？","那就從這裡到窗邊。","好，這麼遠我陪它。","你又摺了一隻啊？","上一隻還在你那裡嗎？","在啊。我替它找了個伴。","帶我去看看牠們吧。"],["kokumei","kulu","兩個杯耳","coffee","哥，這兩個杯子差在哪裡？","大的裝得多。","我問的是杯耳的方向。","……那個特地轉給你拿的。","那杯先別碰，燙。","你不是都直接喝嗎？","我又沒叫你也燙一次！","好，那我等你先坐下。"],["koushou","tia","搶進的半拍","record","這次我一定跟得上。","先別急，手放下。","咦？還沒開始？","看，就是這半拍。重來。","高翔，這段由你先起。","真的？那妳怎麼辦？","我跟著你。別回頭找我。","好，這次聽我的！"],["chitar","horse","坐著也能比","sofa","最後一個坐下的去倒水！","我才不跟你在茶几旁邊跑。","那就比誰坐得久？","行。你已經開始抖腳了。","剛剛那球你接得住吧？","當然。故意讓你接的。","那陪我坐著把它收好。","好啦，聽你的。"],["doutou","arc","不看秒錶","window","想試一次不看錶的起跑嗎？","起點在哪？","那片葉子碰到窗框的時候。","我看到了！……還沒碰到。","你剛才有計時嗎？","沒有。你希望我計時？","想知道我能不能忍住不動。","那我先從你的耳朵算起。"],["electric","rofena","客廳開場","record","會長，請給今天的開場打分！","觀眾還沒坐好，扣一分。","那請妳當第一位觀眾！","……這個臨場反應，加回來。","演出申請的音量那格妳沒填。","我把它留給現場決定嘛。","那請現場第一位觀眾決定。","好，妳說多小聲就多小聲。"],["kage","electric","猜牌開場","record","抽到這張就得唱一段。","另外兩張也是這麼寫吧？","哎呀，被看穿了。","那你負責跟我一起唱！","我說開始，你就翻牌。","這麼信任我的手法？","我相信觀眾的眼睛。","行，這次讓他們看清楚。"],["haosuke","kaiden","力氣的單位","book","凱登哥，你說的一點點有多大？","就這麼一點嘛。","上次你把整張桌子抬起來了。","好吧，照你記的數字來。","豪助，替咱看一下這張表。","這行是重量，旁邊是次數。","咱就想說哪裡怪怪的！","我幫你把單位圈起來。"],["kang","rub","一句就夠","window","你站這裡，我就能看見你。","那你還盯著門做什麼？","等你說要往哪裡走。","先看窗外。陪我一會兒。","那頁先別寫。","你改主意了？","嗯。今天的事等明天再記。","好，我把筆收起來。"],["kuzure","lie","圍巾留一指","sofa","這個結……好像又歪了。","你拉得太緊。轉過來一點。","現在呢？","留一根手指的空隙。這樣就好。","紅線有點鬆，我補一針。","我沒有把它弄壞。","我知道。是你天天戴著。","……我坐著等。"],["luzi","kokumei","影子的方向","window","小偵探，找出畫裡的破綻了嗎？","兩張椅子的影子不一樣。","很好！誰動過椅子？","也許……是畫的人等到了下午。","老師，這裡我想用藍色。","說說你的證據。","窗外的天空映進來了。","漂亮。今天換你帶我看。"],["osae","area","哪裡在響","amp","聽見沒？這聲我一轉就能修好。","先把手拿開，讓我量一遍。","你還沒拿出尺我就能修完。","所以我才請你先別動！","很有趣，只有這個角度會響。","那就把它墊高半指。","你怎麼知道是半指？","試過一指，太高。來聽。"],["osae","rub","開關交給誰","amp","這次我連開關都改順手了。","你拆了多少？","想聽實話，還是想先試試？","……你按。我聽。","制，這裡交給你。","不怕我把它改成別的？","你知道我需要什麼。","知道啦。聲音穩，燈別閃。"],["owl","roar","先坐下再說","sofa","你剛才說不累，對吧？","對啊。還有三個人沒坐。","那你先示範怎麼休息。","老師，這也算作業嗎？","老師，您站了好一會兒了。","正在等一位不肯坐下的人。","我去替您叫他？","用不著。你坐我旁邊就行。"],["proto","kulu","主唱的換氣","record","那句結尾你是在哪裡換氣的？","你居然有聽到？","我倒回去聽了七次！","……放來。我指給你看。","別再跟著我喊了，聽鼓！","我有在聽啊。","那你數，這次換我跟你。","真的？好，給我一拍準備。"],["sugar","wakima","最後一口","coffee","這一小塊先別急著吃。","還要等多久？奶油都要化了！","等咖啡的香氣上來。現在。","……好。這一口值得等。","本大明神宣布，這塊沒有缺點！","可你才剛嚐到上面那層呀。","那我只好再仔細查一次。","給你留了第二層，慢慢查。"],["teiner","kokumei","葉背的小點","plant","來看看這一片。先說好，不許摘。","我只是想知道葉背怎麼了。","那幾顆是水珠，輕碰就知道。","真的。那我把水澆在土上。","這兩盆要用一樣多的水嗎？","先用手摸摸。哪盆比較重？","右邊。原來裡面還有水。","沒錯，今天先照顧左邊。"],["ultima","jareth","換個角度","book","這個形狀應該只能有一個解。","若是把它翻過來呢？","……有意思。把那頁圖給我。","來吧，一起核對。","你願意看看我畫的另一面嗎？","若和原本的結論相反呢？","那我們就多知道一件事。","好。翻過去吧。"],["veil","zoma","棋盤的空位","sofa","這一步，你為什麼不走正中間？","左右一樣，未免太無趣。","連下棋都講究畫面啊。","這一局你坐對面看。","你的棋子擋住了我的牌。","那張是刻意放給我看的吧？","看出來還問？","因為你的表情比牌有趣。"],["volt","area","遙控距離","tv","離我的遙控器遠一點。","我只想知道它能隔多遠。","坐到那頭，你就知道了。","這個實驗條件我接受。","可以按一下最上面的鍵嗎？","你自己沒有手？","我想看看你習慣怎麼操作。","……只按一下。看好。"],["wakima","area","消失的甜點","coffee","艾瑞爾！盤子上那一角呢？","取樣了。","你的嘴角也在做實驗嗎？","……我去倒兩杯咖啡。","有沒有測過奶油融化的速度？","有。上次你拿走一塊就沒回來。","那次數據不夠。","這次你泡咖啡，我親自測。"]];
 
-const orbitSpec={"id":"astro.skyrail","name":"戶外對邦舞台","site":"星脈天軌","image":"assets/backgrounds/orbit.jpg","world":[2048,1152],"near":880,"spawn":[[498,956],[808,942],[1250,957],[1542,946],[960,1056],[1118,1048]],"zones":{"前排廣場":[[140,909],[303,904],[525,925],[1523,925],[1751,902],[1908,909],[1891,936],[1648,982],[1598,1001],[455,1001],[390,985],[140,935]],"中央走道":[[857,990],[1197,990],[1190,1128],[863,1128]],"西梯":[[268,750],[315,750],[279,877],[301,921],[181,921],[219,877]],"東梯":[[1731,750],[1784,750],[1825,877],[1875,919],[1740,919],[1767,877]],"左台翼":[[275,728],[372,689],[378,710],[440,713],[450,730],[536,730],[540,710],[668,713],[707,697],[760,700],[760,725],[665,738],[651,758],[318,758],[311,765],[265,764]],"主舞台":[[659,738],[705,681],[755,674],[769,697],[917,703],[930,667],[1146,667],[1160,698],[1293,698],[1376,709],[1376,724],[1254,721],[1240,782],[813,781],[802,726],[781,712],[777,728],[675,733]],"右台翼":[[1305,704],[1648,706],[1678,687],[1776,717],[1785,766],[1726,766],[1710,753],[1377,749],[1364,719],[1305,716]],"琴席":[[686,716],[754,716],[747,790],[698,790]],"前台":[[787,705],[1240,708],[1237,778],[818,779],[801,742]],"主唱席":[[972,768],[1017,768],[1017,805],[980,805]]},"barriers":[[610,697,55,29],[891,689,25,14],[1189,684,37,24],[1252,720,114,66],[1017,783,14,21],[780,750,25,46],[676,754,23,36]],"stairs":[[253,883,292,762],[1792,882,1756,762]],"seats":[["西翼",222,922,220,961],["左一",551,986,551,1026],["左二",720,986,720,1026],["右一",1331,986,1331,1026],["右二",1480,986,1480,1026],["東翼",1824,922,1824,959]],"points":{"bass":{"label":"貝斯","at":[408,718],"hot":[449,634,40,96],"focus":[468,691],"flip":true,"role":"bass","perform":[388,736],"pick":[414,741]},"guitar":{"label":"吉他","at":[554,748],"hot":[490,635,43,94],"focus":[511,687],"role":"guitar","perform":[511,751],"pick":[559,739]},"drums":{"label":"鼓組","at":[714,686],"lane":[[699,663],[638,639],[580,648]],"hot":[514,556,140,108],"focus":[572,599],"role":"drums"},"keys":{"label":"鍵盤","at":[720,786],"hot":[667,721,118,86],"focus":[716,749],"role":"keys"},"vocal":{"label":"主唱","at":[1007,795],"hot":[985,689,72,123],"focus":[1024,738],"role":"vocal"},"dj":{"label":"DJ 台","at":[1584,707],"lane":[[1611,678],[1582,636],[1483,662]],"hot":[1396,576,171,98],"focus":[1480,623],"role":"dj"},"dance":{"label":"共舞","at":[875,751],"alts":[[1158,752],[941,677],[1110,677]],"hot":[814,694,144,85],"focus":[886,720],"role":"dance"},"host":{"label":"主持","at":[1308,712],"lane":[[1307,753],[1300,781]],"hot":[1244,711,121,93],"focus":[1305,753],"role":"host"},"clap":{"label":"打拍子","at":[960,949],"alts":[[1093,949],[673,951],[1377,950],[481,970],[1594,960]],"hot":[929,923,187,70],"focus":[1023,965]},"cheer":{"label":"應援","at":[817,953],"alts":[[1229,949],[1096,957],[631,955],[1464,959],[1583,956]],"hot":[693,925,158,68],"focus":[781,956]},"watch":{"label":"觀賞","at":[1128,955],"alts":[[653,961],[1385,953],[772,950],[887,956],[515,950]],"hot":[1154,924,174,72],"focus":[1208,965]},"sit":{"label":"入座","at":[551,986],"hot":[480,1010,331,53],"focus":[640,1023]}},"landings":{"up":[[944,701],[1081,692],[895,739],[1141,741],[1451,721],[356,730]],"down":[[696,951],[1053,978],[1444,952],[851,956],[1233,953],[456,960]]},"duos":[[[925,736],[1117,736]],[[910,971],[1102,971]],[[520,947],[712,947]],[[1280,943],[1472,943]],[[922,1088],[1114,1088]]],"staging":[[410,954],[613,948],[760,965],[940,1066],[1098,1060],[1290,968],[1485,946],[1648,939],[345,733],[926,685],[1076,696],[1430,720]],"sequence":{"id":"answer.the.beat","title":"接住這一拍","cast":{"kulu":"vocal","arc":"bass","roar":"drums","kage":"dj"},"extra":{"koushou":"guitar","takawa":"keys","proto":"host","kuzure":"host","electric":"dance","osae":"dance"},"categories":3,"rounds":2,"lines":[[0,"kage","克爾，你的第一拍在哪？","dj"],[2.4,"kulu","台下。把燈讓給他們。","vocal"],[4.9,"roar","阿風，看我手上的鼓棒。","drums"],[7.1,"arc","嗯！最後一下，我接。","bass"],[9.3,"kage","好啊，這次我跟你們走。","dj"],[11.6,"kulu","遠處的朋友，換你們了！","all"],[14.1,"arc","聽見了。謝謝你們在這裡。","bass"],[16.6,"roar","阿風，我也聽見了。","drums"]],"duration":19.4},"fixedNpc":null},orbitArt={"roles":["keys","dj","drums","vocal","dance","host","cheer","bass","guitar","reach"],"columns":8,"frame":[96,76],"foot":[48,70],"passes":["body","arms"],"layout":"two rows per role. Foreground instrument mask between the two passes. Use veil_L for left."},orbitLines=[["kulu","vocal","我會把麥克風往台下遞。你敢接嗎？"],["arc","bass","洛爾的鼓棒一落，我的手就知道該往哪裡走了。"],["lanlan","cheer","上回這首我在台下。今天換我幫他們把場子炒熱！"],["zarion","watch","在這兒也能聽見他的聲音。你要站我旁邊嗎？"],["arashiyama","sit","這裡看得見所有人。年輕人的步子，真快啊。"],["area","host","左邊跟右邊，哪邊會先回應呢？"],["chitar","dance","我用球場的腳步試一下，你幫我看有沒有踩準。"],["doutou","dance","台口到燈下，給我四步就夠了。"],["electric","dance","跟伊伊揮手！等光掃過去，就輪到你轉一圈囉。"],["haosuke","watch","我想記下每盞燈換色的時間。啊，又漏了一個！"],["horse","drums","先穩穩敲四下。第四下才是出發的信號。"],["igarashi","watch","站這裡剛好，能看清楚兩邊的手勢。"],["jareth","sit","留個位子給我吧，這回我就安分當個觀眾。"],["kage","dj","聽好，我一收手，全場都得等我下一拍。"],["kaiden","clap","這麼小力怎麼行？兩隻手都得用上。"],["kang","keys","這些鍵按下去的輕重不一樣。陪我試兩下？"],["kokumei","watch","哥在握麥克風前會先吸一口氣。你看到了嗎？"],["koushou","guitar","先看我的手！這次連最後一排也得看見我跟小吉。"],["kuzure","host","轉播席有椅子吧？坐著講，我就不結巴了。"],["lie","sit","衣角勾到長椅了。坐著別動，我幫你解開。"],["luzi","watch","夕陽把塔照成兩種顏色。讓我多看一眼。"],["osae","dance","跟著我的肩膀走，別光看腳下。"],["owl","keys","左右手各走一條路，落點卻得在一起。"],["proto","host","最後一排也揮起來！我可是看得到你們喔！"],["roar","drums","阿風看得見我。只要一個眼神，他就會跟上。"],["rofena","host","等大家都坐好，我就把下一組請上台。"],["rub","watch","先看完再下結論。我倒要看看他們怎麼接。"],["sugar","sit","後面也能看見嗎？我把這邊的位置留給你。"],["takawa","keys","音色排好了。高翔要是又跑太快，我會拉回來。"],["teiner","clap","慢一點，讓後排也跟得上。"],["tia","cheer","他顧著唱，哪有空看這邊。還是替他喊一聲吧。"],["ultima","dj","左右兩邊的回音差一點點。讓我調一下。"],["veil","sit","這排離音箱遠一些，仔細聽，反而更清楚。"],["volt","watch","我站後面就好。別讓披風擋了你的視線。"],["wakima","clap","手借我看一下。對，這樣合起來剛好。"],["zoma","vocal","等燈光停在我這裡，我再開口。"]],orbitFiles={"arashiyama":"assets/orbit/arashiyama.png","arc":"assets/orbit/arc.png","area":"assets/orbit/area.png","chitar":"assets/orbit/chitar.png","doutou":"assets/orbit/doutou.png","electric":"assets/orbit/electric.png","haosuke":"assets/orbit/haosuke.png","horse":"assets/orbit/horse.png","igarashi":"assets/orbit/igarashi.png","jareth":"assets/orbit/jareth.png","kage":"assets/orbit/kage.png","kaiden":"assets/orbit/kaiden.png","kang":"assets/orbit/kang.png","kokumei":"assets/orbit/kokumei.png","koushou":"assets/orbit/koushou.png","kulu":"assets/orbit/kulu.png","kuzure":"assets/orbit/kuzure.png","lanlan":"assets/orbit/lanlan.png","lie":"assets/orbit/lie.png","luzi":"assets/orbit/luzi.png","osae":"assets/orbit/osae.png","owl":"assets/orbit/owl.png","proto":"assets/orbit/proto.png","roar":"assets/orbit/roar.png","rofena":"assets/orbit/rofena.png","rub":"assets/orbit/rub.png","sugar":"assets/orbit/sugar.png","takawa":"assets/orbit/takawa.png","teiner":"assets/orbit/teiner.png","tia":"assets/orbit/tia.png","ultima":"assets/orbit/ultima.png","veil":"assets/orbit/veil.png","volt":"assets/orbit/volt.png","wakima":"assets/orbit/wakima.png","zarion":"assets/orbit/zarion.png","zoma":"assets/orbit/zoma.png","veil_L":"assets/orbit/veil_L.png"};
+const tracks18=[{"id":1,"title":"灼嵐火","src":"assets/music/bgm1.mp3","band":"wild","instrumental":false,"creditLine":8779},{"id":2,"title":"滄月心","src":"assets/music/bgm2.mp3","band":"wild","instrumental":false,"creditLine":8867},{"id":3,"title":"嚎影","src":"assets/music/bgm3.mp3","band":"rival","instrumental":false,"creditLine":8940},{"id":11,"title":"鏡璃相","src":"assets/music/bgm11.mp3","band":"wild","instrumental":false,"creditLine":8685},{"id":17,"title":"獨狼行","src":"assets/music/bgm17.mp3","band":"wild","instrumental":false,"creditLine":8601},{"id":19,"title":"熾雷契","src":"assets/music/bgm19.mp3","band":"wild","instrumental":false,"creditLine":8591},{"id":4,"title":"The Iron Ascent","src":"assets/music/bgm4.mp3","band":"wild","instrumental":true,"creditLine":9021},{"id":5,"title":"Piston Heart Anatomy","src":"assets/music/bgm5.mp3","band":"wild","instrumental":true,"creditLine":9031},{"id":6,"title":"Sundering Titan","src":"assets/music/bgm6.mp3","band":"rival","instrumental":true,"creditLine":9041},{"id":7,"title":"Opposition","src":"assets/music/bgm7.mp3","band":"wild","instrumental":true,"creditLine":9051},{"id":8,"title":"Opal Flex","src":"assets/music/bgm8.mp3","band":"rival","instrumental":true,"creditLine":9061},{"id":9,"title":"Awakening the Mastiff","src":"assets/music/bgm9.mp3","band":"wild","instrumental":true,"creditLine":9071},{"id":10,"title":"Beneth the Breach","src":"assets/music/bgm10.mp3","band":"rival","instrumental":true,"creditLine":9081},{"id":12,"title":"Pecans","src":"assets/music/bgm12.mp3","band":"wild","instrumental":true,"creditLine":9091},{"id":13,"title":"Path to Existence","src":"assets/music/bgm13.mp3","band":"rival","instrumental":true,"creditLine":9101},{"id":14,"title":"Endless Voyage","src":"assets/music/bgm14.mp3","band":"wild","instrumental":true,"creditLine":9111},{"id":15,"title":"Bakhturia","src":"assets/music/bgm15.mp3","band":"rival","instrumental":true,"creditLine":9121},{"id":16,"title":"Primal Therapy","src":"assets/music/bgm16.mp3","band":"rival","instrumental":true,"creditLine":9131},{"id":18,"title":"Star Tide","src":"assets/music/bgm18.mp3","band":"rival","instrumental":true,"creditLine":9141}],fanMeta={"ids":["arashiyama","arc","area","chitar","doutou","electric","haosuke","horse","igarashi","jareth","kage","kaiden","kang","kokumei","koushou","kulu","kuzure","lanlan","lie","luzi","osae","owl","proto","roar","rofena","rub","sugar","takawa","teiner","tia","ultima","veil","volt","wakima","zarion","zoma","veil_L"],"w":84,"h":76,"walk":0,"seat":8,"clap":14,"cheer":20,"foot":[42,70]},fanSource="assets/front-row.png";
+
+const orbitSpec={"id":"astro.skyrail","name":"戶外對邦舞台","site":"星脈天軌","image":"assets/backgrounds/orbit.jpg","world":[2048,1152],"near":880,"spawn":[[498,956],[808,942],[1250,957],[1542,946],[960,1056],[1118,1048]],"zones":{"前排廣場":[[140,909],[303,904],[525,925],[1523,925],[1751,902],[1908,909],[1891,936],[1648,982],[1598,1001],[455,1001],[390,985],[140,935]],"中央走道":[[857,990],[1197,990],[1190,1128],[863,1128]],"西梯":[[268,750],[315,750],[279,877],[301,921],[181,921],[219,877]],"東梯":[[1731,750],[1784,750],[1825,877],[1875,919],[1740,919],[1767,877]],"左台翼":[[275,728],[372,689],[378,710],[440,713],[450,730],[536,730],[540,710],[668,713],[707,697],[760,700],[760,725],[665,738],[651,758],[318,758],[311,765],[265,764]],"主舞台":[[659,738],[705,681],[755,674],[769,697],[917,703],[930,667],[1146,667],[1160,698],[1293,698],[1376,709],[1376,724],[1254,721],[1240,782],[813,781],[802,726],[781,712],[777,728],[675,733]],"右台翼":[[1305,704],[1648,706],[1678,687],[1776,717],[1785,766],[1726,766],[1710,753],[1377,749],[1364,719],[1305,716]],"琴席":[[686,716],[754,716],[747,790],[698,790]],"前台":[[787,705],[1240,708],[1237,778],[818,779],[801,742]],"主唱席":[[972,768],[1017,768],[1017,805],[980,805]]},"barriers":[[610,697,55,29],[891,689,25,14],[1189,684,37,24],[1252,720,114,66],[1017,783,14,21],[780,750,25,46],[676,754,23,36]],"stairs":[[253,883,292,762],[1792,882,1756,762]],"seats":[["西翼",222,922,220,961],["左一",551,986,551,1026],["左二",720,986,720,1026],["右一",1331,986,1331,1026],["右二",1480,986,1480,1026],["東翼",1824,922,1824,959]],"points":{"bass":{"label":"貝斯","at":[408,718],"hot":[449,634,40,96],"focus":[468,691],"flip":true,"role":"bass","perform":[388,736],"pick":[414,741]},"guitar":{"label":"吉他","at":[554,748],"hot":[490,635,43,94],"focus":[511,687],"role":"guitar","perform":[511,751],"pick":[559,739]},"drums":{"label":"鼓組","at":[714,686],"lane":[[699,663],[638,639],[580,648]],"hot":[514,556,140,108],"focus":[572,599],"role":"drums"},"keys":{"label":"鍵盤","at":[720,786],"hot":[667,721,118,86],"focus":[716,749],"role":"keys"},"vocal":{"label":"主唱","at":[1007,795],"hot":[985,689,72,123],"focus":[1024,738],"role":"vocal"},"dj":{"label":"DJ 台","at":[1584,707],"lane":[[1611,678],[1582,636],[1483,662]],"hot":[1396,576,171,98],"focus":[1480,623],"role":"dj"},"dance":{"label":"共舞","at":[875,751],"alts":[[1158,752],[941,677],[1110,677]],"hot":[814,694,144,85],"focus":[886,720],"role":"dance"},"host":{"label":"主持","at":[1308,712],"lane":[[1307,753],[1300,781]],"hot":[1244,711,121,93],"focus":[1305,753],"role":"host"},"clap":{"label":"打拍子","at":[960,949],"alts":[[1093,949],[673,951],[1377,950],[481,970],[1594,960]],"hot":[929,923,187,70],"focus":[1023,965]},"cheer":{"label":"應援","at":[817,953],"alts":[[1229,949],[1096,957],[631,955],[1464,959],[1583,956]],"hot":[693,925,158,68],"focus":[781,956]},"watch":{"label":"觀賞","at":[1128,955],"alts":[[653,961],[1385,953],[772,950],[887,956],[515,950]],"hot":[1154,924,174,72],"focus":[1208,965]},"sit":{"label":"入座","at":[551,986],"hot":[480,1010,331,53],"focus":[640,1023]}},"landings":{"up":[[944,701],[1081,692],[895,739],[1141,741],[1451,721],[356,730]],"down":[[696,951],[1053,978],[1444,952],[851,956],[1233,953],[456,960]]},"duos":[[[925,736],[1117,736]],[[910,971],[1102,971]],[[520,947],[712,947]],[[1280,943],[1472,943]],[[922,1088],[1114,1088]]],"staging":[[410,954],[613,948],[760,965],[940,1066],[1098,1060],[1290,968],[1485,946],[1648,939],[345,733],[926,685],[1076,696],[1430,720]],"fixedNpc":null,"lineups":{"wild":{"name":"荒野焰嵐","title":"拍子交給你","roles":{"kulu":"vocal","arc":"bass","lanlan":"drums","roar":"drums","koushou":"guitar","zarion":"keys","takawa":"keys"},"need":3,"preset":["kulu","arc","lanlan","zarion","koushou","roar"]},"rival":{"name":"豹飲豹食","title":"換我們上場","roles":{"kage":"dj","osae":"dance","rub":"watch","kuzure":"host","electric":"dance"},"need":1,"preset":["kage","osae","rub","kuzure","electric",""]}},"encore":{"rounds":2,"seconds":30,"fade":3},"fans":{"mobile":6,"desktop":8,"positions":[[107,1092],[1943,1092],[300,1118],[1748,1118],[529,1148],[1523,1148],[721,1140],[1314,1140]],"low":4}},orbitArt={"roles":["keys","dj","drums","vocal","dance","host","cheer","bass","guitar","reach"],"columns":8,"frame":[96,76],"foot":[48,70],"passes":["body","arms"],"layout":"two rows per role. Foreground instrument mask between the two passes. Use veil_L for left."},orbitLines=[["kulu","vocal","我會把麥克風往台下遞。你敢接嗎？"],["arc","bass","洛爾的鼓棒一落，我的手就知道該往哪裡走了。"],["lanlan","drums","我先敲四下。聽準第四下，咱們一起進！"],["zarion","keys","我把伴奏放輕一點，這樣就聽得清楚他的聲音了。"],["arashiyama","sit","這裡看得見所有人。年輕人的步子，真快啊。"],["area","host","左邊跟右邊，哪邊會先回應呢？"],["chitar","dance","我用球場的腳步試一下，你幫我看有沒有踩準。"],["doutou","dance","台口到燈下，給我四步就夠了。"],["electric","dance","跟伊伊揮手！等光掃過去，就輪到你轉一圈囉。"],["haosuke","watch","我想記下每盞燈換色的時間。啊，又漏了一個！"],["horse","drums","先穩穩敲四下。第四下才是出發的信號。"],["igarashi","watch","站這裡剛好，能看清楚兩邊的手勢。"],["jareth","sit","留個位子給我吧，這回我就安分當個觀眾。"],["kage","dj","聽好，我一收手，全場都得等我下一拍。"],["kaiden","clap","這麼小力怎麼行？兩隻手都得用上。"],["kang","keys","這些鍵按下去的輕重不一樣。陪我試兩下？"],["kokumei","watch","哥在握麥克風前會先吸一口氣。你看到了嗎？"],["koushou","guitar","先看我的手！這次連最後一排也得看見我跟小吉。"],["kuzure","host","轉播席有椅子吧？坐著講，我就不結巴了。"],["lie","sit","衣角勾到長椅了。坐著別動，我幫你解開。"],["luzi","watch","夕陽把塔照成兩種顏色。讓我多看一眼。"],["osae","dance","跟著我的肩膀走，別光看腳下。"],["owl","keys","左右手各走一條路，落點卻得在一起。"],["proto","host","最後一排也揮起來！我可是看得到你們喔！"],["roar","drums","阿風看得見我。只要一個眼神，他就會跟上。"],["rofena","host","等大家都坐好，我就把下一組請上台。"],["rub","watch","先看完再下結論。我倒要看看他們怎麼接。"],["sugar","sit","後面也能看見嗎？我把這邊的位置留給你。"],["takawa","keys","音色排好了。高翔要是又跑太快，我會拉回來。"],["teiner","clap","慢一點，讓後排也跟得上。"],["tia","cheer","他顧著唱，哪有空看這邊。還是替他喊一聲吧。"],["ultima","dj","左右兩邊的回音差一點點。讓我調一下。"],["veil","sit","這排離音箱遠一些，仔細聽，反而更清楚。"],["volt","watch","我站後面就好。別讓披風擋了你的視線。"],["wakima","clap","手借我看一下。對，這樣合起來剛好。"],["zoma","vocal","等燈光停在我這裡，我再開口。"]],orbitFiles={"arashiyama":"assets/orbit/arashiyama.png","arc":"assets/orbit/arc.png","area":"assets/orbit/area.png","chitar":"assets/orbit/chitar.png","doutou":"assets/orbit/doutou.png","electric":"assets/orbit/electric.png","haosuke":"assets/orbit/haosuke.png","horse":"assets/orbit/horse.png","igarashi":"assets/orbit/igarashi.png","jareth":"assets/orbit/jareth.png","kage":"assets/orbit/kage.png","kaiden":"assets/orbit/kaiden.png","kang":"assets/orbit/kang.png","kokumei":"assets/orbit/kokumei.png","koushou":"assets/orbit/koushou.png","kulu":"assets/orbit/kulu.png","kuzure":"assets/orbit/kuzure.png","lanlan":"assets/orbit/lanlan.png","lie":"assets/orbit/lie.png","luzi":"assets/orbit/luzi.png","osae":"assets/orbit/osae.png","owl":"assets/orbit/owl.png","proto":"assets/orbit/proto.png","roar":"assets/orbit/roar.png","rofena":"assets/orbit/rofena.png","rub":"assets/orbit/rub.png","sugar":"assets/orbit/sugar.png","takawa":"assets/orbit/takawa.png","teiner":"assets/orbit/teiner.png","tia":"assets/orbit/tia.png","ultima":"assets/orbit/ultima.png","veil":"assets/orbit/veil.png","volt":"assets/orbit/volt.png","wakima":"assets/orbit/wakima.png","zarion":"assets/orbit/zarion.png","zoma":"assets/orbit/zoma.png","veil_L":"assets/orbit/veil_L.png"};
 
 // engine.js
 let onDeck=false;const seq=actions.pairSequences,dialogue={"note":"試播用台詞，不列入正史。專屬對話鍵為主動者 id + / + 對象 id，值為四句台詞陣列，依序由雙方輪流說。","pairs":{},"topics":[["你有聽到嗎？","嗯？窗外那個聲音？","對，雨停了。","那待會兒出去走走吧。"],["想喝點什麼？","還有熱茶嗎？","有，剛泡好。","太好了，幫我留一杯。"],["那張唱片聽完了嗎？","剛播完第一面。","我喜歡背面的第一首。","那一起聽吧。"],["沙發縫裡有東西。","是我的撥片嗎？","這片藍色的？","對！我找了一整天。"],["餅乾剩最後一塊。","一人一半？","好，你挑大塊的。","那碎屑也歸我囉。"]],"short":[["嗨！","哈囉！"],[],["嗯？","好耶！","哼！","唉……","咦？！"],["辛苦啦。","謝啦。"],["抱一下。","嗯。"],["準備好了嗎？","隨時奉陪！"],["哼。","好啦，等你想聊。"],["再試一次，我陪你。","好，一起來！"]]},clips={"idle":{"start":0,"count":6},"walk":{"start":6,"count":8},"listen":{"start":14,"count":6},"pat":{"start":20,"count":6},"patted":{"start":26,"count":6},"hug":{"start":32,"count":6},"hugBack":{"start":38,"count":6},"brace":{"start":44,"count":6},"cold":{"start":50,"count":6},"cheer":{"start":56,"count":6},"wave_calm":{"start":62,"count":6},"wave_joy":{"start":68,"count":6},"wave_anger":{"start":74,"count":6},"wave_sad":{"start":80,"count":6},"wave_surprise":{"start":86,"count":6},"talk_calm":{"start":92,"count":6},"talk_joy":{"start":98,"count":6},"talk_anger":{"start":104,"count":6},"talk_sad":{"start":110,"count":6},"talk_surprise":{"start":116,"count":6},"react_calm":{"start":122,"count":6},"react_joy":{"start":128,"count":6},"react_anger":{"start":134,"count":6},"react_sad":{"start":140,"count":6},"react_surprise":{"start":146,"count":6}};const veilLeft=new Image();veilLeft.src='assets/poses/veil_L.png';
@@ -306,6 +339,7 @@ function plan(a,x,y,manual=false){if(manual)directInput();
 }
 function stand(a){a.path=[];a.moving=false;a.next=time+(a.manual?7:1.4+Math.random()*3.1);a.idle=time;a.manual=false;a.face=0}
 function step(a,dt){
+ if(asides.shock(a)){a.flip=a.x>pair.a.x;return}
  if(!a.p||a.idx<0||a.social)return;if(a.job){updateJob(a,dt);return}
  let vx=Number(keys.has('ArrowRight'))-Number(keys.has('ArrowLeft')),vy=Number(keys.has('ArrowDown'))-Number(keys.has('ArrowUp')),direct=a.i==sel&&(vx||vy)
  let t=a.path[0]
@@ -332,7 +366,7 @@ function step(a,dt){
  if(Math.abs(dx)>2)a.flip=dx<0
  a.face=Math.abs(dy)*1.52>Math.abs(dx)?(dy<0?1:0):(dx<0?3:2)
 }
-function tick(dt){if(onDeck){if(!paused&&ready)tour.tick(dt);return}if(paused||!ready||hearthTick(dt))return;time+=dt;tickWorld(dt);for(let a of actors)step(a,dt);runHome(dt);if(!jobs().length&&!pendingPair)socialize()}
+function tick(dt){if(onDeck){if(!paused&&ready)tour.tick(dt);return}if(paused||!ready||hearthTick(dt))return;time+=dt;tickWorld(dt);asides.tick();for(let a of actors)step(a,dt);runHome(dt);if(!jobs().length&&!pendingPair)socialize()}
 function loop(ms){let gap=ms-last,dt=Math.min(.05,gap/1000);last=ms;if(!room.hidden&&!paused&&ready){let started=performance.now();tick(slow?dt/2:dt);draw();profile(gap,performance.now()-started)}requestAnimationFrame(loop)}
 function selectActor(i){sel=i;controls();actors.forEach(a=>a.s.style.borderColor=a.i==i?'#ffbf62':'');let a=actors[i];control.textContent=a?.p?(a.p.name+(a.idx<0?' · 空位':' · 已選取')):'空位'}
 function assign(i,id){if(onDeck&&!settingUp)tour.remove(actors[i]);if(pair)cancelPair();let a=actors[i];if(!a)return;a.waitTask=null;a.speech=null;a.shock=null;if(!settingUp)pendingPair=null
@@ -400,6 +434,8 @@ const label=a=>'①②③④⑤⑥'[a.i]+' '+(a.p?.name||'空位')
 let auto=true,pair=null,when=1.3,done=0,failed=0,previous='',lockUntil=0
 
 
+
+
 // social.js
 function controls(){
  let was=partner.value
@@ -416,8 +452,9 @@ function cancelPair(msg=''){
  caption.textContent=msg||"選兩位角色，試試拍肩或抱抱。";pair=null;when=time+2+Math.random()*2
  report.textContent=msg||(free?'自由走動中':'原地待機中')
 }
-function begin(a,b,act,feel,manual,retry=false,test=labOpen||!isDefaultRoom(),chain=false){
- if(onDeck)return tour.socials(a,b,act,feel,manual);
+function begin(a,b,act,feel,manual,retry=false,test=labOpen||!isDefaultRoom(),chain=false,aside=null){
+ if(opposed(a,b)){act=neutralPair(a,b,act);feel=0}
+ if(onDeck)return tour.socials(a,b,act,feel,manual,aside);
  if(!a||!b||a===b||a.idx<0||b.idx<0)return false
  if(pair)cancelPair()
  let l=a.x<=b.x?a:b,r=l===a?b:a
@@ -449,7 +486,7 @@ function begin(a,b,act,feel,manual,retry=false,test=labOpen||!isDefaultRoom(),ch
  let points=[u,v,l,r,...R,...L]
  if(points.some(t=>distance(t,z)<550||z.path.some(p=>distance(t,p)<550)))stand(z)
  }
-  pair={test,chain,a,b,act,feel,manual,phase:0,start:time,deadline:time+11,u,v,l,r}
+  pair={test,chain,aside,a,b,act,feel,manual,phase:0,start:time,deadline:time+11,u,v,l,r}
   caption.textContent='正在靠近　·　'+talkNames[act];report.textContent=a.p.name+' 正走向 '+b.p.name+'　·　'+talkNames[act]
   return true
  }
@@ -470,7 +507,7 @@ function begin(a,b,act,feel,manual,retry=false,test=labOpen||!isDefaultRoom(),ch
      }
     }
    }
-   pair={test,chain,a,b,l,r,act,feel,manual,phase:-1,waiting,start:time}
+   pair={test,chain,aside,a,b,l,r,act,feel,manual,phase:-1,waiting,start:time}
    report.textContent='正在讓出交談空間…';return true
   }
  }
@@ -492,19 +529,19 @@ function socialize(){
   }
   return
  }
- const {a,b,act,feel,start,phase,l,r,test,chain}=pair
+ const {a,b,act,feel,start,phase,l,r,test,chain,aside}=pair
  if(phase===-1){
   if(time-start<4.8&&pair.waiting.some(q=>q.path.length))return
   let other=pair.waiting;cancelPair()
   for(let q of other)q.next=time+6
-  if(!begin(a,b,act,feel,true,true,test,chain))failed++
+  if(!begin(a,b,act,feel,true,true,test,chain,aside))failed++
   return
  }
  if(!phase){
   if(time-start>5.8&&!pair.replanned){
    let was=pair.manual
    cancelPair()
-   if(begin(a,b,act,feel,was,true,test,chain)||!was&&begin(a,b,act,feel,true,true,test,chain)){pair.replanned=true;pair.manual=was;return}
+   if(begin(a,b,act,feel,was,true,test,chain,aside)||!was&&begin(a,b,act,feel,true,true,test,chain,aside)){pair.replanned=true;pair.manual=was;return}
    failed++;return
   }
   if(time>pair.deadline){failed++;cancelPair('這次沒能會合，已恢復行動。');return}
@@ -519,11 +556,12 @@ function socialize(){
   if(actors.some(q=>q.p&&q!==a&&q!==b&&Math.abs(q.y-a.y)<83&&q.x>l.x-152&&q.x<r.x+152)){
  if(!pair.retryCheck){pair.retryCheck=time;return}
  if(time-pair.retryCheck<.5)return
- let holdManual=pair.manual;cancelPair();if(!begin(a,b,act,feel,holdManual,true,test,chain)&&!begin(a,b,act,feel,true,true,test,chain))failed++;if(pair)pair.manual=holdManual;return
+ let holdManual=pair.manual;cancelPair();if(!begin(a,b,act,feel,holdManual,true,test,chain,aside)&&!begin(a,b,act,feel,true,true,test,chain,aside))failed++;if(pair)pair.manual=holdManual;return
  }
  pair.phase=1;pair.start=time;l.flip=false;r.flip=true;l.face=r.face=0
   report.textContent=a.p.name+' 和 '+b.p.name+'　·　'+talkNames[act]+'　/　'+feelNames[feel]
  }
+ if(aside)return asides.show(pair)
  let d=time-pair.start,[role,other,period,steps]=seq[act]
  let count=act===1?4:act<3?2:1,turn=Math.floor(d/period)
  if(turn>=count){let p=pair;done++;cancelPair();finishStory(p);return}
@@ -538,7 +576,7 @@ function socialize(){
  if(act>2&&(t<.13||t>.88)||act<3&&t>.96)text=''
  for(let p of [a,b]){
   let isLead=act<3?speaker===p:p===a, m=p===a?feel:(feel===2?4:feel===3?3:act===0?1:feel)
-  let pose=isLead?role:other,fr=j
+  let pose=isLead?role:other,fr=j;if(opposed(a,b))m=0
   if(pose==='listen'){fr=Math.floor(t*6);if(act==6&&t>.35){pose='react';m=4}}
   if(act==3&&p===b)fr=j==4?3:0
   if(act==7&&p===b&&t>.43){pose='react';m=1;fr=3}
@@ -568,7 +606,8 @@ nextset.onclick=()=>{
 slowbtn.onclick=()=>{slow=!slow;slowbtn.textContent=slow?'速度　½×':'速度　1×';slowbtn.classList.toggle('active',slow)}
 zoom.onclick=()=>{zoomed=!zoomed;zoom.classList.toggle('active',zoomed);zoom.textContent=zoomed?'看全景':'近看';draw()}
 function showFrame(a,h){
- const s=momentPose(a)||a.social||surprised(a)||speechPose(a),p=a.p,f=frame(a),v=p.id==='veil'&&a.flip
+ if(asides.paint(a,h))return
+ const s=momentPose(a)||a.social||asides.shock(a)||surprised(a)||speechPose(a),p=a.p,f=frame(a),v=p.id==='veil'&&a.flip
  if(a.idx<4&&!s){
   if(a.face==0&&a.flip)ctx.scale(-1,1)
   ctx.drawImage(motion,88*f,72*(a.idx*4+a.face),88,72,-Math.round(44*h/64),-Math.round(69*h/64),Math.round(88*h/64),Math.round(72*h/64))
@@ -587,7 +626,7 @@ function decorate(ui){
  let leadAct=focusActor?.job?focusActor:jobs()[0]
  let focus=leadAct?actors.filter(q=>q.job&&sameGroup(q,leadAct)):pair?.phase===1?[pair.a,pair.b]:[actors[sel],actors[+partner.value]].filter(a=>a?.p)
  if(zoomed)viewport=manualCam||fitView(focus)
- stageFoot()
+ stageFoot();asides.startled()
  for(let a of actors)if(a.social?.msg)signal(a)
  let msg=conversation()
  if(msg)signal(msg.actor,{msg:msg.text,m:msg.actor.job?.lead?0:1,dx:0,dy:0})
@@ -605,6 +644,8 @@ function signal(p,adHoc){
  ctx.beginPath();ctx.moveTo(x-13,y+26);ctx.lineTo(x,y+47);ctx.lineTo(x+10,y+26);ctx.fill()
  ctx.fillStyle='#2b2128';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,u,y+1);ctx.restore()
 }
+
+
 
 
 
@@ -747,6 +788,7 @@ function planSeat(a,j,c){
  startPath(a,j,seats[c].at)
 }
 function addJob(a,k,opt={}){
+ if(opt.lead&&(opposed(a,opt.lead)||actors.some(q=>q.job?.group===opt.lead.job?.group&&q.job&&opposed(a,q))))return false
  let lead=opt.lead,j={test:labOpen||!isDefaultRoom(),child:!!lead,k,group:lead?lead.job.group:++partyCount,lead,manual:!!opt.manual,phase:'go',t0:time,title:objName(k),sec:opt.sec||spots[k]?.sec||8,faceLeft:!!spots[k]?.flip,choice:opt.choice??'auto',effect:effects[k],target:loc(a.x,a.y),order:time}
  if(lead){j.choice='solo';j.reply=true}
  let chair=seatedKeys.includes(k)||k==='watch'?findSeat(k,a,opt.prefer):undefined
@@ -784,7 +826,7 @@ function inviteFor(a){
  if(k==='lamp'&&j.choice!='auto'){kind='friend';opt.at=[1214,910];opt.flip=false}
  if(!kind)return
  let t=opt.at||seats[opt.prefer]?.at||[1040,880]
- let people=actors.filter(o=>o!==a&&o.p&&!o.job&&!o.join&&!o.manual&&(['auto','group'].includes(j.choice)||+j.choice===o.i))
+ let people=actors.filter(o=>o!==a&&!opposed(a,o)&&o.p&&!o.job&&!o.join&&!o.manual&&(['auto','group'].includes(j.choice)||+j.choice===o.i))
  let b=nearest(loc(...t),people)
  if(k==='plant'&&b){
  let side=nodes.filter(p=>p.x>=1220&&p.x<=1448&&Math.abs(p.y-a.y)<90&&freeSpot(b,p.x,p.y,171)&&!reserved(b,[p.x,p.y])&&!inDoorway(b,p))
@@ -945,7 +987,7 @@ function updateJob(a,dt){
  if(k==='plant'&&d>2&&d<5)roomState.lastWater=time
  if(!j.switched&&['tv','record','amp','lamp'].includes(k)&&d>.81){
  j.switched=true;roomState[k]=!roomState[k];stats.switches++;switchResponse(k,a)
- if(k==='record')roomState.recordStart=time
+ if(k==='record'){roomState.recordStart=time;deck.recordButton(roomState.record)}
  if(k==='lamp')roomState.nightStart=time
  }
  if(!j.returning&&!j.reply&&!j.lead&&d>actions.followSeconds)inviteFor(a)
@@ -1231,37 +1273,6 @@ function icon(name){
 // front.js
 let uiClock=-1,uiToken='',pairTabOpen=false,inviteToken='',soundOn=false,snd=null,audioGain=null
 const musicSource={},buttons={},faceCache={}
-function audioTick(){
- if(!snd)return
- let audible=!onDeck&&soundOn&&!paused&&!moment&&!room.hidden&&!document.hidden,pl=held('guitar')||held('bass'),playing=pl&&time-pl.job.t0>=1&&pl.job.end-time>1
- for(let k of ['record','guitar']){
- let rec=k==='record',need=audible&&(rec?roomState.record:playing)
- let q=musicSource[k];if(!q||!q.buffer)continue
- if(!need){if(q.node){q.node.stop();q.node=null}continue}
- if(!q.node){
- let node=snd.createBufferSource();node.buffer=q.buffer;node.loop=true
- node.connect(q.vol);node.start(0,Math.max(0,(rec?time-roomState.recordStart:time-pl.job.t0-1))%q.buffer.duration);q.node=node}
- let speed=slow?.5:1
- if(q.rate!==speed||q.node.playbackRate.value!==speed){q.rate=speed;q.node.playbackRate.value=speed}
- let vol=(rec?(playing?.2:.72):.84)*(roomState.amp?1:.58)
- if(q.level!==vol){q.level=vol;q.vol.gain.setTargetAtTime(vol,snd.currentTime,.07)}
- }}
-async function voiceToggle(){
- try{
- if(!snd){
- let AudioCtx=window.AudioContext||window.webkitAudioContext;snd=new AudioCtx()
- let task=snd.resume()
- for(let k of Object.keys(musicFiles)){
- let vol=snd.createGain();vol.connect(snd.destination);let response=await fetch(musicFiles[k]);if(!response.ok)throw new Error("Audio unavailable");let buf=new Uint8Array(await response.arrayBuffer())
- musicSource[k]={vol,buffer:await snd.decodeAudioData(buf.buffer)}}
- await task}
- soundOn=!soundOn
- if(soundOn)await snd.resume()
- soundButton.classList.toggle('active',soundOn);soundButton.setAttribute('aria-pressed',soundOn)
- soundButton.textContent=soundOn?'聲音　開':'聲音　關';audioTick()
- if(soundOn&&!roomState.record&&!held('guitar')&&!held('bass'))say('已開啟聲音，試試彈吉他或放唱片。',2)
- }catch(e){say('瀏覽器未能啟用聲音，可以繼續看動作。');soundOn=false}
-}
 function conversation(){
  if(spoken())return spoken()
  let group=jobs().filter(a=>!a.job.lead&&a.job.phase==='use')
@@ -1429,7 +1440,7 @@ let settingUp=false,capacity=4
 function roomEvent(line){journal.unshift([Math.round(time*10)/10,line]);journal.length=Math.min(28,journal.length)}
 function setRoster(n,ids=scene.roster,full=true){
  settingUp=true;keys.clear();hold=null;cancelPair();restoreRoom()
- capacity=clamp(+n,4,6);actors.length=0;actors.push(...rosterSlots.slice(0,capacity))
+ capacity=clamp(+n,onDeck?5:4,6);actors.length=0;actors.push(...rosterSlots.slice(0,capacity))
  slots.style.setProperty('--members',capacity);slot.replaceChildren();sel=0
  for(let a of rosterSlots){
   a.holder.hidden=a.i>=capacity
@@ -1461,7 +1472,7 @@ function registry(){
   target:[b.job.target.x,b.job.target.y],carrying:!!b.job.carry,phase:b.job.phase}))
 }
 function freeListener(a,must=null){
- return actors.filter(b=>b!==a&&b.p&&!b.job&&!b.join&&!b.manual&&!b.social&&(!must||b===must))
+ return actors.filter(b=>b!==a&&!opposed(a,b)&&b.p&&!b.job&&!b.join&&!b.manual&&!b.social&&(!must||b===must))
 }
 function offerSeatInBand(a,b,kind){
  const j=a.job,rec=j.k==='record'
@@ -1635,10 +1646,128 @@ const cameos={
 }
 
 
+// radio.js
+// One HTML media stream shared by the two rooms. Do not decode the whole catalogue.
+const deck=(()=>{
+ const $=s=>document.getElementById(s),audio=document.createElement('audio'),items=tracks18
+ let home=0,pos=0,current='',item=null,automatic=true,blocked=false,starting=false,serial=0,last=0,lot={},lastVol=-1,level=.58
+ const label=(el,v)=>{if(el.textContent!==v)el.textContent=v}
+ function drawLot(band,forced=0){
+  const allowed=items.filter(t=>t.band===band)
+  if(!allowed.length)throw Error('曲目缺少所屬樂團')
+  if(labOpen&&allowed.some(t=>t.id===forced))return forced
+  let q=lot[band]||[]
+  if(!q.length){
+   q=lot[band]=allowed.map(t=>t.id)
+   for(let i=q.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[q[i],q[j]]=[q[j],q[i]]}
+   if(q.at(-1)===last)q.unshift(q.pop())
+  }
+  return last=q.pop()
+ }
+ function unlock(){
+  if(!snd)try{let A=window.AudioContext||window.webkitAudioContext;snd=new A()
+   audioGain=snd.createGain();audioGain.gain.value=0;snd.createMediaElementSource(audio).connect(audioGain);audioGain.connect(snd.destination)
+  }catch{audioGain=null}
+  if(snd&&snd.state!=='running')snd.resume().catch(()=>{})
+  automatic=false;blocked=false
+ }
+ function load(t,code,offset){
+  if(current.startsWith('home')&&audio.currentTime>0)pos=audio.currentTime
+  serial++;starting=false;audio.pause()
+  item=t;current=code;lastVol=-1;blocked=false
+  if(!t)return
+  audio.src=t.src;audio.preload='auto';audio.loop=false
+  if(offset>0)try{audio.currentTime=offset}catch{}
+ }
+ function toggle(v=!soundOn){unlock();soundOn=v;sync()}
+ function choose(idx){
+  home=(idx+items.length)%items.length;pos=0;current='';$('song18').value=String(home)
+  unlock();soundOn=true;sync()
+ }
+ function sync(){
+  if(!$('mix18'))return
+  let concert=onDeck?tour.nowPlaying():null,at=concert?items.find(t=>t.id===concert.track):null
+  let code=onDeck?concert?'live'+concert.serial:'':'home'+home
+  let t=onDeck?at:items[home]
+  let desired=soundOn&&!paused&&!room.hidden&&!document.hidden&&!moment&&!!t
+  if(current!==code&&(desired||current))load(desired?t:null,desired?code:'',onDeck?(concert?.elapsed||0):pos)
+  let gain=onDeck?(concert?Math.max(0,Math.min(1,concert.remaining/orbitSpec.encore.fade,concert.elapsed/.85)):0):roomState.amp?.97:.69
+  gain*=level
+  if(Math.abs(lastVol-gain)>.001){
+   if(audioGain)audioGain.gain.setTargetAtTime(gain,snd.currentTime,.045)
+   else audio.volume=gain
+   lastVol=gain
+  }
+  if(desired){
+   let speed=onDeck&&slow?.5:1
+   if(audio.playbackRate!==speed)audio.playbackRate=speed
+   if(audio.paused&&!starting&&!blocked){
+    let token=serial;starting=true
+    audio.play().then(()=>{if(token===serial)starting=false},()=>{if(token===serial){starting=false;blocked=true}})
+   }
+  }else if(!audio.paused||starting){audio.pause();starting=false;serial++}
+  let enabled=soundOn&&!blocked
+  soundButton.classList.toggle('active',enabled)
+  soundButton.setAttribute('aria-pressed',String(enabled))
+  label(soundButton,blocked?'啟用聲音':enabled?'聲音　開':'聲音　關')
+  let btn=$('play18');btn.setAttribute('aria-pressed',String(enabled));btn.title=enabled?'靜音':'播放音樂'
+  label(btn,enabled?'Ⅱ':'▶')
+  for(let id of ['song18','next18','prev18'])$(id).hidden=onDeck
+  const owner=at?.band==='wild'?'荒野焰嵐':'豹飲豹食'
+  const header=owner+(concert?.practice?' · DJ 試玩':at?.instrumental?' · 純音樂':'')
+  $('set18').hidden=!onDeck;label($('set18'),at?header+'\n'+at.title:'等待演出')
+  $('set18').title=at?header+' · '+at.title:''
+  let n=concert?Math.max(0,Math.ceil(concert.remaining)):Math.floor(audio.currentTime||0)
+  let clock=String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')
+  label($('elapsed18'),blocked?'點播放':concert?(n<=3?'淡出 ': '')+clock:onDeck?'隨機':clock)
+  if(!onDeck&&$('song18').selectedIndex!==home)$('song18').selectedIndex=home
+  $('mix18').classList.toggle('sounding',!!(desired&&!audio.paused))
+ }
+ function init(){
+  document.querySelector('.transport').insertAdjacentHTML('afterend','<div id="mix18"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><button id="prev18" aria-label="上一首">‹</button><button id="play18" aria-label="音樂播放與靜音">▶</button><button id="next18" aria-label="下一首">›</button><select id="song18" aria-label="客廳曲目"></select><strong id="set18" hidden></strong><span id="elapsed18"></span><input id="volume18" type="range" min="0" max="100" value="58" aria-label="音樂音量"></div>')
+  for(let [i,t] of items.entries())$('song18').add(new Option(t.title+'　·　'+(t.band==='wild'?'荒野焰嵐':'豹飲豹食'),i))
+  $('prev18').onclick=()=>choose(home-1);$('next18').onclick=()=>choose(home+1)
+  $('song18').onchange=()=>choose(+$('song18').value)
+  $('volume18').oninput=e=>{level=Number(e.target.value)/100;sync()}
+  soundButton.onclick=$('play18').onclick=()=>toggle(!soundOn||blocked)
+  audio.onended=()=>{if(!onDeck&&current.startsWith('home'))choose(home+1)}
+  audio.onerror=()=>{if(current&&audio.error){blocked=true;starting=false}}
+  let tap=e=>{if(!automatic||!e.isTrusted||e.target.closest('#mix18,#soundButton'))return;unlock();soundOn=true;sync()}
+  for(let k of ['click','keydown','pointerup'])document.addEventListener(k,tap)
+  document.addEventListener('visibilitychange',sync);sync()
+ }
+ function recordButton(on){if(on){if(!soundOn)toggle(true);else choose(home+1)}else toggle(false)}
+ return {init,sync,drawLot,choose,toggle,recordButton,inspect:()=>({title:item?.title,code:current,home,blocked,playing:!audio.paused,t:audio.currentTime,duration:audio.duration,ready:audio.readyState,level:lastVol,context:snd?.state,actual:audioGain?.gain?.value??audio.volume,queue:lot[item?.band]?.length||0,band:item?.band,instrumental:item?.instrumental})}
+})()
+function audioTick(){deck.sync()}
+function voiceToggle(){deck.toggle()}
+
+
+
+// rivals.js
+// Only neutral exchanges when the teams face one another.
+const teamOf=id=>orbitSpec.lineups.wild.roles[id]?'wild':orbitSpec.lineups.rival.roles[id]?'rival':''
+function opposed(a,b){
+ const u=teamOf(a?.p?.id),v=teamOf(b?.p?.id)
+ return !!(u&&v&&u!==v)
+}
+function neutralPair(a,b,act){
+ if(!opposed(a,b))return act
+ return [1,5,6].includes(act)?act:1
+}
+function rivalWords(a,b,act){
+ const first=teamOf(a.p.id)==='rival'
+ if(act===5)return first?['就按排定的順序。','台上見。']:['輪到你們了。','看好時間。']
+ if(act===6)return ['我去另一邊。','知道了。']
+ if(first)return onDeck?['你們的器材撤了嗎？','左邊還有一條線。','我等你收好。','好了。換場。']:['這台音箱還在用嗎？','剩下最後一段。','那我晚點再來。','用完我會關掉。']
+ return onDeck?['你們從哪一側下台？','東側。','那我們走西側。','各走各的。']:['遙控器在哪裡？','桌上。','這支是電視的。','音箱那支在旁邊。']
+}
+
+
 // people.js
 let chatKey='',lastSubject=null,chatOwner=null
 const voiceFor=a=>voices[a.p?.id]
-function directed(a,b,g){
+function directed(a,b,g){if(opposed(a,b))return rivalWords(a,b,g);
  const k=a.p.id+'/'+b.p.id
  if(g===1){
   if(k==='kulu/lanlan'&&actors.filter(o=>o.p).length===2)return ['……我今天有點累。','想說說嗎？','還沒想好怎麼說。','那就先坐著。我陪你。']
@@ -1648,7 +1777,7 @@ function directed(a,b,g){
  if(g===5&&['arc/kulu','kulu/arc'].includes(k))return k==='arc/kulu'?['這回換我領跑！','別真在這兒跑！']:['盯住我的肩。','你又想騙我起步！']
  if(g===7&&k==='kulu/zarion')return ['這回有踩到拍子。','真的嗎？我記住了！']
 }
-function chooseSocial(a,b){
+function chooseSocial(a,b){if(opposed(a,b))return Math.random()<.68?1:Math.random()<.63?5:6;
  let k=a.p.id+'/'+b.p.id,r=Math.random()
  if(['kulu/arc','arc/kulu'].includes(k)&&r<.43)return 5
  if(k==='kulu/zarion'&&r<.23)return 7
@@ -1716,6 +1845,7 @@ function chatSync(a){
  if(chatKey!==key){chatKey=key;talkingTo(a)}
 }
 function pairGesture(p,act,pose,j,m,turn,t,isSpeaker,a,b){
+ if(opposed(a,b))return [pose,j,0]
  if(act===1&&isSpeaker&&directional[a.p.id+'/'+b.p.id]){
   let id=p.p.id
   if(id==='arc'&&b.p.id==='kulu'&&turn===0)return ['brace',j,1]
@@ -1725,6 +1855,7 @@ function pairGesture(p,act,pose,j,m,turn,t,isSpeaker,a,b){
  }
  return [pose,j,m]
 }
+
 
 
 // touch.js
@@ -1938,6 +2069,8 @@ function affinity(a,k){
  return (a.favorite===k?125:0)+(bio?.options.some(t=>t[2]===k)?93:0)+(cameos[a.p.id]?.[2]===k?46:0)
 }
 function traitFrame(a){
+ if(asides.shock(a))return -1
+ if(pair?.aside&&a.social||pair&&a.social&&opposed(pair.a,pair.b))return -1
  if(!a.p||!biographies[a.p.id]||a.job||a.moving||a.path.length||a.shock?.end>time||moment)return -1
  let duration=traitSpec.normalSeconds,t=-1
  if(a.social&&pair?.phase===1&&pair.act===1&&stories[pair.a.p.id+'/'+pair.b.p.id]){
@@ -1996,7 +2129,7 @@ function playDuo(){
  if(begin(actors[0],actors[1],1,1,true))pair.chain=true
  if(player.getBoundingClientRect().top<0)player.scrollIntoView({block:'start'})
 }
-function finishStory(p){if(onDeck)return tour.afterPair(p);
+function finishStory(p){if(opposed(p.a,p.b))return;if(onDeck)return tour.afterPair(p);
  rememberPair(p)
  let info=stories[p.a.p.id+'/'+p.b.p.id]
  if(p.act!==1||!info||!spots[info.key]||!isDefaultRoom())return
@@ -2015,6 +2148,8 @@ function setupCharacters(){
  duoList.onchange=()=>{reversed=false;duoInfo()};duoSwap.onclick=()=>{reversed=!reversed;duoInfo()}
  duoPlay.onclick=playDuo
 }
+
+
 
 
 // hearth.js
@@ -2106,7 +2241,7 @@ function makeBeats(castHere,keys){
  return all
 }
 function startMoment(preview){
- const group=actors.filter(a=>a.p)
+ const allHere=actors.filter(a=>a.p),group=allHere.filter(a=>!allHere.slice(0,allHere.indexOf(a)).some(q=>opposed(q,a)))
  if(moment||!group.length||!isDefaultRoom()||preview&&!labOpen){if(preview)sandboxCount.textContent='還原客廳並選至少一位夥伴，再試一次。';return}
  moment={preview,lab:labOpen,beats:makeBeats(group,shelf().keys),index:0,elapsed:0,paused,previous:document.activeElement}
  keys.clear();hold=grab=null
@@ -2193,6 +2328,177 @@ function setupHearth(){
  const toggle=devToggle.onclick
  devToggle.onclick=()=>{for(let a of jobs())a.job.test=true;if(pair)pair.test=true;if(pendingPair)pendingPair[6]=true;restGap=settledFor=0;toggle();reportMemory()}
 }
+
+
+// asides.js
+// Playable drafts only. No relationship scores, unlocks or persistent writes.
+const asides=(()=>{
+ const sprite=new Image(), $=id=>document.getElementById(id)
+ sprite.src='assets/friends.png'
+ const scripts=[
+  {id:'breath',label:'輕輕一下',a:'lanlan',b:'zarion',row:0,gap:45,rate:[.17,.20,.095],
+   lines:['吐氣時，肚子也要出力嗎？','嗯……你輕輕戳一下就知道了。','喔，真的有收緊耶。','嗯……還是有點害羞。']},
+  {id:'training',label:'練習的成果',a:'horse',b:'haosuke',row:2,gap:48,rate:[.20,.16,.08],
+   lines:['那組動作，你還有在練嗎？','有啊！來，戳一下試試。','真的欸，穩多了。','嘿嘿，我有認真鍛鍊喔！']},
+  {id:'count',label:'無聲的起拍',a:'arc',b:'kulu',rate:[.085,.16,.14],
+   lines:['這次你別出聲，我看看。','只看肩膀，跟得上嗎？','……就是這拍！','嗯。下次換你帶。'],
+   stage:['燈暗了，我要怎麼抓第一拍？','看我，肩膀一沉就進。','這樣？','對。剛剛好。']},
+  {id:'split',label:'今天就此解散',a:'roar',b:'arc',rate:[.34,.36,.29],
+   lines:['荒野焰嵐今天就此解散！','阿洛，拜託……不要解散樂團！','阿風，是「今天」。明天照常練。','……下次說收工就好了啦。']}
+ ]
+ const fresh=()=>({due:time+18,next:0,cool:{},checks:0,count:0,played:[]})
+ let player,trial,backup
+ const state=()=>labOpen?trial:player
+ function readyFor(s){
+  let id=x=>actors.find(c=>c.p?.id===x),a=id(s.a),b=id(s.b)
+  if(s.id==='split'&&a&&!b)b=actors.filter(c=>c.p&&c!==a&&!opposed(a,c)).sort((p,q)=>Number(!teamOf(p.p.id))-Number(!teamOf(q.p.id))||distance(a,p)-distance(a,q))[0]
+  if(!a||!b||opposed(a,b)||[a,b].some(c=>c.join||c.manual||c.job||c.act||c.social||c.speech?.end>time||c.shock?.end>time||c.waitTask||traitFrame(c)>=0))return
+  if(s.id!=='split'&&(onDeck&&(a.y<885||b.y<885)||distance(a,b)>(onDeck?780:720)))return
+  return [a,b]
+ }
+ function start(s,a,b,preview){
+  if(!s||!a?.p||!b?.p||a.p.id!==s.a||b.p.id!==s.b&&s.id!=='split'||opposed(a,b))return false
+  if(s.id==='split'&&b.p.id!=='arc'){
+   let reply={kulu:'……你再說一次？',lanlan:'欸？！那明天的練團呢？',zarion:'怎麼這麼突然……',koushou:'等等，我還沒彈完耶！',takawa:'……你是說今天的練習吧？',jareth:'什麼？！我都還沒加入……'}[b.p.id]||'等等，怎麼突然要解散？！'
+   s={...s,b:b.p.id,lines:[s.lines[0],reply,'我是說今天練完了。明天繼續。','呼……嚇了我一跳。']}
+  }
+  let ok=begin(a,b,1,0,preview,false,labOpen,false,s)
+  if(ok){
+   if(!preview){let bank=state();bank.next=time+120;bank.cool[s.id]=time+240}
+   report.textContent=caption.textContent=a.p.name+' × '+b.p.name+'　·　'+s.label
+  }
+  return ok
+ }
+ function tick(){
+  let bank=state()
+  if(!bank||!auto||!free||moment||pair||pendingPair||!onDeck&&(!isDefaultRoom()||quietDue())||room.hidden||
+   time<bank.due||time<bank.next||hold||grab||keys.size||detail.open||time<lockUntil||time<noticeUntil||jobs().length||
+   actors.some(a=>a.p&&(a.act||a.queued||a.waitTask||a.speech?.end>time||a.manual)))return
+  // Only sample a quiet gap. Never take a reservation away from an actor.
+  let eligible=[]
+  for(let s of scripts){
+   if(bank.cool[s.id]>time)continue
+   let duo=readyFor(s)
+   if(duo)eligible.push([s,...duo])
+  }
+  if(!eligible.length){bank.due=time+1.4;return}
+  let [s,a,b]=eligible[Math.floor(Math.random()*eligible.length)]
+  bank.checks++;bank.due=time+22+Math.random()*13
+  let chance=s.rate[['day','dusk','night'].indexOf(period())]*(onDeck?.75:1)
+  if(Math.random()<chance)start(s,a,b,false)
+ }
+ function show(p){
+  const {a,b,l,r,aside:s}=p,d=time-p.start
+  if(p.test!==labOpen){cancelPair();return}
+  const quote=s.id==='split',arc=b.p.id==='arc'
+  if(d>=(quote?10.5:8.65)){
+   let bank=state();bank.count++;bank.played.push([s.id,onDeck?'stage':'home',Math.round(time)])
+   if(bank.played.length>16)bank.played.shift()
+   cancelPair();roomEvent(s.label+' · '+a.p.name+' × '+b.p.name)
+   for(let c of [a,b])c.next=time+1.6
+   nextHome=time+2;when=time+3
+   return
+  }
+  const lines=onDeck&&s.stage?s.stage:s.lines
+  const turn=quote?(d<2.34?0:d<4.95?1:d<5.25?-1:d<7.91?2:3):d<1.86?0:d<4.05?1:d<4.98?-1:d<6.64?2:3
+  const speaker=turn<0?null:turn%2?b:a
+  const t=turn<0?0:d-(quote?[0,2.34,5.25,7.91]:[0,1.86,4.98,6.64])[turn],spoken=speaker&&t<(quote?[2.28,2.55,2.6,2.49]:[1.74,2.04,1.54,1.88])[turn]?lines[turn]:''
+  const f=Math.min(5,Math.floor(3*t)), midY=(a.y+b.y)/2
+  let approach=clamp(Math.min((d-3.45)/.58,(5.75-d)/.53),0,1)
+  approach=approach*approach*(3-2*approach)
+  let weight=s.gap?approach:0
+  let gap=(s.gap||0)*heightAt(midY)/64
+  let armIndex=d<3.98?0:d<4.55?Math.min(6,1+Math.floor((d-3.98)/.095)):d<4.76?6:d<5.23?Math.max(1,5-Math.floor((d-4.76)/.094)):0
+  for(let c of [a,b]){
+   let mine=c===speaker,lead=c===a
+   let z={pose:mine?'talk_calm':'listen',act:1,m:0,j:f,active:mine,top:lead,dx:weight*(r.x-l.x-gap)*(lead?(c===l?1:-1):0),dy:weight*(midY-c.y),msg:mine?spoken:''}
+   if(quote){
+    if(!lead&&d>1.08&&d<5.4){
+     z.pose='react_surprise';z.m=4;z.j=[1,2,3,4,3,2][Math.floor((d-1.08)*5)%6]
+     const jolt=d-1.08
+     z.dy=-Math.round((arc?24:10)*Math.max(0,Math.sin(Math.PI*Math.min(jolt/.42,1))))
+     if(arc){z.dx=Math.round(3*Math.sin(jolt*18));if(d>2.36){z.pose='talk_sad';z.m=3;z.j=Math.floor(d*6)%5}}
+    }else if(lead&&turn===2){z.pose='talk_calm';z.m=0}
+    else if(!lead&&turn===3){z.pose='talk_calm';z.m=0}
+   }else if(s.gap){
+    if(lead&&armIndex){z.cell=armIndex;z.row=s.row}
+    else if(lead&&weight>0&&weight<1){z.pose='walk';z.j=d<4?1+Math.floor(weight*4):7-Math.floor((1-weight)*4)}
+    else if(!lead&&d>=1.85){
+     z.row=s.row+1
+     z.cell=d<3.3?(f%2?1:0):d<4.28?2:d<4.85?4:d<5.4?6:d<6.6?8:d<8.3?(f%2?7:9):0
+     z.m=d>4.28?1:0
+    }else if(lead&&turn===2){z.pose='talk_joy';z.m=1}
+   }else{
+    if(d>2.85&&d<4.9){z.pose=lead&&d<3.88?'listen':'brace';z.j=Math.min(5,Math.max(0,Math.floor(5*(d-(lead?3.88:2.85)))))}
+    if(turn===2&&lead){z.pose='react_joy';z.m=1}
+    if(turn===3&&!lead){z.pose='listen';z.j=Math.min(5,Math.floor(t*4))}
+   }
+   c.social=z
+  }
+  let label=a.p.name+' × '+b.p.name+'　·　'+s.label
+  report.textContent=label;caption.textContent=spoken?speaker.p.name+'　「'+spoken+'」':label
+ }
+ function shock(a){
+  if(pair?.aside?.id!=='split'||pair.phase!==1||!a?.p||a===pair.a||a===pair.b||a.job||a.act)return null
+  let t=time-pair.start-1.15-(a.i%3)*.11
+  if(t<0||t>2.52)return null
+  return {pose:'react_surprise',j:[0,1,2,3,4,3,2,1][Math.min(7,Math.floor(t*4))],m:4}
+ }
+ function startled(){
+  if(pair?.aside?.id!=='split'||pair.phase!==1)return
+  let t=time-pair.start
+  ctx.save()
+  for(let q of actors){
+   if(!q.p||q===pair.a)continue
+   let arc=q.p.id==='arc',other=q!==pair.b
+   if(other?!shock(q):t<1.08||t>3.85)continue
+   let u=Math.round(q.x+(q.x<pair.a.x?-1:1)*q.h*.31)
+   let v=Math.round(q.y+(q.social?.dy||0)-q.h*.96-5*Math.sin(t*7))
+   // Keep the mark beside the ear, clear of the speaker's balloon.
+   for(let i=0;i<(arc?2:1);i++){
+    let x=u+i*17,y=v+i*6
+    ctx.fillStyle='#291630';ctx.fillRect(x-3,y-3,15,30);ctx.fillRect(x-3,y+26,15,14)
+    ctx.fillStyle=arc?'#ffb665':'#ffe998';ctx.fillRect(x,y,9,15);ctx.fillRect(x+2,y+15,5,8);ctx.fillRect(x,y+29,9,8)
+    ctx.fillStyle='#fffce2';ctx.fillRect(x,y,3,7)
+   }
+  }
+  ctx.restore()
+ }
+ function paint(a,h){
+  let z=a.social
+  if(z?.cell==null||!sprite.naturalWidth)return false
+  if(a.flip)ctx.scale(-1,1)
+  let n=k=>Math.round(k*h/64)
+  ctx.drawImage(sprite,96*z.cell,76*z.row,96,76,-n(48),-n(70),n(96),n(76))
+  return true
+ }
+ function restore(){
+  if(!backup)return
+  let q=backup;backup=null
+  if(q.out===onDeck){
+   setRoster(q.ids.length,q.ids,false);setAuto(q.auto);if(!q.free)setMode(false);pause(q.pause)
+  }
+ }
+ function preview(){
+  if(!labOpen||moment)return
+  if(onDeck&&(tour.inspect().events.some(e=>e[0]==='special')||tour.inspect().eligible)){say('安可結束後再試，或先重置排練。');return}
+  if(!backup)backup={out:onDeck,ids:actors.map(a=>a.p?.id||''),auto,free,pause:paused}
+  let s=scripts[+$('asidePick').value],ids=[s.a,s.b]
+  if($('asideFlip').checked)ids.reverse()
+  setRoster(capacity,ids.concat(actors.map(q=>q.p?.id).filter(id=>id&&!ids.includes(id))),false)
+  setAuto(false);setMode(false);pause(false)
+  if(!start(s,actors.find(a=>a.p?.id===s.a),actors.find(a=>a.p?.id===s.b),true))say('這裡沒有足夠空間。')
+  if(innerWidth<890)stage.scrollIntoView({block:'center'})
+ }
+ function init(){
+  player=fresh();trial=fresh()
+  scripts.forEach((s,i)=>$('asidePick').add(new Option(nameOf(s.a)+' × '+nameOf(s.b)+' · '+s.label,i)))
+  $('asidePlay').onclick=preview
+  $('asideClear').onclick=()=>{if(labOpen){restore();trial=fresh();say('小事試演已重置。')}}
+ }
+ return {sprite,init,tick,show,shock,startled,paint,restore,inspect:()=>structuredClone(state()),cases:scripts}
+})()
+
 
 
 // orbit-nav.js
@@ -2318,24 +2624,24 @@ if(typeof module!=='undefined'&&module.exports)module.exports=makeWalkGraph
 
 
 // orbit-main.js
-// V17 • 星脈天軌. This closure is continued in orbit-draw and orbit-ui.
+// V19 • 星脈天軌. This closure is continued in orbit-draw and orbit-ui.
 const tour=(()=>{
- const S=orbitSpec,P=S.points,E=S.sequence,g=makeWalkGraph(S),byId=id=>document.getElementById(id)
+ const S=orbitSpec,P=S.points,E=S.encore,g=makeWalkGraph(S),byId=id=>document.getElementById(id)
  const pt=([x,y])=>({x,y}),inside=(b,x,y)=>x>=b[0]&&x<=b[0]+b[2]&&y>=b[1]&&y<=b[1]+b[3]
  const castNow=()=>actors.filter(a=>a.p),ids=()=>actors.map(a=>a.p?.id||'')
  const pref=Object.fromEntries(orbitLines.map(([id,key,line])=>[id,{key,line}]))
  const surface=new Image(),pics={},palette=['#93e6ff','#ffc183','#9af1e3','#eaa4ff']
  surface.src=S.image
  function load(a){if(!a.p)return;for(let id of a.p.id==='veil'?['veil','veil_L']:[a.p.id])if(!pics[id]){let im=pics[id]=new Image;im.src=orbitFiles[id]}}
- const key='wildvoice.astro.17',empty=()=>({rounds:0,kinds:[],stage:[],done:false,played:[],home:false})
+ const key='wildvoice.astro.19',freshRun=()=>({rounds:0,parts:[],done:false}),empty=()=>({wild:freshRun(),rival:freshRun(),played:[],home:false})
  let trial=empty(),record=empty(),bands=[],hover='',picked=-1,grace=0,autonomy=0,lap=0,idleFor=0
  let pending=null,currentLine=null,manualKey=0,loopCount=0
- const progress=()=>labOpen?trial:record, storyCast=Object.keys(E.cast)
- try{let val=JSON.parse(localStorage.getItem(key));if(val&&Array.isArray(val.kinds))record={...empty(),...val}}catch{}
+ const progress=()=>labOpen?trial:record, plans=S.lineups
+ try{let val=JSON.parse(localStorage.getItem(key));if(val?.wild&&val?.rival&&Array.isArray(val.played))record={...empty(),...val}}catch{}
  function save(test){if(!test)try{localStorage.setItem(key,JSON.stringify(record))}catch{}}
  function musicMemory(j){if(j.test||labOpen||onDeck||!['record','guitar','bass'].includes(j.k))return;record.home=true;save(false)}
  function flashback(a){return !labOpen&&record.played.includes(a.p.id)}
- function eligibleStage(){let m=progress();return !m.done&&m.rounds>=E.rounds&&m.kinds.length>=E.categories&&storyCast.every(id=>ids().includes(id)&&m.stage.includes(id))}
+
  function height(y){return Math.round(149+12*clamp((y-635)/136,0,1)+32*clamp((y-797)/265,0,1))}
  const fixed=k=>['guitar','bass','vocal','drums','keys','dj','host'].includes(k),hand=k=>k==='bass'||k==='guitar'
  function initActor(a){
@@ -2343,12 +2649,13 @@ const tour=(()=>{
   load(a)
  }
  function spawn(){
-  bands=[];pending=null;hover='';currentLine=null;idleFor=0;grace=time+3.4;autonomy=grace;lap=0
+  clearCrowd();bands=[];pending=null;hover='';currentLine=null;idleFor=0;grace=time+3.4;autonomy=grace;lap=0;nextConcert=time+10+Math.random()*8
   for(let a of actors){[a.x,a.y]=S.spawn[a.i];initActor(a)}
   journal.length=0;roomEvent(S.site+' · '+capacity+' 人');chatKey='';say('點台階上下台，或點樂器、座位。空白地面可以走動。',4)
  }
  function status(a){
   if(!a?.p)return '空位'
+  if(a.act?.phase==='play'&&a.act.effect&&a.act.effect.mode!=='normal')return titleAt(a,a.act.k)+' · '+animName[a.act.effect.mode]
   if(a.social)return talkNames[pair?.act||0]
   let t=a.act;if(!t)return a.speech?.end>time?'交談':a.y<810?'在台上':'在台下'
   let tag=P[t.k]?.label||({up:'上台',down:'下台',walk:'移動',pair:'會合',pass:'讓路'}[t.k]||'')
@@ -2385,12 +2692,28 @@ const tour=(()=>{
   t.tryAt=time+.61
   if(planWalk(a,t))return
   let elapsed=time-t.born
-  if(elapsed>1.1){
-   let blockers=castNow().filter(b=>b!==a&&avail(b)&&g.margin(b,t.target)<1.001)
-   if(!blockers.length&&elapsed>2.4&&!actors.some(b=>b.trip))blockers=castNow().filter(b=>b!==a&&avail(b)&&b.y<924)
-   for(let b of blockers.slice(0,1)){
-    let pad=S.staging.map(pt).filter(q=>notTaken(q,b)&&g.dist(b,q)>115).sort((v,w)=>g.dist(b,v)-g.dist(b,w))
-    let v=pad.find(q=>g.route(b,q,castNow().filter(c=>c!==b)));if(v)schedule(b,{k:'pass',target:v})
+  if(elapsed>1.1&&!castNow().some(b=>b.trip)){
+   // Rehearsal swaps can form a cycle (e.g. keys → drums → audience → keys).
+   // Temporarily move one waiting actor aside. Their desk stays reserved.
+   let cast=castNow(),rest=cast.filter(b=>b!==a)
+   let possible=rest.filter(b=>avail(b)||b.act?.phase==='wait'&&!b.act.cancel)
+    .sort((b,c)=>g.margin(b,t.target)-g.margin(c,t.target))
+   for(let b of possible){
+    let others=rest.filter(q=>q!==b)
+    if(g.margin(b,t.target)>=1&&!g.route(a,t.target,others))continue
+    let pads=S.staging.map(pt).filter(q=>notTaken(q,b)&&g.dist(b,q)>99&&cast.every(c=>g.margin(q,c)>1.08))
+     .sort((v,w)=>g.dist(b,v)-g.dist(b,w))
+    let moved=false
+    for(let pad of pads){
+     let path=g.route(b,pad,cast.filter(q=>q!==b))
+     if(!path||!g.route(a,t.target,others.concat(pad)))continue
+     if(b.act){
+      let bt=b.act;bt.yielding=true;bt.phase='move';bt.since=time
+      b.trip=g.trajectory(b,path,time,clamp(b.speed*2.25,226,307),0)
+     }else schedule(b,{k:'pass',target:pad})
+     moved=true;break
+    }
+    if(moved)break
    }
   }
   if(elapsed>16){say('通道暫時被擋住了，稍後再試。');roomEvent('暫停 · '+title(a)+' 動線阻塞');stop(a)}
@@ -2404,6 +2727,9 @@ const tour=(()=>{
   a.x=q.x;a.y=q.y
   if(time+.00001<a.trip.at(-1).t)return
   a.trip=null;a.moving=false;a.idle=time;a.face=0;a.flip=a.x>1024
+  if(t.yielding&&!t.cancel){
+   t.yielding=false;t.phase='wait';t.tryAt=time+.78;t.since=time;return
+  }
   if(!t.band||t.cancel)return finish(a)
   t.phase='in';t.since=time;t.seconds=hand(t.k)?1.43:P[t.k]?.lane?1.12:t.k==='sit'?.72:.28
   if(hand(t.k))a.flip=t.k==='guitar'
@@ -2475,123 +2801,79 @@ const tour=(()=>{
  function add(b,a,k,index=-1){
   if(!avail(a)||!P[k])return false
   if(fixed(k)&&actors.some(q=>q.act?.k===k))return false
-  let v=positions(k,index).find(v=>actors.every(q=>q===a||!q.act||g.margin(q.act.target,v)>=1))
+  let info=effect(a,k,b.song)
+  if(info.mode==='sad'&&!b.ensemble&&!live()?.ensemble)info={mode:'normal',line:null}
+  let spots=info.mode==='triangle'?[pt([972,780])]:info.mode==='shy'?[pt([1158,752]),pt([1110,677])]:positions(k,index)
+  let v=spots.find(v=>actors.every(q=>q===a||!q.act||g.margin(q.act.target,v)>=1))
   if(!v)return false
-  b.members.push(a);schedule(a,{k,target:v,band:b});return true
+  b.members.push(a);schedule(a,{k,target:v,band:b,effect:info});return true
  }
  function followers(b,list,main){
   for(let a of list){
-   let wish=pref[a.p.id].key,extra=E.cast[a.p.id]||E.extra[a.p.id]||wish
+   if(b.members.some(q=>opposed(a,q)))continue
+   let wish=pref[a.p.id].key,extra=plans.wild.roles[a.p.id]||plans.rival.roles[a.p.id]||wish
    let options=main==='sit'?['sit','watch']:main==='dance'?['dance','cheer','clap']:[extra,wish,'cheer','clap','watch','dance','sit']
    options.some(k=>add(b,a,k))
   }
  }
  function dispatch(a,k,who='solo',manual=true,index=-1){
   if(!a?.p||!P[k])return false
-  if(manual){pause(false);grace=time+4;pending=null}
+  if(manual){
+   if(pair?.aside)cancelPair()
+   for(let b of bands)if(b.aside)stopBand(b)
+   pause(false);grace=time+4;pending=null
+  }
+  if(actors[Number(who)]&&opposed(a,actors[Number(who)])){if(manual)say('兩人分屬對台，改試交談或較勁吧。');return false}
+  const concertResult=trySet(a,k,who,manual)
+  if(concertResult!==null)return concertResult
+  const rivals=bands.flatMap(q=>q.stopped||q.completed||q.type==='pair'?[]:q.members).filter(q=>q!==a&&q.act&&!['watch','sit'].includes(q.act.k))
+  if(!['watch','sit'].includes(k)&&rivals.some(q=>opposed(q,a))){if(manual)say('這輪是對方的場次，等換場再上。');return false}
+  if(actors[Number(who)]&&opposed(a,actors[Number(who)])){say('兩人分屬對台，改試交談或較勁吧。');return false}
   if(fixed(k)&&actors.some(q=>q!==a&&q.act?.k===k)){if(manual)say(P[k].label+' 已有人使用，請先等他收尾。');return false}
+  let guestDJ=k==='dj'&&!!roleOf(a)
+  if(k==='dj')who='solo'
   let team=[a],guest=actors[Number(who)]
   if(guest&&guest!==a&&guest.p)team.push(guest)
-  if(who==='group')team.push(...castNow().filter(x=>x!==a).slice(0,groupLimit-1))
-  if(who==='auto'&&auto){let list=actors.filter(q=>avail(q)&&q!==a);if(list.length)team.push(list[Math.floor(Math.random()*list.length)])}
+  if(who==='group')team.push(...castNow().filter(x=>x!==a&&!opposed(a,x)).slice(0,groupLimit-1))
+  if(who==='auto'&&auto){let list=actors.filter(q=>avail(q)&&q!==a&&!opposed(a,q));if(list.length)team.push(list[Math.floor(Math.random()*list.length)])}
+  // A neutral host must not bridge rival acts into the same ensemble.
+  team=team.filter((p,i,list)=>!list.slice(0,i).some(q=>opposed(p,q))&&!rivals.some(q=>opposed(p,q)&&p!==a))
   return eventually(team,()=>{
-   let b=makeBand('set',manual)
+   let b=makeBand('practice',manual,{guestDJ})
+   if(guestDJ){
+    const track=deck.drawLot('rival',labOpen?Number(byId('testSong19')?.value):0)
+    b.song=tracks18.find(t=>t.id===track)
+   }
    if(!add(b,a,k,index)){if(manual)say('這個位置已經有夥伴預約了。');return false}
    followers(b,team.slice(1),k);bands.push(b);roomEvent(title(a)+' · '+P[k].label+' × '+b.members.length);return true
   })
  }
- function socials(a,b,act=1,feel=1,manual=true){
+ function socials(a,b,act=1,feel=1,manual=true,aside=null){
   if(!a?.p||!b?.p||a===b)return false
+  if(opposed(a,b)){act=neutralPair(a,b,act);feel=0}
   if(manual)for(let z of bands)if(z.type==='pair')stopBand(z)
   if(manual){pause(false);grace=time+4;if(pair)cancelPair()}
   return eventually([a,b],()=>{
    const l=a.x<=b.x?a:b,r=l===a?b:a
-   let site=S.duos.map(c=>c.map(pt)).filter(c=>c.every(x=>notTaken(x,null,[a,b]))).sort((x,y)=>g.dist(l,x[0])+g.dist(r,x[1])-g.dist(l,y[0])-g.dist(r,y[1]))[0]
+   let site=S.duos.map(c=>c.map(pt)).filter(c=>(!aside||aside.id==='split'||c[0].y>885)&&c.every(x=>notTaken(x,null,[a,b]))).sort((x,y)=>g.dist(l,x[0])+g.dist(r,x[1])-g.dist(l,y[0])-g.dist(r,y[1]))[0]
    if(!site){if(manual)say('稍等一下，這裡現在有點擠。');return false}
-   let h=makeBand('pair',manual,{a,b,l,r,act,feel,members:[l,r]})
+   let h=makeBand('pair',manual,{a,b,l,r,act,feel,aside,members:[l,r]})
    for(let [i,q] of h.members.entries())schedule(q,{k:'pair',target:site[i],band:h})
    bands.push(h);return true
   })
  }
  function afterPair(p){for(let a of [p.a,p.b])a.next=time+3;roomEvent(title(p.a)+' 和 '+title(p.b)+' · '+talkNames[p.act]);grace=time+2}
- function preset(n,preview=false){
-  let names=[...storyCast,'koushou','takawa'].slice(0,n)
-  setRoster(n,names,false);grace=time+4
-  if(preview&&labOpen)encore(true)
- }
- function encore(preview=false){
-  if(preview&&!labOpen||!preview&&!eligibleStage()||!castNow().every(avail))return false
-  let b=makeBand('special',true,{preview})
-  for(let id of storyCast){
-   let a=actors.find(q=>q.p?.id===id);if(!a||!add(b,a,E.cast[id])){stopBand(b);return false}
-  }
-  for(let a of castNow().filter(avail))if(!add(b,a,E.extra[a.p.id]||'cheer'))add(b,a,'clap')
-  if(preview)for(let a of b.members){let t=a.act;a.x=t.target.x;a.y=t.target.y;t.phase='ready';t.seconds=1;t.since=time}
-  bands.push(b);roomEvent((preview?'排練 · ':'安可 · ')+E.title);say('〈'+E.title+'〉 · '+(preview?'開發試演':'大家正在就位'),3);return true
- }
- function credit(b){
-  if(b.preview||b.skip||b.test!==labOpen||b.stopped)return
-  let m=progress()
-  if(b.type==='special')m.done=true
-  else{
-   let effective=false
-   for(let a of b.members){
-    let id=a.p.id,k=a.act.k
-    if(!m.played.includes(id))m.played.push(id)
-    if(E.cast[id]===k&&storyCast.every(i=>ids().includes(i))){
-     effective=true
-     if(!m.stage.includes(id))m.stage.push(id)
-     if(!m.kinds.includes(k))m.kinds.push(k)
-    }
-   }
-   if(effective)m.rounds++
-  }
-  save(b.test);chatKey=''
- }
- function trackBand(b){
-  if(b.stopped||b.completed)return
-  if(b.members.some(q=>q.act?.band!==b))return stopBand(b)
-  if(b.started===null){
-   if(!b.members.every(a=>a.act.phase==='ready'))return
-   if(b.type==='pair'){
-    if(pair)return
-    let {a,b:other,act,feel,l,r,manual,test}=b
-    for(let q of [a,other]){q.act=null;q.face=0;q.flip=q===r}
-    pair={phase:1,a,b:other,act,feel,l,r,manual,test,start:time};b.completed=true
-    report.textContent=title(a)+' 和 '+title(other)+' · '+talkNames[act];return
-   }
-   b.started=time
-   for(let q of b.members){q.act.phase='play';q.act.since=time}
-   b.duration=b.type==='special'?E.duration:b.members.length===1?8.6:11.2
-   roomEvent(b.type==='special'?E.title:'開始 · '+b.members.map(a=>P[a.act.k].label).join('／'))
-  }
-  let d=time-b.started
-  if(d>=b.duration){
-   if(currentLine?.band===b)currentLine=null
-   b.completed=true;credit(b)
-   if(b.type==='special')say('〈'+E.title+'〉 · '+(b.preview?'試演完畢':'最後一拍，台上和台下一起接住了。'),4)
-   for(let a of b.members)exit(a)
-   return
-  }
-  let special=b.type==='special',cues=special?E.lines:null,beat=special?cues.filter(row=>row[0]<=d).length-1:Math.floor(d/2.45)
-  if(b.beat===beat)return
-  b.beat=beat
-  let a=special?b.members.find(a=>a.p.id===cues[beat][1]):b.members[beat%b.members.length]
-  if(!special&&beat>=b.members.length){
-   if(b.members.length>1&&beat===b.members.length&&beat<4){let q=b.members.find(a=>['cheer','clap','watch','sit'].includes(a.act.k));if(q)currentLine={band:b,a:q,phrase:'台上，再來一次！',end:time+2.1,spot:'all'}}
-   return
-  }
-  if(!a)return
-  let phrase=special?cues[beat][2]:beat===0?pref[a.p.id].key===a.act.k?pref[a.p.id].line:({
-   watch:'這邊看得見整座舞台。',sit:'旁邊還有空位。',cheer:'這裡！看這邊！',clap:'跟著我，拍兩下！',dance:'下一步，往左！',host:'台下的朋友，準備好了嗎？',vocal:'後面的朋友，也聽得見嗎？',drums:'看鼓棒，我數四下。',guitar:'這段讓我接！',bass:'我來墊底，放心唱。',dj:'燈往哪邊打？',keys:'從這個和弦進吧。'
-  })[a.act.k]:['接到了！','那我也來！','換這邊了！','再一回！'][beat%4]
-  currentLine={band:b,a,phrase,end:time+2.15,spot:special?cues[beat][3]:'all'}
- }
  function autonomous(){
-  if(!auto||!free||pending||pair||hold||time<autonomy||time<grace||time<lockUntil||bands.some(b=>b.type==='special'))return
+  if(!auto||!free||pending||pair||hold||time<autonomy||time<grace||time<lockUntil||bands.some(b=>b.type==='special'||b.aside))return
   autonomy=time+2.4
   let idle=castNow().filter(a=>avail(a)&&time>=a.next)
   if(!idle.length||eligibleStage())return
+  if(!activeShow()&&time>nextConcert&&(match('wild').complete||match('rival').complete)){
+   if(bands.length||!castNow().every(avail))return
+   let k=selectedKind();if(match('wild').complete&&match('rival').complete)k=progress().wild.rounds===progress().rival.rounds?(Math.random()<.5?'wild':'rival'):progress().wild.rounds<progress().rival.rounds?'wild':'rival'
+   nextConcert=time+24
+   if(concert(k))return
+  }
   let a=idle[Math.floor(Math.random()*idle.length)],b=idle.find(q=>q!==a)
   lap++
   if(lap%5===3&&b&&!bands.some(v=>v.type==='pair'))return socials(a,b,chooseSocial(a,b),1,false)
@@ -2599,9 +2881,14 @@ const tour=(()=>{
    let pad=S.staging.map(pt).filter(x=>notTaken(x,a)&&g.dist(x,a)>130&&x.y>895)
    if(pad.length)schedule(a,{k:'walk',target:pad[Math.floor(Math.random()*pad.length)]});return
   }
-  let active=bands.find(b=>b.started!==null&&!b.completed&&!b.stopped&&b.type!=='pair')
-  let k=active?['clap','cheer','watch','sit'][lap%4]:pref[a.p.id].key
-  if(!dispatch(a,k,b&&!active&&lap%3!==0?String(b.i):'solo',false))a.next=time+2
+  let active=bands.find(b=>!b.completed&&!b.stopped&&b.type!=='pair')
+  let k=active?(active.members.some(q=>opposed(a,q))?'watch':['clap','cheer','watch','sit'][lap%4]):pref[a.p.id].key
+  if(!active){
+   if(idOf(a)==='kage'&&match('wild').complete&&time<nextConcert)k='watch'
+   else if(roleOf(a)&&Math.random()<.21)k='dj'
+   else if(!roleOf(a)&&idOf(a)!=='kage'&&Math.random()<.36)k=desks[Math.floor(Math.random()*desks.length)]
+  }
+  if(!dispatch(a,k,b&&!active&&lap%3!==0&&!opposed(a,b)?String(b.i):'solo',false))a.next=time+2
  }
  function tickStage(dt){
   time+=dt;tickWorld(dt)
@@ -2612,7 +2899,7 @@ const tour=(()=>{
   let order={keys:1,drums:2,vocal:3,guitar:4,bass:5,dj:6}
   for(let a of castNow().sort((a,b)=>(order[a.act?.k]||7)-(order[b.act?.k]||7))){
    let t=a.act
-   if(!t){if(avail(a))incidental(a);continue}
+   if(!t){if(asides.shock(a))a.flip=a.x>pair.a.x;else if(avail(a))incidental(a);continue}
    if(t.phase==='wait')checkRoute(a,t)
    if(t.phase==='move')stepWalk(a,t)
    else if(t.phase==='in'&&time-t.since>=t.seconds){t.phase='ready';t.since=time}
@@ -2624,7 +2911,7 @@ const tour=(()=>{
   if(currentLine?.end<time)currentLine=null
   idleFor=!pending&&!pair&&!bands.length&&castNow().every(avail)&&time>grace&&time>lockUntil&&!hold?idleFor+dt:0
   if(eligibleStage()&&idleFor>1.9){idleFor=0;encore(false)}
-  autonomous()
+  stepCrowd();if(!pending&&!bands.length&&!fans.some(f=>!f.linger)&&time>grace&&!eligibleStage())asides.tick();autonomous()
  }
  function talk(a){
   let t=pref[a.p.id]
@@ -2637,6 +2924,365 @@ const tour=(()=>{
   if(biographies[a.p.id]){let v=biographies[a.p.id];opts.splice(opts.length-1,0,[v.title||'你的招牌動作',()=>demonstrate(a,v)])}
   choices(opts)
  }
+
+
+
+
+
+// stage19.js
+// All stage audio must have a named owner. Practice is silent except for a guest DJ.
+ const soloArt=new Image()
+ soloArt.src='assets/solos19.png'
+ const desks=['vocal','bass','guitar','drums','keys'], instrument=k=>desks.includes(k)||k==='dj'
+ const idOf=a=>a?.p?.id
+ const roleOf=a=>plans.wild.roles[idOf(a)]
+ const findBy=(arr,id)=>arr.find(a=>idOf(a)===id)
+ const presets={
+  wild:['kulu','arc','lanlan','zarion','koushou','roar'],
+  twoDrums:['roar','lanlan','arc'],
+  twoKeys:['takawa','zarion','kulu'],
+  bandFriend:['kulu','arc','koushou','roar','jareth','zarion'],
+  solo:['kage'],rival:['kage','osae','rub','kuzure','electric']
+ }
+ const bandKey=k=>['rival','solo'].includes(k)?'rival':'wild'
+ const titleAt=(a,k)=>a.act?.effect?.mode==='triangle'?'三角鐵':a.act?.effect?.mode==='shy'?'躲麥克風':P[k]?.label||k
+ const animName={easy:'從容',busy:'手忙腳亂',rough:'勉強跟上',fun:'彈錯也開心',shy:'躲到一旁',triangle:'鬱悶',sad:'眼淚汪汪',normal:'本位',eager:'躍躍欲試'}
+ const djWords={
+   lanlan:'原來也蠻好玩的！',kulu:'……還是敲三角鐵來得好。',arc:'咦？我的低音跑去哪了？',
+   koushou:'哈！兩個盤子一起轉會怎樣？',zarion:'我、我只碰了一個鍵呀……',
+   roar:'等一下。這拍換你們接。',takawa:'兩邊先對齊，這樣換過去就好。'
+ }
+ function effect(a,k,track){
+  let id=idOf(a),main=roleOf(a)
+  const make=(mode,line)=>({mode,line})
+  if(id==='jareth'&&['watch','sit','clap','cheer'].includes(k))return make('sad','這個樂團不要我了吧？')
+  if(k==='dj'&&main)return make(['lanlan','roar','takawa'].includes(id)?'easy':'busy',djWords[id])
+  if(k==='vocal'&&id==='kulu'&&track?.instrumental)return make('triangle','……又是純音樂。叮。')
+  if(!main||main===k||!instrument(k))return make('normal',pref[id]?.key===k?pref[id].line:null)
+  if(id==='kulu')return make('busy',k==='drums'?'阿洛，你有幾隻手啊？':'誰說這個照著按就行了？')
+  if(id==='arc')return make('eager',k==='drums'?'原來這就是阿洛平常的感覺！':k==='vocal'?'哼，我唱歌也是行的嘛！':'先抓到低音，我就跟得上。')
+  if(id==='koushou')return make('fun',k==='drums'?'哎，又漏了一拍。再敲一次！':k==='vocal'?'唱到哪了？沒關係，副歌我會！':'哈哈，按錯了！這個聲音也不賴！')
+  if(id==='lanlan'){
+   if(k==='keys')return make('busy','完了！左右手根本不聽我的！')
+   if(k==='vocal')return make('busy','我怎麼連這一句都唱走音了！')
+   return make('rough',k==='bass'?'先別加花，我勉強跟得上！':'這和弦……勉強還按得住。')
+  }
+  if(id==='zarion')return k==='vocal'?make('shy','我才不敢呢……'):make('busy',k==='drums'?'兩隻手都忙著，腳也要嗎？':'等、等一下，剛剛是哪一條弦？')
+  if(id==='roar')return make('easy',k==='vocal'?'我來起頭。聽我的呼吸。':'聽見小鼓了。好，這裡就交給我。')
+  if(id==='takawa')return make('easy',k==='drums'?'照你的習慣，先敲兩下。':'和弦一樣，換個位置罷了。')
+  return make('normal',null)
+ }
+ function match(kind,list=castNow()){
+  let plan=plans[kind],members=new Map()
+  for(let a of list)if(plan.roles[idOf(a)])members.set(a,plan.roles[idOf(a)])
+  let have=new Set([...members.keys()].map(idOf))
+  return {plan,members,have,complete:kind==='wild'?have.size>=3:have.has('kage')}
+ }
+ function selectedKind(){
+  let k=bandKey(byId('teamPick')?.value)
+  return match(k).complete?k:match(k==='wild'?'rival':'wild').complete?(k==='wild'?'rival':'wild'):k
+ }
+ function qualified(kind){
+  let m=progress()[kind];return match(kind).complete&&!m.done&&m.rounds>=E.rounds
+ }
+ function eligibleStage(){return qualified('wild')||qualified('rival')}
+ function live(){return bands.find(b=>b.started!=null&&b.music&&!b.completed&&!b.stopped)}
+ function nowPlaying(){let b=live();return b?{serial:b.music.serial,track:b.music.track,remaining:b.duration-(time-b.started),elapsed:time-b.started,owner:b.song.band,practice:!!b.guestDJ}:null}
+ const activeShow=()=>bands.some(b=>!b.completed&&!b.stopped&&(b.ensemble||b.guestDJ))
+ function allocation(kind,group,song,forced=null){
+  let assigned=new Map(),swapped=new Set(),busy=new Set(),conflicts=[]
+  if(kind==='rival')return {assigned:new Map(group.map(a=>[a,plans.rival.roles[idOf(a)]])),swapped,conflicts}
+  function place(a,k){
+   if(!a||assigned.has(a)||busy.has(k)||!desks.includes(k))return false
+   assigned.set(a,k);busy.add(k)
+   if(roleOf(a)!==k)swapped.add(idOf(a))
+   return true
+  }
+  if(song.instrumental)place(findBy(group,'kulu'),'vocal')
+  if(forced&&group.includes(forced[0]))place(...forced)
+  const order=group.filter(a=>!assigned.has(a))
+  // Choose which regular keeps each duplicated desk before filling vacancies.
+  for(let k of desks){
+   let choices=order.filter(a=>roleOf(a)===k)
+   if(!choices.length)continue
+   if(!busy.has(k))place(choices[Math.floor(Math.random()*choices.length)],k)
+   for(let a of choices)if(!assigned.has(a))conflicts.push(a)
+  }
+  for(let a of conflicts){
+   let spare=desks.filter(k=>!busy.has(k))
+   if(spare.length)place(a,(idOf(a)==='arc'&&['drums','vocal'].find(k=>spare.includes(k)))||spare[Math.floor(Math.random()*spare.length)])
+   else{
+    // In a six-member line-up the free player can keep time on the floor.
+    // Keep the disputed desks occupied and let the displaced player actually swap.
+    let options=[...assigned].filter(([q,k])=>q!==forced?.[0]&&!swapped.has(idOf(q))&&roleOf(a)!==k&&!(idOf(q)==='kulu'&&song.instrumental)&&!conflicts.some(p=>roleOf(p)===k))
+    if(options.length){
+     let [other,k]=options[Math.floor(Math.random()*options.length)]
+     assigned.delete(other);busy.delete(k);place(a,k)
+    }
+   }
+  }
+  // Six players and five desks. A spare member supports the band from the floor.
+  let free=()=>desks.filter(k=>!busy.has(k))
+  for(let id of ['arc','koushou','kulu']){
+   const a=findBy(group,id)
+   if(!a||!assigned.has(a)||swapped.has(id)||forced?.[0]===a||!free().length||id==='kulu'&&song.instrumental)continue
+   let chance=id==='arc'?.48:id==='koushou'?.36:.13
+   if(Math.random()>chance)continue
+   let keys=id==='arc'?['drums','vocal'].filter(k=>!busy.has(k)):free()
+   if(!keys.length)continue
+   let k=keys[id==='arc'?0:Math.floor(Math.random()*keys.length)]
+   busy.delete(assigned.get(a));assigned.delete(a);place(a,k)
+  }
+  // Let a sixth member take a seat vacated by a spontaneous swap.
+  for(let a of group)if(!assigned.has(a)&&free().length)place(a,free()[0])
+  return {assigned,swapped,conflicts:conflicts.map(idOf)}
+ }
+ function preset(n,preview=false){
+  let key=byId('teamPick').value,kind=bandKey(key),arr=presets[key].slice()
+  if(key==='rival'&&!byId('withElectric').checked)arr.pop()
+  n=clamp(Math.max(n,5),5,6)
+  setRoster(n,arr.slice(0,n),false);grace=time+8
+  if(preview&&labOpen)concert(kind,true,true)
+ }
+ function joinNow(){
+  let kind=selectedKind()
+  if(!match(kind).complete)return say(kind==='wild'?'荒野焰嵐任選三位，或讓影接 DJ 台。':'豹飲豹食需要影到場。')
+  if(activeShow()||pending)return say('先等這輪收尾。')
+  let selected=byId('desk19')?.value
+  let pin=kind==='wild'&&labOpen&&selected?[actors[sel],selected]:null
+  if(pin&&!roleOf(pin[0]))return say('選一名荒野焰嵐團員來換手。')
+  pause(false);return eventually(castNow(),()=>concert(kind,false,false,pin))
+ }
+ function concert(kind,special=false,preview=false,forced=null,group=castNow()){
+  let {plan,members,complete}=match(kind,group)
+  if(!complete||activeShow()||!castNow().every(avail)||preview&&!labOpen||special&&!preview&&!qualified(kind))return false
+  let track=deck.drawLot(kind,labOpen?Number(byId('testSong19')?.value):0)
+  let song=tracks18.find(t=>t.id===track),part=allocation(kind,[...members.keys()],song,forced)
+  let b=makeBand(special?'special':'set',true,{preview,ensemble:kind,plan,song,conflicts:part.conflicts,swapped:[...part.swapped]})
+  for(let [a,k] of part.assigned)if(!add(b,a,k)){stopBand(b);return false}
+  const lead=[...part.assigned.keys()][0]
+  for(let a of castNow().filter(avail)){
+   if(opposed(lead,a))continue
+   if(idOf(a)==='jareth')add(b,a,'watch')
+   else add(b,a,kind==='wild'?'clap':'watch')||add(b,a,'sit')
+  }
+  bands.push(b);roomEvent((preview?'排練 · ':special?'安可 · ':'演出 · ')+plan.name+' ／ '+song.title)
+  if(preview)for(let a of b.members){let t=a.act;a.x=t.target.x;a.y=t.target.y;t.phase='ready';t.seconds=1;t.since=time}
+  let note=part.conflicts.length?'　·　撞位換手！':'　·　正在就位'
+  say((special?'〈'+plan.title+'〉':plan.name)+note,3);return true
+ }
+ function encore(){return concert(qualified('wild')?'wild':'rival',true)}
+ function credit(b){
+  if(!b.ensemble||b.preview||b.skip||b.test!==labOpen||b.stopped)return
+  let m=progress(),r=m[b.ensemble]
+  if(b.type==='special')r.done=true
+  else{
+   for(let a of b.members){
+    let id=idOf(a)
+    if(!m.played.includes(id))m.played.push(id)
+    if(teamOf(id)===b.ensemble&&!r.parts.includes(id))r.parts.push(id)
+   }
+   r.rounds++
+  }
+  save(b.test);chatKey=''
+ }
+
+ let nextConcert=0
+ // Cue times leave distinct windows for the stage and audience to answer.
+ function cueTrack(b){
+  let out=[],cast=b.members,main=cast.filter(q=>instrument(q.act.k)),id=id=>findBy(cast,id)
+  const cue=(at,a,line)=>{if(a&&line)out.push({at,a,line})}
+  let changes=cast.filter(a=>a.act.effect.mode!=='normal'&&a.act.effect.mode!=='sad')
+  const audience=cast.find(a=>a.act.effect.mode==='sad'),front=id('kage')||main.find(a=>a.act.k==='vocal'&&!['shy','triangle'].includes(a.act.effect.mode))||main[0]
+  if(!b.ensemble){
+   let lead=changes[0]||cast[0]
+   cue(.2,lead,lead.act.effect.line||({sit:'這裡看得很清楚。',watch:'從這裡能看到整座舞台。',cheer:'這裡！看這裡！',clap:'跟我拍兩下！',dance:'先轉左邊。',host:'後排也聽得到嗎？'})[lead.act.k]||'借我試一小段。')
+   if(b.guestDJ)cue(6,front,front.act.effect.mode==='busy'?'等一下……剛剛是哪個鈕？':'好，這次換另一邊。')
+   return out
+  }
+  let special=b.type==='special',rival=b.ensemble==='rival'
+  if(rival){
+   cue(0,id('kuzure')||front,id('kuzure')?'接下來，豹飲豹食！':'一個人，也能讓整座廣場跟著我。')
+   cue(3,front,'我一收手，你們就接。')
+   cue(6.1,id('osae')||front,id('osae')?'跟著肩膀，第二拍再落腳。':'左邊先來。')
+   cue(9.4,id('electric')||front,id('electric')?'換我了，誰跟得上？':'再換右邊。')
+   cue(12.1,id('rub')||front,id('rub')?'後排還差半拍。':'後排，輪到你們。')
+  }else{
+   let lead=b.conflicts?.length?findBy(main,b.conflicts[0]):null
+   if(lead)cue(0,lead,['roar','takawa'].includes(idOf(lead))?'這邊有人了？好，我換一個。':'咦？撞位了，換我試別的！')
+   else cue(0,main.find(a=>!['shy','triangle'].includes(a.act.effect.mode))||front,special?'這次連最後一排也一起來！':'看這邊，數到四就進。')
+   changes.sort((x,y)=>Number(y===lead)-Number(x===lead))
+   let remaining=main.filter(q=>!changes.includes(q)&&q!==front)
+   for(let [i,a] of [...changes,...remaining].slice(0,5).entries()){
+    let line=a.act.effect.line
+    if(!changes.includes(a))line=({arc:'第一拍交給我。',zarion:'我把和弦放輕，聽得見嗎？',kulu:'後面的人，聽得見嗎？',koushou:'小吉，讓他們聽聽！',lanlan:'第四下，一起進！',roar:'先敲兩下。跟上了嗎？',takawa:'聽我的和弦，準備轉調。'})[idOf(a)]
+    cue([2.4,5.5,8.4,11.3,19.1][i],a,line)
+   }
+  }
+  if(audience)cue(14.1,audience,'這個樂團不要我了吧？')
+  let caller=main.find(q=>!['triangle','shy'].includes(q.act.effect.mode))||front
+  cue(17,caller,rival?'停一拍，讓台下補。':'右邊，換你們！')
+  cue(21.45,caller,special?'最後一排，我聽到了！':'跟上了！再一次！')
+  cue(25,caller,'最後一拍，一起！')
+  return out.sort((x,y)=>x.at-y.at)
+ }
+ function trackBand(b){
+  if(b.stopped||b.completed)return
+  if(b.members.some(q=>q.act?.band!==b))return stopBand(b)
+  if(b.started===null){
+   if(!b.members.every(a=>a.act.phase==='ready'))return
+   if(b.type==='pair'){
+    if(pair)return
+    let {a,b:other,act,feel,l,r,manual,test}=b
+    for(let q of [a,other]){q.act=null;q.face=0;q.flip=q===r}
+    pair={phase:1,aside:b.aside,a,b:other,act,feel,l,r,manual,test,start:time};b.completed=true
+    report.textContent=title(a)+' 和 '+title(other)+' · '+talkNames[act];return
+   }
+   b.started=time
+   for(let q of b.members){q.act.phase='play';q.act.since=time}
+
+   b.duration=b.ensemble?E.seconds:b.guestDJ?12:b.members.length===1?8.6:11.2
+   if(b.song){
+    if(live()){stopBand(b);return}
+    b.music={serial:++loopCount,track:b.song.id}
+    if(b.ensemble)bringCrowd(b)
+    deck.sync()
+   }
+   b.script=cueTrack(b)
+   if(b.ensemble)nextConcert=time+E.seconds+22+Math.random()*18
+   roomEvent((b.ensemble?b.plan.name:b.guestDJ?'DJ 試玩':'活動')+' · '+(b.song?.title||b.members.map(a=>titleAt(a,a.act.k)).join('、')))
+  }
+  let d=time-b.started
+  if(d>=b.duration){
+   if(currentLine?.band===b)currentLine=null
+   b.completed=true;credit(b)
+   if(b.type==='special')say('〈'+b.plan.title+'〉 · '+(b.preview?'試演完畢':'謝謝你們陪我們到最後！'),3)
+   for(let a of b.members)exit(a)
+   return
+  }
+  let at=b.script.filter(c=>d>=c.at).length-1
+  if(at<=b.beat)return
+  b.beat=at
+  let {a,line}=b.script[at]
+  if(!b.ensemble&&live()&&live()!==b)return
+  currentLine={band:b,a,phrase:line,end:time+2.25,spot:a.act.k}
+  roomEvent(title(a)+'　'+line)
+ }
+ function startAs(kind,forced=null,players=castNow()){
+  if(activeShow())return false
+  return eventually(castNow(),()=>concert(kind,false,false,forced,players))
+ }
+ function trySet(a,k,who,manual){
+  if(!instrument(k))return null
+  let id=idOf(a)
+  if(activeShow()){if(manual)say('先讓台上的人演完這一輪。');return false}
+  if(id==='kage'&&k==='dj'){
+   let group=who==='solo'?[a]:who==='group'||who==='auto'?castNow():[a,actors[Number(who)]].filter(q=>q?.p)
+   return startAs('rival',null,group)
+  }
+  if(roleOf(a)&&k!=='dj'&&match('wild').complete&&(who==='group'||manual&&who==='auto'&&auto))return startAs('wild',[a,k])
+  return null
+ }
+
+
+
+// crowd.js
+// These spectators occupy only the rear benches outside the navigation graph.
+ const audience=new Image()
+ let fans=[],fanMsg=null,fanStep=-1,fanSet=null,cap=0,fanEvents=[]
+ // Take a single sample at admission. Nobody disappears halfway through a song.
+ function fanLimit(){
+  if(cap&&labOpen)return cap
+  let busy=timings.length>=60&&timings.filter(ms=>ms>35).length>timings.length*.05
+  if(busy||(navigator.deviceMemory&&navigator.deviceMemory<=3))return S.fans.low
+  return innerWidth<800?S.fans.mobile:S.fans.desktop
+ }
+ function clearCrowd(){fans=[];fanMsg=null;fanSet=null;fanStep=-1;fanEvents=[]}
+ function bringCrowd(b){
+  if(!audience.src)audience.src=fanSource
+  const staying=fans.find(f=>f.id==='jareth'&&!ids().includes(f.id))
+  clearCrowd();fanSet=b.music.serial
+  let available=cast.filter(p=>!ids().includes(p.id)&&!b.members.some(a=>opposed(a,{p})))
+  let places=S.fans.positions.slice(0,fanLimit())
+  if(staying){const j=available.findIndex(p=>p.id==='jareth');if(j>=0)available.splice(j,1)}
+  places.forEach(([x,y],i)=>{
+   if(staying&&i===Math.min(staying.i,places.length-1)){
+    fans.push({...staying,x,y,i,progress:1,inAt:time-5,linger:false,outAt:null});return
+   }
+   let p=available.splice(Math.floor(Math.random()*available.length),1)[0]
+   if(!p)return
+   let reverse=x>1024
+   fans.push({id:p.id,name:p.name,x,y,i,reverse,delay:i*.26+Math.random()*.19,period:6.2+Math.random()*2.6,
+    response:Math.random()<.55?'cheer':'clap',offset:Math.random()*3,inAt:time,outAt:null,progress:0,mode:'waiting'})
+  })
+  roomEvent('觀眾進場 · '+fans.length+' 位')
+ }
+ function fanReply(line){
+  if(!fans.length)return
+  let f=fans.find(q=>q.id!=='jareth'&&q.i%2===fanEvents.length%2&&q.progress>=.95)||fans.find(q=>q.id!=='jareth');if(!f)return
+  fanMsg={f,line,end:time+1.8}
+ }
+ function stepCrowd(){
+  if(!fans.length)return
+  let b=live(),play=b?.ensemble&&b.music.serial===fanSet
+  if(fanMsg?.end<=time)fanMsg=null
+  fans=fans.filter(f=>!ids().includes(f.id))
+  if(!play&&fans.some(f=>!f.linger&&f.outAt==null)){
+   for(let f of fans){if(f.id==='jareth'&&f.progress>.97){f.linger=true;f.mode='stay';f.outAt=null;continue}f.outAt=time+.08*f.i;f.atExit=f.progress}
+   fanMsg=null
+  }
+  let beat=play?[4.8,9,13.8,17,21,25.6,27.4].filter(t=>time-b.started>=t).length-1:-1
+  if(play&&beat>fanStep){
+   fanStep=beat;fanEvents.push([beat,time])
+   for(let f of fans){
+    f.cue=time+((beat%2?fans.length-1-f.i:f.i)*.08)
+    f.response=(beat+f.i)%3?'clap':'cheer'
+   }
+   if([2,6].includes(beat)&&!(beat===2&&b.members.some(a=>idOf(a)==='jareth')))fanReply(beat===2?'這邊也聽到了！':'再來一首！')
+   let dragon=fans.find(f=>f.id==='jareth')
+   if(beat===2&&dragon)fanMsg={f:dragon,line:'這個樂團不要我了吧？',end:time+2.35}
+  }
+  for(let f of fans){
+   let exit=f.outAt!=null
+   f.progress=clamp(exit?f.atExit-Math.max(0,time-f.outAt)/1.18:(time-f.inAt-f.delay)/1.38,0,1)
+   if(f.id==='jareth'&&f.progress>=1){f.mode=f.linger?'stay':'pace';continue}
+   let age=time-f.cue
+   f.mode=f.progress<=0?'waiting':f.progress<1?'walk':age>=0&&age<2.15?f.response:((time+f.offset)%6<1.7?'clap':'seat')
+  }
+  fans=fans.filter(f=>f.outAt==null||f.progress>0)
+  if(!fans.length){roomEvent('後排觀眾已退場');fanSet=null}
+ }
+ function drawCrowd(){
+  if(!audience.naturalWidth)return
+  let m=fanMeta
+  for(let f of fans){
+   if(!f.progress)continue
+   let stat=f.mode,frame=Math.floor((time+f.offset)*f.period),loc=m[stat]+(stat==='seat'?Math.floor(frame/3)%6:stat==='cheer'||stat==='walk'?frame%8:frame%6)
+   let flip=f.outAt!==null&&stat==='walk'?!f.reverse:f.reverse,alt=f.id==='veil'&&flip
+   let row=m.ids.indexOf(alt?'veil_L':f.id)
+   let dir=f.reverse?1:-1,x=f.x+dir*55*(1-f.progress),y=f.y+(1-f.progress)*(1332-f.y)
+   let h=f.i<2?167:f.i<4?176:184
+   if(f.id==='jareth'&&f.progress>=1){
+    let u=(time-f.inAt)*1.68
+    soloDraw(x+Math.sin(u)*43,y,h,Math.cos(u)<0,f.linger?3:2,Math.floor(time*8)%8)
+    continue
+   }
+   ctx.save();ctx.translate(ix(x),ix(y));if(flip&&!alt)ctx.scale(-1,1)
+   oval(0,-3,h*.28,h*.043,'#24192d70')
+   ctx.drawImage(audience,m.w*loc,m.h*row,m.w,m.h,-ix(42*h/64),-ix(70*h/64),ix(m.w*h/64),ix(m.h*h/64))
+   if(stat==='cheer'&&time>f.cue+.35&&time<f.cue+1.45){
+    let u=ix(7*(time-f.cue));trace([[53,-h+16-u],[62,-h+5-u]],'#fff3b3',4);trace([[65,-h+26-u],[76,-h+22-u]],'#9cfff5',4)
+   }
+   ctx.restore()
+  }
+ }
+ function fanSignal(){
+  if(!fanMsg||!fans.length||viewport)return
+  let f=fanMsg.f
+  signal({x:f.x,y:f.y,h:169},{msg:fanMsg.line,m:1,dx:0,dy:0})
+ }
+
+
 
 
 // orbit-draw.js
@@ -2697,6 +3343,48 @@ const tour=(()=>{
    }
   }
  }
+ // Custom expression cells have the same anchor and silhouette as the actor.
+ function soloDraw(x,y,h,flip,row,col){
+  ctx.save();ctx.translate(ix(x),ix(y));if(flip)ctx.scale(-1,1)
+  if(soloArt.naturalWidth)ctx.drawImage(soloArt,96*col,76*row,96,76,-ix(48*h/64),-ix(70*h/64),ix(96*h/64),ix(76*h/64))
+  ctx.restore()
+ }
+ function stageMood(a,z,d){
+  let t=a.act,mode=t.effect.mode
+  if(mode==='sad'&&!t.band.ensemble&&!live()?.ensemble)return
+  z.mood=mode
+  if(mode==='triangle'||mode==='shy'){
+   z.solo=mode==='triangle'?0:1;z.role='';z.flip=mode==='shy';z.f=Math.floor(d*8)%8
+   if(mode==='shy'&&d<.84){
+    // Recoil one step from the microphone, then settle at the reserved sideline.
+    z.x-=Math.round(64*(1-ramp(d/.84)));z.y-=Math.round(Math.sin(d/.84*Math.PI*2)**2*3)
+   }
+  }else if(mode==='sad'){
+   let x=a.x+Math.sin(d*1.42)*59
+   let unblocked=castNow().filter(q=>q!==a).every(q=>g.margin({x,y:a.y},q)>=1)
+   z.x=unblocked&&g.legal(x,a.y)?x:a.x;z.y=a.y;z.flip=Math.cos(d*1.42)<0;z.solo=2;z.f=Math.floor(d*8)%8;z.role=''
+  }else if(mode==='busy'||mode==='fun'||mode==='rough'){
+   let pattern=mode==='busy'?[0,1,1,4,2,5,3,6,6,7,5,1]:mode==='fun'?[0,1,4,3,4,6,5,7,0,2]:[0,1,2,3,3,4,5,6,7]
+   z.f=pattern[Math.floor(d*(mode==='busy'?12:8))%pattern.length]
+  }
+ }
+ function accent(a,z){
+  let m=z.mood
+  if(!m||m==='normal'||!a.act)return
+  let t=time-a.act.since,beat=t%2.1
+  if(beat>1.2)return
+  let x=ix(z.x+(z.flip?-1:1)*z.h*.31),y=ix(z.y-z.h*.85-7*beat)
+  const px=(u,v,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(x+3*u,y+3*v,w*3,h*3)}
+  if(m==='busy'||m==='shy'||m==='rough'){
+   for(let i=0;i<(m==='busy'?3:1);i++){
+    let a=i*4,b=ix(4*Math.sin(2*beat+i))
+    px(a,b,2,4,'#333150');px(a-1,b+1,4,2,'#333150');px(a,b+1,2,2,'#80ddff');px(a,b+1,1,1,'#fff9d3')
+   }
+  }else if(m==='easy'||m==='eager'||m==='fun'){
+   px(0,-3,1,7,'#ffda67');px(-2,0,5,1,'#ffda67');px(0,-1,1,3,'#fffef8')
+   if(m==='fun'){px(4,0,1,5,'#ff9274');px(3,4,2,2,'#ff9274');px(5,0,2,1,'#ff9274')}
+  }else if(m==='triangle'){for(let i=0;i<3;i++)px(i*2,i,1,4,'#605780')}
+ }
  function pose(a){
   let t=a.act,k=t?.k,o=P[k],x=a.x+(a.social?.dx||0),y=a.y+(a.social?.dy||0)
   let z={x,y,flip:a.flip,h:height(a.y),role:'',f:0}
@@ -2725,6 +3413,12 @@ const tour=(()=>{
   if(k==='watch'){z.watch=true;z.flip=z.x>1024;if(play&&d>4.1&&d<5.55){z.life='clap';z.f=Math.floor(d*8)%6}}
   if(k==='clap'){z.life='clap';z.f=Math.floor(d*8)%6;z.flip=z.x>1024}
   if(k==='dance'||k==='cheer')z.flip=z.x>1024
+  if(play&&t.effect)stageMood(a,z,d)
+  if(t.effect?.mode==='shy'&&!play){
+   z.role='';z.flip=true;z.solo=1
+   if(t.phase!=='out')z.x-=Math.round(64*amount)
+  }
+  if(!play&&t.effect?.mode==='triangle'){z.role='';z.solo=0;z.flip=false}
   return z
  }
  function performer(a,z){
@@ -2747,6 +3441,7 @@ const tour=(()=>{
    ctx.restore()
   }
   oval(x,y+(z.seated?-6:0),h*.27,h*.046,'#1814226b')
+  if(z.solo!=null){soloDraw(x,y,h,flip,z.solo,z.f);return ()=>{}}
   posePass(0);return posePass
  }
  function ambience(){
@@ -2823,20 +3518,24 @@ const tour=(()=>{
    let over=performer(a,z)
    if(!clear)foreground(a,z)
    if(z.role)over(1)
+   if(!clear)accent(a,z)
   }
-  if(!clear){ctx.save();ctx.globalAlpha=.89;ambience();ctx.restore();houseLights()}
+  if(!clear){drawCrowd();ctx.save();ctx.globalAlpha=.89;ambience();ctx.restore();houseLights()}
   viewport=null
   if(!ui)return
-  markers()
+  markers();asides.startled()
   if(zoomed)viewport=manualCam||fitView(pair?[pair.a,pair.b]:[pose(actors[sel])])
   for(let [a,z] of set){
    let msg=a.social?.msg||(a.speech?.end>time?a.speech.line:currentLine?.a===a?currentLine.phrase:'')
    if(!msg||viewport&&(z.x<viewport[0]||z.x>viewport[0]+viewport[2]))continue
    signal(a,{msg,dx:z.x-a.x,dy:z.y-a.y,m:1})
   }
+  fanSignal()
   if(viewport)ctx.drawImage(stage,...viewport,0,0,...S.world)
   updateUI()
  }
+
+
 
 
 // orbit-ui.js
@@ -2869,26 +3568,38 @@ function hit(x,y){
  const remember=a=>({kulu:'在外面得讓整個廣場都聽見。在這裡，唱給你一個人聽就夠了。',arc:'剛才那個低音還在手心裡呢。你要摸摸看嗎？',lanlan:'在台下也能把氣氛炒起來吧！下次我教你。',zarion:'客廳安靜下來，反而更記得他的聲音。',roar:'收尾那一下，阿風接得真好。',kage:'那圈光要是能帶回客廳就好了。'})[a.p.id]||'剛才在廣場試過的那一段，我想在這裡再試一次。'
  const updown='<div class="skyNav"><button data-o="up">↗ 上台</button><button data-o="down">↙ 下台</button></div>'
  const seatPicker='<label class="pick skyPick">座位<select aria-label="座位" class="skySeat"><option value="-1">自動找空位</option>'+S.seats.map(([s],i)=>'<option value="'+i+'">'+s+'</option>').join('')+'</select></label>'
- const panelEvent='<div class="cueLine"><span>接住這一拍</span><small class="skyStatus"></small></div><div class="skyMeter"><i></i></div>'
- const notes='克爾主唱、亞爾克貝斯、洛爾鼓組、影 DJ。四人分工都完成，並且至少演奏兩輪。'
+ const panelEvent='<div class="cueLine"><span>演出進度</span><small class="skyStatus"></small></div><div class="skyMeter"><i></i></div>'
+ const notes='荒野焰嵐七位任選三位。鼓、鍵盤撞位時會抽一人換手。影可獨自開場，也能邀隊友。選單可換入示範名單，或用頭像自由選角。完整演兩輪後安可。'
  const seatValue=()=>Number(document.querySelector(labOpen&&labView==='scene'?'#skyLab .skySeat':'#skyPane .skySeat').value)
  let originalList,dom={}
  function init(){
   originalList=[...program.options]
-  byId('objects').insertAdjacentHTML('beforebegin','<div id="skyPane">'+updown+'<div id="skyKeys"></div>'+seatPicker+'<section class="encore">'+panelEvent+'<details><summary>演出條件與編組</summary><p>'+notes+'</p><div class="skyNav"><button id="skyGroup">換入演出成員</button><button id="skyJoin">全員合奏</button></div></details></section></div>')
+  byId('objects').insertAdjacentHTML('beforebegin','<div id="skyPane">'+updown+'<div id="skyKeys"></div>'+seatPicker+'<section class="encore">'+panelEvent+'<details><summary>查看演出條件</summary><p>'+notes+'</p></details><div class="skyNav"><button id="skyGroup">換入演出成員</button><button id="skyJoin">開始演出</button></div></section></div>')
   momentTest.insertAdjacentHTML('beforebegin','<section id="skyLab">'+updown+seatPicker+panelEvent+'<div class="skyNav"><button id="testGroup">演出編組</button><button id="testShow">直接試演</button><button id="testClear">清除測試</button></div><small>只計入本次測試。直接試演會換入演出成員。</small></section>')
   for(let [k,r] of Object.entries(P)){
    let el=document.createElement('button');el.dataset.role=k;el.textContent=r.label;el.onclick=()=>dispatch(actors[sel],k,invite.value,true,seatValue())
    byId('skyKeys').append(el);dom[k]=el
   }
   for(let b of document.querySelectorAll('[data-o]'))b.onclick=()=>travel(actors[sel],b.dataset.o)
+  let picker=document.createElement('div');picker.id='team18'
+  picker.innerHTML='<label>預設陣容<select id="teamPick"><option value="wild">荒野焰嵐</option><option value="twoDrums">三人 · 鼓手撞位</option><option value="twoKeys">三人 · 鍵盤撞位</option><option value="bandFriend">賈瑞斯在台下</option><option value="rival">豹飲豹食</option><option value="solo">影 · 單人 DJ</option></select></label><label id="pElectric" hidden><input id="withElectric" type="checkbox" checked> 伊蕾琪加入</label>'
+  byId('skyPane').querySelector('.encore').prepend(picker)
+  byId('skyLab').querySelector('.cueLine').insertAdjacentHTML('beforebegin','<label class="pick">後排觀眾<select id="fanCount"><option value="0">自動</option><option value="4">4 人</option><option value="6">6 人</option><option value="8">8 人</option></select></label><button id="testPlay">測試這組演出</button>')
+  byId('testPlay').insertAdjacentHTML('beforebegin','<label class="pick">試演曲目<select id="testSong19" aria-label="試演曲目"></select></label><label class="pick">選中團員換手<select id="desk19"><option value="">自然分配</option>'+desks.map(k=>'<option value="'+k+'">'+P[k].label+'</option>').join('')+'</select></label><small>只採用該團的曲目。純音樂時克爾固定敲三角鐵。單獨試樂器可選「自己一人」。</small>')
+  const tests=byId('testSong19');tests.add(new Option('隨機選曲','0'))
+  for(let t of tracks18)tests.add(new Option((t.band==='wild'?'荒野焰嵐':'豹飲豹食')+' · '+t.title+(t.instrumental?' ♫':''),String(t.id)))
+  byId('teamPick').onchange=()=>{byId('pElectric').hidden=byId('teamPick').value!=='rival';updateUI(true)}
+  byId('fanCount').onchange=()=>cap=Number(byId('fanCount').value)
+  const showStage=()=>{if(innerWidth<890)stage.scrollIntoView({block:'center'})}
+  byId('testPlay').onclick=()=>{if(labOpen){joinNow();showStage()}}
   byId('skyGroup').onclick=byId('testGroup').onclick=()=>preset(capacity)
-  byId('testShow').onclick=()=>{if(labOpen&&onDeck)preset(capacity,true)}
+  byId('testShow').onclick=()=>{if(labOpen&&onDeck){preset(capacity,true);showStage()}}
   byId('testClear').onclick=()=>{if(labOpen&&onDeck){trial=empty();setRoster(capacity,ids(),false);say('排練紀錄已重置。')}}
-  byId('skyJoin').onclick=()=>{let a=actors.find(q=>q.p?.id==='kulu')||actors[sel];dispatch(a,'vocal','group')}
+  byId('skyJoin').onclick=()=>{joinNow();showStage()}
   let toggle=devToggle.onclick,quit=quitTask.onclick,run=runProgram.onclick,log=dump.onclick
   devToggle.onclick=()=>{
    if(onDeck){for(let b of bands)b.skip=true;pending=null}
+   if(labOpen)asides.restore()
    toggle();chatKey='';updateUI(true)
   }
   quitTask.onclick=()=>{if(!onDeck)return quit();pending=null;stop(actors[sel]);pause(false);updateUI(true)}
@@ -2899,30 +3610,37 @@ function hit(x,y){
  }
  function switchScene(out){
   if(out===onDeck){tab(true);return}
+  if(labOpen)asides.restore()
   if(moment)endMoment(false)
   let people=ids(),wasAuto=auto,wasFree=free
-  if(onDeck){stopAllHere();bands=[];currentLine=null;for(let a of actors){a.act=a.trip=a.queued=null}}
+  if(onDeck){clearCrowd();stopAllHere();bands=[];currentLine=null;for(let a of actors){a.act=a.trip=a.queued=null}}
+  if(out&&people.length<5)people.push(!people.includes(scene.roster[4])?scene.roster[4]:scene.roster.find(id=>!people.includes(id)))
+  population.options[0].disabled=out
   onDeck=out;chatKey='';inviteToken='';hoverId='';hold=null;grab=null;keys.clear();pinMode=false;pins.classList.remove('active');pins.textContent='顯示物件'
   zoomed=false;manualCam=null;panning=false;dragCam.classList.remove('active');zoom.classList.remove('active');zoom.textContent='近看'
   document.body.classList.toggle('outdoors',out)
   document.querySelector('.wordmark h1').textContent=out?S.site:'共用客廳'
-  document.querySelector('.wordmark small').textContent=out?'無限元素　/　戶外對邦舞台　·　V17':'無限元素　/　野性之聲　·　V17'
+  document.querySelector('.wordmark small').textContent=out?'無限元素　/　戶外對邦舞台　·　V19':'無限元素　/　野性之聲　·　V19'
   document.querySelector('.actorTop h3').textContent=out?'在廣場的夥伴':'在客廳的夥伴'
   document.querySelector('.labtitle span').textContent=out?'舞台排練':'房間預覽'
   sceneTab.textContent=out?'舞台互動':'客廳互動'
   stage.setAttribute('aria-label',out?'戶外對邦舞台。點選樂器、台階、座位或走道。':'客廳。先選角色，再點物件或地面。')
-  hint.textContent=out?'點樂器、座位或空地。「拖景」可以近看台上台下。演出使用動作和燈光，這一版舞台為靜音。':'點頭像選人，點物件或地板行動。「拖景」可拉近視角並拖曳。換背景沿用原站位。'
+  hint.textContent=out?'點樂器、座位或空地。「拖景」可以近看台上台下。每輪約 30 秒，從原創曲庫隨機選曲。':'點頭像選人，點物件或地板行動。「拖景」可拉近視角並拖曳。換背景沿用原站位。'
   program.replaceChildren(...(out?Object.entries(P).map(([k,p])=>new Option(p.label,k)):originalList))
-  noticeUntil=0;toPane(false);setRoster(capacity,people,false);setAuto(wasAuto);if(!wasFree)setMode(false)
+  noticeUntil=0;toPane(false);setRoster(out?Math.max(5,capacity):capacity,people,false);setAuto(wasAuto);if(!wasFree)setMode(false)
   if(!out)say('回到客廳了。',2.4)
   tab(true);updateUI(true)
  }
  function update(force){
-  let a=actors[sel],m=progress(),msg=currentLine
+  let a=actors[sel],kind=live()?.ensemble||selectedKind(),m=progress()[kind],msg=currentLine
+  let picker=byId('team18'),owner=labOpen&&labView==='scene'?byId('skyLab'):byId('skyPane').querySelector('.encore')
+  if(picker.parentElement!==owner)owner.prepend(picker)
+  if(!labOpen&&cap){cap=0;byId('fanCount').value='0'}
   let info=title(a)+'　'+status(a)
   if(taskStatus.textContent!==info)taskStatus.textContent=info
   quitTask.disabled=!(a.act||pair||pending)
   let text=msg?title(msg.a)+'　「'+msg.phrase+'」':time<noticeUntil&&notice?notice:bands.length?castNow().filter(q=>q.act).map(q=>title(q)+' · '+status(q)).join('　/　'):auto&&free?'星脈天軌　·　自由活動中':'點選樂器、台階或觀眾席'
+  if(fanMsg&&fanMsg.end>time&&!msg)text=fanMsg.f.name+'　「'+fanMsg.line+'」'
   if(!pair&&caption.textContent!==text)caption.textContent=text
   for(let [k,el] of Object.entries(dom)){
    let owner=actors.find(q=>q.act?.k===k)
@@ -2930,9 +3648,12 @@ function hit(x,y){
    el.disabled=!a.p||!!(owner&&owner!==a&&fixed(k))
    el.title=owner?title(owner)+' · '+status(owner):P[k].label
   }
-  let eventText=m.done?'演出完成':eligibleStage()?'準備安可':m.stage.length+' / 4 位　'+Math.min(2,m.rounds)+' / 2 輪'
+  let {have,complete}=match(kind)
+  let count=kind==='wild'?have.size:Number(have.has('kage')),need=plans[kind].need
+  let note=complete?(kind==='wild'?count+' 位團員':'影已就位'):(kind==='wild'?'尚缺 '+(need-count)+' 位':'需要影')
+  let eventText=(kind==='wild'?'荒野焰嵐':'豹飲豹食')+' · '+note+' · '+(m.done?'已安可':qualified(kind)?'準備安可':Math.min(E.rounds,m.rounds)+' / '+E.rounds+' 輪')
   for(let el of document.querySelectorAll('.skyStatus'))if(el.textContent!==eventText)el.textContent=eventText
-  for(let el of document.querySelectorAll('.skyMeter i'))el.style.width=(m.done?100:Math.min(100,m.stage.length*18+Math.min(2,m.rounds)*14))+'%'
+  for(let el of document.querySelectorAll('.skyMeter i'))el.style.width=(m.done?100:Math.min(100,Math.min(count/need,1)*40+Math.min(2,m.rounds)*30))+'%'
   syncPanel(force);stopbtn.classList.toggle('paused',paused);audioTick()
   if(labOpen&&labView==='debug'){
    let uses=actors.filter(a=>a.act)
@@ -2942,13 +3663,18 @@ function hit(x,y){
    for(let q of uses){let t=q.act,b=document.createElement('button');b.textContent=title(q)+' · '+status(q)+'　'+t.target.x+', '+t.target.y+' ×';b.onclick=()=>stop(q);bookings.append(b)}
   }
  }
- return {tick:tickStage,init,draw:drawStage,update,go,pointer,move,leave:()=>hover='',remove,initActor,spawn,socials,afterPair,status,height,stopAll:stopAllHere,talk,remember,flashback,musicMemory,
-  inspect:()=>({id:S.id,progress:structuredClone(progress()),eligible:eligibleStage(),events:bands.map(b=>[b.type,b.started,b.beat,b.preview]),poses:castNow().map(pose),pending:!!pending})}
+ return {soloArt,nowPlaying,tick:tickStage,init,draw:drawStage,update,go,pointer,move,leave:()=>hover='',remove,initActor,spawn,socials,afterPair,status,height,stopAll:stopAllHere,talk,remember,flashback,musicMemory,
+  inspect:()=>({ready:{wild:match('wild').complete,rival:match('rival').complete},music:nowPlaying(),roles:castNow().map(q=>[idOf(q),q.act?.k,q.act?.effect?.mode,q.act?.effect?.line]),guests:fans.map(f=>[f.id,f.mode,!!f.linger]),crowd:fans.map(f=>[f.id,f.mode]),fanEvents:fanEvents.length,activeBand:selectedKind(),id:S.id,progress:structuredClone(progress()),eligible:eligibleStage(),events:bands.map(b=>[b.type,b.started,b.beat,b.preview]),poses:castNow().map(pose),pending:!!pending})}
 })()
 
 
+
+
+
 // boot.js
-homeInit();setupStudio();setupCharacters();setupHearth();tour.init();
-reset();tab(true);bg.src=mainRoom;motion.src='assets/motion.png';Promise.all([bg,motion,veilLeft,altLife,...actors.map(a=>a.p.scene),...actors.map(a=>a.p.sheet),...cast.map(p=>p.sprite)].map(im=>im.decode())).then(()=>{validateRoom();window.readyAt=performance.now();ready=true;updateUI(true);draw();requestAnimationFrame(loop)})
+homeInit();setupStudio();setupCharacters();setupHearth();tour.init();deck.init();asides.init();
+reset();tab(true);bg.src=mainRoom;motion.src='assets/motion.png';Promise.all([tour.soloArt,asides.sprite,bg,motion,veilLeft,altLife,...actors.map(a=>a.p.scene),...actors.map(a=>a.p.sheet),...cast.map(p=>p.sprite)].map(im=>im.decode())).then(()=>{validateRoom();window.readyAt=performance.now();ready=true;updateUI(true);draw();requestAnimationFrame(loop)})
+
+
 
 </script></html>
